@@ -4,6 +4,7 @@
 #include "platform_sdl.h"
 #include <SDL2/SDL.h>
 #endif
+#include <stdio.h>
 
 /* ------------------------------------------------------------------ */
 /* 0x45de - read cursor position (int 10h/AH=3)                        */
