@@ -1,0 +1,495 @@
+; Strings recovered from MAGIC.EXE load image
+
+0x008b69  'SQR='                                             refs: 0x90c4 0x9183 0x91c4 0x9217
+0x00c561  'vy=d'                                             refs: 
+0x01e502  'Test'                                             refs: 
+0x020b7a  '!PATH='                                           refs: 
+0x0217c8  'magic.exe'                                        refs: 
+0x021d14  'Borland C++ - Copyright 1991 Borland Intl.'       refs: 
+0x023d80  'Outpost'                                          refs: 
+0x023d88  'Hamlet'                                           refs: 0x23d86
+0x023d8f  'Village'                                          refs: 0x23d8c 0x23d8d
+0x023d97  'Town'                                             refs: 
+0x023d9c  'City'                                             refs: 
+0x023da1  'Capital'                                          refs: 0x23d9f
+0x023da9  'Summoning Circle'                                 refs: 
+0x023dba  'Earth Gate'                                       refs: 
+0x023dc5  'Stream Of Life'                                   refs: 
+0x023dd4  'Astral Gate'                                      refs: 
+0x023de0  'Fortress'                                         refs: 
+0x023de9  'Dark Rituals'                                     refs: 0x23de7
+0x023df6  'Altar of Battle'                                  refs: 0x23df4
+0x023e06  'Wall of Fire'                                     refs: 
+0x023e13  'Chaos Rift'                                       refs: 
+0x023e1e  'Evil Presence'                                    refs: 0x23e1b 0x23e1c
+0x023e2c  'Cursed Lands'                                     refs: 
+0x023e39  'Pestilence'                                       refs: 0x23e17 0x23e36 0x23e37
+0x023e44  'Cloud of Shadow'                                  refs: 0x23ddd
+0x023e54  'Famine'                                           refs: 0x23df1 0x23e52
+0x023e5b  'Flying'                                           refs: 0x23de5 0x23de6 0x23df8
+0x023e62  'Nature Ward'                                      refs: 
+0x023e6e  'Sorcery Ward'                                     refs: 
+0x023e7b  'Chaos Ward'                                       refs: 
+0x023e86  'Life Ward'                                        refs: 
+0x023e90  'Death Ward'                                       refs: 
+0x023e9b  "Nature's Eye"                                     refs: 
+0x023ea8  'Stream of Life'                                   refs: 
+0x023eb7  "Gaia's Blessing"                                  refs: 
+0x023ec7  'Inspirations'                                     refs: 
+0x023ed4  'Prosperity'                                       refs: 0x23ed2
+0x023edf  'Heavenly Light'                                   refs: 0x23edd
+0x023eee  'Consecration'                                     refs: 0x23e72 0x23e73 0x23eec
+0x023efb  'Wall of Darkness'                                 refs: 
+0x023f0c  'Nightshade'                                       refs: 0x23ea5 0x23f0a
+0x023f17  'Dwarf'                                            refs: 
+0x023f1d  'Barbarian'                                        refs: 0x23ea9
+0x023f27  'Sage'                                             refs: 
+0x023f2c  'Dervish'                                          refs: 
+0x023f34  'Beastmaster'                                      refs: 
+0x023f40  'Bard'                                             refs: 0x23f3d 0x23f3e
+0x023f45  'Orc Warrior'                                      refs: 0x23ed9 0x23eda
+0x023f51  'Healer'                                           refs: 0x23f4f
+0x023f58  'Huntress'                                         refs: 0x23ef1 0x23f55 0x23f56
+0x023f61  'Thief'                                            refs: 0x23ef6 0x23f5f
+0x023f67  'Druid'                                            refs: 
+0x023f6d  'War Monk'                                         refs: 
+0x023f76  'Warrior Mage'                                     refs: 
+0x023f83  'Magician'                                         refs: 0x23f1f
+0x023f8c  'Assassin'                                         refs: 
+0x023f95  'Wind Mage'                                        refs: 
+0x023f9f  'Ranger'                                           refs: 
+0x023fa6  'Draconian'                                        refs: 0x23f2d 0x23f2e 0x23fa2 0x23fa3 0x23fa4
+0x023fb0  'Witch'                                            refs: 
+0x023fb6  'Golden One'                                       refs: 
+0x023fc1  'Ninja'                                            refs: 
+0x023fc7  'Rogue'                                            refs: 
+0x023fcd  'Amazon'                                           refs: 
+0x023fd4  'Warlock'                                          refs: 0x23f69
+0x023fdc  'Unknown'                                          refs: 
+0x023fe4  'Illusionist'                                      refs: 0x23f79
+0x023ff0  'Swordsman'                                        refs: 0x23fee
+0x023ffa  'Priestess'                                        refs: 
+0x024004  'Paladin'                                          refs: 0x24002
+0x02400c  'Black Knight'                                     refs: 
+0x024019  'Elven Archer'                                     refs: 0x24017
+0x024026  'Necromancer'                                      refs: 0x24023 0x24024
+0x024032  'Chaos Warrior'                                    refs: 0x2402f 0x24030
+0x024040  'Chosen'                                           refs: 0x2403e
+0x024047  'Trireme'                                          refs: 
+0x02404f  'Galley'                                           refs: 
+0x024056  'Catapult'                                         refs: 0x24053 0x24054
+0x02405f  'Warship'                                          refs: 0x2405d
+0x024067  'Spearmen'                                         refs: 0x24065
+0x024070  'Swordsmen'                                        refs: 
+0x02407a  'Bowmen'                                           refs: 
+0x024081  'Cavalry'                                          refs: 
+0x024089  'Shaman'                                           refs: 0x24087
+0x024090  'Settlers'                                         refs: 
+0x024099  'Berserkers'                                       refs: 0x24097
+0x0240a4  'Halberdiers'                                      refs: 0x240a2
+0x0240b0  'Priests'                                          refs: 0x240ae
+0x0240b8  'Magicians'                                        refs: 0x240b6
+0x0240c2  'Engineers'                                        refs: 0x240c0
+0x0240cc  'Centaurs'                                         refs: 0x24062 0x240ca
+0x0240d5  'Manticores'                                       refs: 0x240d3
+0x0240e0  'Minotaurs'                                        refs: 0x240dd 0x240de
+0x0240ea  'Nightblades'                                      refs: 0x240e8
+0x0240f6  'Warlocks'                                         refs: 0x240f2 0x240f3 0x240f4
+0x0240ff  'Nightmares'                                       refs: 0x240fd
+0x02410a  'Doom Drakes'                                      refs: 0x24107 0x24108
+0x024116  'Air Ship'                                         refs: 0x240a0 0x240a1 0x24113 0x24114
+0x02411f  'Hammerhands'                                      refs: 0x2411d
+0x02412b  'Steam Cannon'                                     refs: 0x24128 0x24129
+0x024138  'Golem'                                            refs: 
+0x02413e  'Wolf Riders'                                      refs: 0x240c7 0x240c8 0x240c9
+0x02414a  'Slingers'                                         refs: 0x24148
+0x024153  'Longbowmen'                                       refs: 0x24151
+0x02415e  'Elven Lords'                                      refs: 
+0x02416a  'Pegasai'                                          refs: 0x24167 0x24168
+0x024172  'Pikemen'                                          refs: 0x24103
+0x02417a  'Paladins'                                         refs: 
+0x024183  'Stag Beetle'                                      refs: 0x24181
+0x02418f  'Javelineers'                                      refs: 
+0x02419b  'Dragon Turtle'                                    refs: 0x24199
+0x0241a9  'Horsebowmen'                                      refs: 
+0x0241b5  'Rangers'                                          refs: 
+0x0241bd  'Griffins'                                         refs: 0x241bb
+0x0241c6  'Wyvern Riders'                                    refs: 0x241c4
+0x0241d4  'War Trolls'                                       refs: 0x241d2
+0x0241df  'War Mammoths'                                     refs: 0x241dd
+0x0241ec  'Magic Spirit'                                     refs: 0x241ea
+0x0241f9  'Hell Hounds'                                      refs: 0x24189 0x2418a 0x2418b 0x241f7
+0x024205  'Gargoyles'                                        refs: 0x24202 0x24203
+0x02420f  'Fire Giant'                                       refs: 0x2420c 0x2420d
+0x02421a  'Fire Elemental'                                   refs: 0x241a4 0x24218
+0x024229  'Chaos Spawn'                                      refs: 0x241be
+0x024235  'Chimera'                                          refs: 
+0x02423d  'Doom Bat'                                         refs: 
+0x024246  'Efreet'                                           refs: 0x241cf 0x241d0 0x241d1 0x24244
+0x02424d  'Hydra'                                            refs: 0x24249 0x2424a 0x2424b
+0x024253  'Great Drake'                                      refs: 
+0x02425f  'Skeletons'                                        refs: 
+0x024269  'Ghouls'                                           refs: 0x24267
+0x024270  'Night Stalker'                                    refs: 0x24200 0x24207 0x2426e
+0x02427e  'Werewolves'                                       refs: 0x2427b 0x2427c
+0x024289  'Demon'                                            refs: 0x24286 0x24287
+0x02428f  'Wraiths'                                          refs: 
+0x024297  'Shadow Demons'                                    refs: 0x24295
+0x0242a5  'Death Knights'                                    refs: 0x242a3
+0x0242b3  'Demon Lord'                                       refs: 0x2424f 0x24250 0x242b1
+0x0242be  'Zombies'                                          refs: 0x2429c
+0x0242c6  'Unicorns'                                         refs: 0x242c3 0x242c4
+0x0242cf  'Guardian Spirit'                                  refs: 0x242cd
+0x0242df  'Angel'                                            refs: 0x242dd
+0x0242e5  'Arch Angel'                                       refs: 
+0x0242f0  'War Bears'                                        refs: 
+0x0242fa  'Sprites'                                          refs: 0x242f8
+0x024302  'Cockatrices'                                      refs: 0x242ff 0x24300
+0x02430e  'Basilisk'                                         refs: 0x2430b 0x2430c
+0x024317  'Giant Spiders'                                    refs: 
+0x024325  'Stone Giant'                                      refs: 0x242b0 0x24323
+0x024331  'Colossus'                                         refs: 0x2432f
+0x02433a  'Gorgons'                                          refs: 0x24338
+0x024342  'Earth Elemental'                                  refs: 0x24340
+0x024352  'Behemoth'                                         refs: 
+0x02435b  'Great Wyrm'                                       refs: 
+0x024366  'Floating Island'                                  refs: 
+0x024376  'Phantom Beast'                                    refs: 
+0x024384  'Phantom Warriors'                                 refs: 0x24382
+0x024395  'Storm Giant'                                      refs: 0x24393
+0x0243a1  'Air Elemental'                                    refs: 0x2439f
+0x0243af  'Djinn'                                            refs: 0x24345
+0x0243b5  'Sky Drake'                                        refs: 
+0x0243bf  'Nagas'                                            refs: 
+0x0243c5  'Beastmen'                                         refs: 0x243a3 0x243c3
+0x0243ce  'Dark Elf'                                         refs: 
+0x0243d7  'Dwarven'                                          refs: 
+0x0243df  'Gnoll'                                            refs: 
+0x0243e5  'Halfling'                                         refs: 
+0x0243ee  'High Elf'                                         refs: 
+0x0243f7  'High Men'                                         refs: 0x24381
+0x024400  'Klackon'                                          refs: 
+0x024408  'Lizardman'                                        refs: 
+0x024412  'Nomad'                                            refs: 
+0x02441c  'Troll'                                            refs: 
+0x024422  'Arcane'                                           refs: 
+0x024429  'Nature'                                           refs: 
+0x024430  'Sorcery'                                          refs: 
+0x024438  'Chaos'                                            refs: 0x243c9 0x24436
+0x02443e  'Death'                                            refs: 0x243c8 0x2443c
+0x024444  'Alchemy'                                          refs: 
+0x02444c  'Warlord'                                          refs: 0x2444a
+0x024454  'Chaos Mastery'                                    refs: 
+0x024462  'Nature Mastery'                                   refs: 0x24460
+0x024471  'Sorcery Mastery'                                  refs: 0x2446f
+0x024481  'Infernal Power'                                   refs: 0x2447f
+0x024490  'Divine Power'                                     refs: 0x2448d 0x2448e
+0x02449d  'Sage Master'                                      refs: 0x2449a 0x2449b
+0x0244a9  'Channeler'                                        refs: 0x244a6 0x244a7
+0x0244b3  'Myrran'                                           refs: 0x244b0 0x244b1
+0x0244ba  'Archmage'                                         refs: 
+0x0244c3  'Mana Focusing'                                    refs: 
+0x0244d1  'Node Mastery'                                     refs: 
+0x0244de  'Famous'                                           refs: 0x244dc
+0x0244e5  'Runemaster'                                       refs: 0x244e3
+0x0244f0  'Conjurer'                                         refs: 0x244ed 0x244ee
+0x0244f9  'Charismatic'                                      refs: 0x2447d 0x2447e 0x244f6 0x244f7
+0x024505  'Artificer'                                        refs: 
+0x02450f  'CONFIG.MOM'                                       refs: 0x2450c 0x2450d
+0x024549  'Initializing Roland Drivers...$'                  refs: 
+0x024569  'SAVE'                                             refs: 
+0x02456e  '.GAM'                                             refs: 
+0x024573  'MAGIC.SET'                                        refs: 
+0x024580  'FONTS.LBX'                                        refs: 
+0x02458a  'music'                                            refs: 
+0x024590  'Thank you for playing Master of Magic!'           refs: 
+0x0245b7  'MAINSCRN'                                         refs: 0x2454c
+0x0245c0  'VORTEX'                                           refs: 
+0x0245c7  'WIZARDS'                                          refs: 0x24560
+0x0245cf  'SPELLDAT'                                         refs: 
+0x0245e2  'TERRSTAT'                                         refs: 
+0x0245eb  'hlpentry'                                         refs: 
+0x0245f4  'SAVE'                                             refs: 0x245f2
+0x0245f9  '.GAM'                                             refs: 
+0x024601  'MAGIC.SET'                                        refs: 
+0x024636  'bbbbLOAD.LBX'                                     refs: 
+0x024643  'MAGIC.SET'                                        refs: 
+0x024657  'Sound Effects'                                    refs: 
+0x024665  'Background Music'                                 refs: 0x24663
+0x024676  'Event Music'                                      refs: 
+0x024682  'City Spell Events'                                refs: 
+0x024694  'Overland Spell Events'                            refs: 0x24692
+0x0246aa  'Summoning Events'                                 refs: 0x246a8
+0x0246bb  'End of Turn Summary'                              refs: 0x246b9
+0x0246cf  'Raze City'                                        refs: 0x246cd
+0x0246d9  'Random Events'                                    refs: 0x246d7
+0x0246e7  'End of Turn Wait'                                 refs: 0x246e5
+0x0246f8  'Strategic Combat Only'                            refs: 0x246f6
+0x02470e  'Auto Unit Information'                            refs: 0x2470c
+0x024724  'Movement Animations'                              refs: 
+0x024738  'Enemy Moves'                                      refs: 0x246d1 0x24716 0x24736
+0x024744  'Enemy Spells'                                     refs: 0x24741 0x24742
+0x024751  'Spell Book Ordering'                              refs: 0x246d6 0x2474f
+0x024765  'Spell Animations'                                 refs: 
+0x024776  'Show Node Owners'                                 refs: 0x24774
+0x024787  'Expanding Help'                                   refs: 0x24785
+0x024796  'Sound and Music'                                  refs: 0x24794
+0x0247a6  'Messages'                                         refs: 
+0x0247af  'Combat'                                           refs: 0x247ab 0x247ac 0x247ad
+0x0247b6  'Display'                                          refs: 0x247b4
+0x0247be  'hlpentry.lbx'                                     refs: 0x247bc
+0x0247e0  'Merlin'                                           refs: 
+0x0247f6  'Raven'                                            refs: 
+0x02480c  'Sharee'                                           refs: 0x247a9
+0x024822  'Lo Pan'                                           refs: 
+0x024838  'Jafar'                                            refs: 
+0x02484e  'Oberic'                                           refs: 
+0x024864  'Rjak'                                             refs: 
+0x02487a  "Sss'ra"                                           refs: 
+0x024890  'Tauron'                                           refs: 
+0x0248a6  'Freya'                                            refs: 
+0x0248bc  'Horus'                                            refs: 0x24850 0x24851
+0x0248d2  'Ariel'                                            refs: 
+0x0248e8  'Tlaloc'                                           refs: 
+0x0248fe  'Kali'                                             refs: 
+0x024914  'Custom'                                           refs: 
+0x024b2c  'Intro'                                            refs: 
+0x024b37  'Easy'                                             refs: 
+0x024b42  'Normal'                                           refs: 
+0x024b4d  'Hard'                                             refs: 
+0x024b58  'Impossible'                                       refs: 
+0x024b63  'Small'                                            refs: 
+0x024b6a  'Medium'                                           refs: 
+0x024b71  'Large'                                            refs: 
+0x024b78  'Weak'                                             refs: 
+0x024b81  'Normal'                                           refs: 
+0x024b8a  'Powerful'                                         refs: 
+0x024ba3  'Three'                                            refs: 
+0x024bab  'Four'                                             refs: 
+0x024c58  'Life'                                             refs: 
+0x024c62  'Death'                                            refs: 
+0x024c6c  'Chaos'                                            refs: 
+0x024c76  'Nature'                                           refs: 
+0x024c80  'Sorcery'                                          refs: 
+0x024cf4  'Common'                                           refs: 
+0x024cfe  'Uncommon'                                         refs: 
+0x024d08  'Rare'                                             refs: 
+0x024d12  'Very Rare'                                        refs: 
+0x024d1c  'Nature'                                           refs: 
+0x024d26  'Sorcery'                                          refs: 
+0x024d30  'Chaos'                                            refs: 
+0x024d3a  'Life'                                             refs: 
+0x024d44  'Death'                                            refs: 
+0x024d4e  'WIZARDS.EXE'                                      refs: 
+0x024d5a  'JENNY'                                            refs: 
+0x024d60  'LOAD.LBX'                                         refs: 
+0x024d6d  'SAVE'                                             refs: 
+0x024d72  '.GAM'                                             refs: 
+0x024d77  'Copyright  Simtex Software, 1995   V1.31'         refs: 
+0x024da0  'NEWGAME.LBX'                                      refs: 
+0x024dac  'MAGIC.SET'                                        refs: 
+0x024dbc  'Select Wizard'                                    refs: 
+0x024dca  'Select Picture'                                   refs: 
+0x024ddb  "Wizard's Name"                                    refs: 
+0x024de9  'Select Banner'                                    refs: 
+0x024df7  'You can not select a Myrran race unless you have the Myrran special.' refs: 0x24df4 0x24df5
+0x024e3c  'Select Race'                                      refs: 
+0x024e48  'Arcanian Races:'                                  refs: 
+0x024e58  'Myrran Races:'                                    refs: 
+0x024e66  'You need to make all your picks before you can continue' refs: 
+0x024e9e  'You may not select more than 6 special abilities' refs: 
+0x024ecf  'To select '                                       refs: 0x24ecc 0x24ecd
+0x024eda  ' you need:   '                                    refs: 
+0x024ee8  ' picks in '                                       refs: 
+0x024ef3  ' Magic'                                           refs: 
+0x024efa  ' pick'                                            refs: 
+0x024f00  's in any '                                        refs: 
+0x024f0a  ' Realms of Magic'                                 refs: 
+0x024f1b  'Realm of Magic'                                   refs: 
+0x024f2d  ' pick in '                                        refs: 
+0x024f37  'You can not select both Life and Death magic'     refs: 
+0x024f64  'You have already made all your picks'             refs: 
+0x024f89  "You don't have enough picks left to make this selection. You need 2 picks" refs: 0x24f87
+0x024fd3  'hlpentry.lbx'                                     refs: 0x24fd1
+0x024fe0  'You have no picks left in this area, to deselect click on a selected item' refs: 0x24fde
+0x02502a  'Select '                                          refs: 
+0x025032  ' Spells'                                          refs: 
+0x02503d  ' and '                                            refs: 
+0x025116  'BUILDDAT'                                         refs: 
+0x02511f  'Building The Worlds...'                           refs: 
+0x025136  'tower'                                            refs: 
+0x02513c  'chaos node'                                       refs: 0x25139 0x2513a
+0x025147  'nature node'                                      refs: 
+0x025153  'sorcery node'                                     refs: 
+0x025160  'mysterious cave'                                  refs: 
+0x025170  'dungeon'                                          refs: 
+0x025178  'ancient temple'                                   refs: 
+0x025187  'abandoned keep'                                   refs: 
+0x025196  'monster lair'                                     refs: 0x25192 0x25193 0x25194
+0x0251a3  'ancient ruins'                                    refs: 0x251a1
+0x0251b1  'fallen temple'                                    refs: 0x251af
+0x0251bf  'TERRTYPE'                                         refs: 
+0x0251c8  'CITYNAME'                                         refs: 
+0x0251ed  '-----'                                            refs: 
+0x025240  'RESOURCE'                                         refs: 
+0x025556  'FIGUREX'                                          refs: 
+0x02555e  'TILEXXX'                                          refs: 
+0x025566  'CONTXXX'                                          refs: 
+0x025588  'music.lbx'                                        refs: 
+0x025592  'soundfx.lbx'                                      refs: 0x25590
+0x0255a0  'INTRO.LBX'                                        refs: 
+0x0255aa  'Copyright  Simtex Software, 1995   V1.31'         refs: 
+0x0255da  '7777HELP'                                         refs: 
+0x0255e3  'help'                                             refs: 
+0x0256ad  '9Game Designer'                                   refs: 
+0x0256bc  'Steve Barcia'                                     refs: 0x256b9 0x256ba
+0x0256c9  'Programmers'                                      refs: 
+0x0256d5  'Jim Cowlishaw'                                    refs: 0x256d3
+0x0256e3  'Ken Burd'                                         refs: 0x256e1
+0x0256ec  'Grissel Barcia'                                   refs: 
+0x0256fb  'Producer'                                         refs: 
+0x025704  'Doug Caspian-Kaufman'                             refs: 0x25701 0x25702
+0x025719  'Art Director'                                     refs: 
+0x025726  'Jeff Dee'                                         refs: 0x256be 0x256bf 0x25724
+0x02572f  'Artists'                                          refs: 
+0x025737  'Shelly Hollen'                                    refs: 0x25735
+0x025745  'Amanda Dee'                                       refs: 
+0x025750  'Steve Austin'                                     refs: 
+0x02575d  'George Purdy'                                     refs: 
+0x02576a  'Patrick Owens'                                    refs: 0x25767 0x25768
+0x025778  'Music Producer'                                   refs: 0x25776
+0x025787  'The Fat Man'                                      refs: 0x25784 0x25785
+0x025793  'Composer'                                         refs: 0x25722
+0x02579c  'Dave Govett'                                      refs: 0x25731 0x25799 0x2579a
+0x0257a8  'QA Lead'                                          refs: 0x257a6
+0x0257b0  'Destin Strader'                                   refs: 
+0x0257bf  'Play Test'                                        refs: 0x257bb 0x257bc 0x257bd
+0x0257c9  'Mike Balogh'                                      refs: 0x25760 0x257c7
+0x0257d5  'Damon Harris'                                     refs: 
+0x0257e2  'Geoff Gessner'                                    refs: 0x257e0
+0x0257f0  'Tammy Talbott'                                    refs: 0x2577f 0x257ed 0x257ee
+0x0257fe  'Mick Uhl'                                         refs: 0x257fc
+0x025807  'Jim Hendry'                                       refs: 0x25796
+0x025812  'Frank Brown'                                      refs: 0x25810
+0x02581e  'Jim Tricario'                                     refs: 0x257b3
+0x02582b  'Jen MacLean'                                      refs: 
+0x025837  'Brian Wilson'                                     refs: 
+0x025844  'Brian Helleson'                                   refs: 
+0x025853  'Jeff Dinger'                                      refs: 
+0x02585f  'Chris Bowling'                                    refs: 0x257e9 0x257ea 0x2585b 0x2585c 0x2585d
+0x02586d  'Charles Brubaker'                                 refs: 
+0x02587e  'Tom Hughes'                                       refs: 0x2587b 0x2587c
+0x025889  'Sound Effects'                                    refs: 0x25886 0x25887
+0x025897  'Midian'                                           refs: 0x25895
+0x02589e  'Speech'                                           refs: 
+0x0258a5  'Mark Reis'                                        refs: 
+0x0258af  'Peter Woods'                                      refs: 0x258ad
+0x0258bb  'David Ellis'                                      refs: 0x258b8 0x258b9
+0x0258c7  'Manual'                                           refs: 0x258c5
+0x0258ce  'Petra Schlunk'                                    refs: 
+0x0258dc  'Special Thanks'                                   refs: 
+0x0258eb  'Jenny Cowlishaw'                                  refs: 0x258e9
+0x025919  '<Barbarians'                                      refs: 
+0x025925  'Beastmen'                                         refs: 0x25923
+0x02592e  'Dark Elves'                                       refs: 
+0x025939  'Draconians'                                       refs: 0x25936 0x25937
+0x025944  'Dwarves'                                          refs: 0x258cf 0x258d0 0x258dd 0x25942
+0x02594c  'Gnolls'                                           refs: 0x25949 0x2594a
+0x025953  'Halflings'                                        refs: 0x25951
+0x02595d  'High Elves'                                       refs: 0x2595a 0x2595b
+0x025968  'High Men'                                         refs: 0x25965 0x25966
+0x025971  'Klackons'                                         refs: 
+0x02597a  'Lizardmen'                                        refs: 0x25978
+0x025984  'Nomads'                                           refs: 
+0x02598b  'Orcs'                                             refs: 0x25988 0x25989
+0x025990  'Trolls'                                           refs: 0x2598e
+0x025997  'HALOFAM'                                          refs: 0x25995
+0x0259a3  'Hall'                                             refs: 
+0x0259ab  'Fame'                                             refs: 
+0x0259b0  'Master'                                           refs: 
+0x0259b9  ' of the '                                         refs: 
+0x0259d4  'Data'                                             refs: 
+0x0259d9  ' Free: '                                          refs: 
+0x0259e1  ' bytes   Memory'                                  refs: 
+0x0259f1  'k   Worst'                                        refs: 0x2598c 0x259ef
+0x0259fb  'k   EMM: '                                        refs: 0x259f9
+0x025a05  ' blocks'                                          refs: 
+0x025a0d  'Error- game file '                                refs: 0x25a0b
+0x025a1f  ' could not be found'                              refs: 
+0x025a66  'Near Allocation too large by '                    refs: 
+0x025a84  ' bytes'                                           refs: 
+0x025a8b  'Insufficient memory. You need at least '          refs: 0x25a69 0x25a88 0x25a89
+0x025ab3  "K free. Try removing all TSR's."                  refs: 
+0x025ad3  'Dynamic allocation too small for Allocate_Space()' refs: 
+0x025b05  ' of '                                             refs: 
+0x025b0a  ' blocks'                                          refs: 
+0x025b12  'Failed to reload'                                 refs: 0x25b10
+0x025b23  ' Allocate_Next_Block()'                           refs: 
+0x025b3a  ': Short by '                                      refs: 
+0x025b46  'Allocation space has been corrupted for'          refs: 
+0x025b6e  ' (EMM) '                                          refs: 0x25b6c
+0x025bae  '.LBX'                                             refs: 
+0x025bb3  '.LBX [entry '                                     refs: 
+0x025bc3  ' could not be found.'                             refs: 0x25b51
+0x025bd8  ' has been corrupted.'                             refs: 
+0x025bed  'Insufficient memory. You need at least '          refs: 
+0x025c15  "K free. Try removing all TSR's."                  refs: 
+0x025c35  ' was not properly allocated or has been corrupted.' refs: 
+0x025c68  ' failed to reload. Allocation too small by '      refs: 
+0x025c94  ' pages'                                           refs: 
+0x025c9b  ' is not an LBX file'                              refs: 0x25c97 0x25c98 0x25c99
+0x025caf  ' exceeds number of LBX entries'                   refs: 
+0x025cce  ' has an incorrect record size'                    refs: 0x25ccb 0x25ccc
+0x025cec  ' exceeds number of defined records'               refs: 0x25c81
+0x025d0f  ' cannot be reloaded into EMS w/o being first released.' refs: 0x25d0c 0x25d0d
+0x025d46  ' EMM loading error. Insufficient EMM.'            refs: 
+0x025d6c  ' Only pictures may be loaded into reserved EMM'   refs: 
+0x025d9b  ' (Reserved EMM) '                                 refs: 0x25d78 0x25d79
+0x025dac  ' LBX to'                                          refs: 
+0x025db4  ' Vga file animation frames cannot exceed 65536 bytes' refs: 
+0x025df6  'EMMXXXX0'                                         refs: 0x25dd4
+0x025e14  'YO MOMA'                                          refs: 
+0x025e1c  'YO MOMA'                                          refs: 
+0x025e26  'VGAFILEH'                                         refs: 
+0x025e2f  'EMMDATAH'                                         refs: 
+0x025e38  '.LBX'                                             refs: 
+0x025e3d  'EMM reserved exceeded by '                        refs: 
+0x025e57  ' blocks ['                                        refs: 
+0x025e61  '.LBX]'                                            refs: 
+0x025e67  ' reloaded into EMM, diff size ='                  refs: 
+0x025e8a  'EMM 2long'                                        refs: 
+0x025e94  'You must have at least '                          refs: 
+0x025eac  'K of expanded memory.'                            refs: 
+0x025eca  'FONTS.LBX'                                        refs: 
+0x026019  '0hiUxKKQXiw'                                      refs: 
+0x02604a  "RND no 0's"                                       refs: 
+0x026055  'NO_HELP'                                          refs: 0x26053
+0x026060  'SCRDMP00.FLI'                                     refs: 
+0x02606f  'SCRDMP'                                           refs: 
+0x026a58  'NOT IN USE'                                       refs: 
+0x026aa2  'AIDT'                                             refs: 
+0x026ab8  'SNDDRV.LBX'                                       refs: 
+0x026ac3  'FAT.'                                             refs: 
+0x026acb  'BLASTER'                                          refs: 
+0x026ad3  '0123456789ABCDEF'                                 refs: 
+0x026ae4  'You selected an invalid sound driver, '           refs: 
+0x026b0b  'reconfigure hardware options'                     refs: 
+0x026b28  'You selected an invalid digi driver, '            refs: 0x26b26
+0x026b4e  'Sound driver is not a valid XMIDI driver, '       refs: 
+0x026b79  'Digi driver is not a valid DSP driver, '          refs: 
+0x026ba1  'Music '                                           refs: 
+0x026ba8  'I/O parameters are incorrect, '                   refs: 0x26b86
+0x026bc7  'Music I/O parameters are incorrect, '             refs: 0x26b64
+0x026bec  'Digi Driver '                                     refs: 
+0x026bf9  'Not a valid sound file'                           refs: 
+0x026c10  "Couldn't load XMIDI file"                         refs: 
+0x026c29  'Sequence did not register'                        refs: 0x26bb3 0x26bb4
+0x026c43  'Timbre not found'                                 refs: 0x26c40 0x26c41
+0x026c54  'Could not load'                                   refs: 
+0x026c63  'Not a valid'                                      refs: 
+0x026c6f  'Could not load sound file'                        refs: 
+0x026d08  '@@@@ '                                            refs: 
+0x026f6a  '.$$$'                                             refs: 
+0x026f70  '.COM'                                             refs: 
+0x026f75  '.EXE'                                             refs: 
+0x026f7a  'PATH'                                             refs: 

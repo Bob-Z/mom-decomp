@@ -1,0 +1,7381 @@
+{
+  "strings": [
+    {
+      "addr": "0x948d",
+      "text": "SQR="
+    },
+    {
+      "addr": "0xce85",
+      "text": "vy=d"
+    },
+    {
+      "addr": "0x1fdc0",
+      "text": "Test"
+    },
+    {
+      "addr": "0x22438",
+      "text": "&PATH="
+    },
+    {
+      "addr": "0x231b2",
+      "text": "EMMXXXX0"
+    },
+    {
+      "addr": "0x236b0",
+      "text": "VDISK"
+    },
+    {
+      "addr": "0x237f2",
+      "text": "VDISK FAKE"
+    },
+    {
+      "addr": "0x23db0",
+      "text": "wizards.exe"
+    },
+    {
+      "addr": "0x26aa4",
+      "text": "Borland C++ - Copyright 1991 Borland Intl."
+    },
+    {
+      "addr": "0x28a5f",
+      "text": "(#(.(6(=("
+    },
+    {
+      "addr": "0x28a74",
+      "text": "F(Q(\\(f(t(("
+    },
+    {
+      "addr": "0x28b22",
+      "text": "Alchemy"
+    },
+    {
+      "addr": "0x28b2a",
+      "text": "Warlord"
+    },
+    {
+      "addr": "0x28b32",
+      "text": "Chaos Mastery"
+    },
+    {
+      "addr": "0x28b40",
+      "text": "Nature Mastery"
+    },
+    {
+      "addr": "0x28b4f",
+      "text": "Sorcery Mastery"
+    },
+    {
+      "addr": "0x28b5f",
+      "text": "Infernal Power"
+    },
+    {
+      "addr": "0x28b6e",
+      "text": "Divine Power"
+    },
+    {
+      "addr": "0x28b7b",
+      "text": "Sage Master"
+    },
+    {
+      "addr": "0x28b87",
+      "text": "Channeler"
+    },
+    {
+      "addr": "0x28b91",
+      "text": "Myrran"
+    },
+    {
+      "addr": "0x28b98",
+      "text": "Archmage"
+    },
+    {
+      "addr": "0x28ba1",
+      "text": "Mana Focusing"
+    },
+    {
+      "addr": "0x28baf",
+      "text": "Node Mastery"
+    },
+    {
+      "addr": "0x28bbc",
+      "text": "Famous"
+    },
+    {
+      "addr": "0x28bc3",
+      "text": "Runemaster"
+    },
+    {
+      "addr": "0x28bce",
+      "text": "Conjurer"
+    },
+    {
+      "addr": "0x28bd7",
+      "text": "Charismatic"
+    },
+    {
+      "addr": "0x28be3",
+      "text": "Artificer"
+    },
+    {
+      "addr": "0x28bed",
+      "text": "Outpost"
+    },
+    {
+      "addr": "0x28bf5",
+      "text": "Hamlet"
+    },
+    {
+      "addr": "0x28bfc",
+      "text": "Village"
+    },
+    {
+      "addr": "0x28c04",
+      "text": "Town"
+    },
+    {
+      "addr": "0x28c09",
+      "text": "City"
+    },
+    {
+      "addr": "0x28c0e",
+      "text": "Capital"
+    },
+    {
+      "addr": "0x28c16",
+      "text": "Summoning Circle"
+    },
+    {
+      "addr": "0x28c27",
+      "text": "Earth Gate"
+    },
+    {
+      "addr": "0x28c32",
+      "text": "Stream Of Life"
+    },
+    {
+      "addr": "0x28c41",
+      "text": "Astral Gate"
+    },
+    {
+      "addr": "0x28c4d",
+      "text": "Fortress"
+    },
+    {
+      "addr": "0x28c56",
+      "text": "Dark Rituals"
+    },
+    {
+      "addr": "0x28c63",
+      "text": "Altar of Battle"
+    },
+    {
+      "addr": "0x28c73",
+      "text": "Dwarf"
+    },
+    {
+      "addr": "0x28c79",
+      "text": "Barbarian"
+    },
+    {
+      "addr": "0x28c83",
+      "text": "Sage"
+    },
+    {
+      "addr": "0x28c88",
+      "text": "Dervish"
+    },
+    {
+      "addr": "0x28c90",
+      "text": "Beastmaster"
+    },
+    {
+      "addr": "0x28c9c",
+      "text": "Bard"
+    },
+    {
+      "addr": "0x28ca1",
+      "text": "Orc Warrior"
+    },
+    {
+      "addr": "0x28cad",
+      "text": "Healer"
+    },
+    {
+      "addr": "0x28cb4",
+      "text": "Huntress"
+    },
+    {
+      "addr": "0x28cbd",
+      "text": "Thief"
+    },
+    {
+      "addr": "0x28cc3",
+      "text": "Druid"
+    },
+    {
+      "addr": "0x28cc9",
+      "text": "War Monk"
+    },
+    {
+      "addr": "0x28cd2",
+      "text": "Warrior Mage"
+    },
+    {
+      "addr": "0x28cdf",
+      "text": "Magician"
+    },
+    {
+      "addr": "0x28ce8",
+      "text": "Assassin"
+    },
+    {
+      "addr": "0x28cf1",
+      "text": "Wind Mage"
+    },
+    {
+      "addr": "0x28cfb",
+      "text": "Ranger"
+    },
+    {
+      "addr": "0x28d02",
+      "text": "Draconian"
+    },
+    {
+      "addr": "0x28d0c",
+      "text": "Witch"
+    },
+    {
+      "addr": "0x28d12",
+      "text": "Golden One"
+    },
+    {
+      "addr": "0x28d1d",
+      "text": "Ninja"
+    },
+    {
+      "addr": "0x28d23",
+      "text": "Rogue"
+    },
+    {
+      "addr": "0x28d29",
+      "text": "Amazon"
+    },
+    {
+      "addr": "0x28d30",
+      "text": "Warlock"
+    },
+    {
+      "addr": "0x28d38",
+      "text": "Unknown"
+    },
+    {
+      "addr": "0x28d40",
+      "text": "Illusionist"
+    },
+    {
+      "addr": "0x28d4c",
+      "text": "Swordsman"
+    },
+    {
+      "addr": "0x28d56",
+      "text": "Priestess"
+    },
+    {
+      "addr": "0x28d60",
+      "text": "Paladin"
+    },
+    {
+      "addr": "0x28d68",
+      "text": "Black Knight"
+    },
+    {
+      "addr": "0x28d75",
+      "text": "Elven Archer"
+    },
+    {
+      "addr": "0x28d82",
+      "text": "Necromancer"
+    },
+    {
+      "addr": "0x28d8e",
+      "text": "Chaos Warrior"
+    },
+    {
+      "addr": "0x28d9c",
+      "text": "Chosen"
+    },
+    {
+      "addr": "0x28da3",
+      "text": "Trireme"
+    },
+    {
+      "addr": "0x28dab",
+      "text": "Galley"
+    },
+    {
+      "addr": "0x28db2",
+      "text": "Catapult"
+    },
+    {
+      "addr": "0x28dbb",
+      "text": "Warship"
+    },
+    {
+      "addr": "0x28dc3",
+      "text": "Spearmen"
+    },
+    {
+      "addr": "0x28dcc",
+      "text": "Swordsmen"
+    },
+    {
+      "addr": "0x28dd6",
+      "text": "Bowmen"
+    },
+    {
+      "addr": "0x28ddd",
+      "text": "Cavalry"
+    },
+    {
+      "addr": "0x28de5",
+      "text": "Shaman"
+    },
+    {
+      "addr": "0x28dec",
+      "text": "Settlers"
+    },
+    {
+      "addr": "0x28df5",
+      "text": "Berserkers"
+    },
+    {
+      "addr": "0x28e00",
+      "text": "Halberdiers"
+    },
+    {
+      "addr": "0x28e0c",
+      "text": "Priests"
+    },
+    {
+      "addr": "0x28e14",
+      "text": "Magicians"
+    },
+    {
+      "addr": "0x28e1e",
+      "text": "Engineers"
+    },
+    {
+      "addr": "0x28e28",
+      "text": "Centaurs"
+    },
+    {
+      "addr": "0x28e31",
+      "text": "Manticores"
+    },
+    {
+      "addr": "0x28e3c",
+      "text": "Minotaurs"
+    },
+    {
+      "addr": "0x28e46",
+      "text": "Nightblades"
+    },
+    {
+      "addr": "0x28e52",
+      "text": "Warlocks"
+    },
+    {
+      "addr": "0x28e5b",
+      "text": "Nightmares"
+    },
+    {
+      "addr": "0x28e66",
+      "text": "Doom Drakes"
+    },
+    {
+      "addr": "0x28e72",
+      "text": "Air Ship"
+    },
+    {
+      "addr": "0x28e7b",
+      "text": "Hammerhands"
+    },
+    {
+      "addr": "0x28e87",
+      "text": "Steam Cannon"
+    },
+    {
+      "addr": "0x28e94",
+      "text": "Golem"
+    },
+    {
+      "addr": "0x28e9a",
+      "text": "Wolf Riders"
+    },
+    {
+      "addr": "0x28ea6",
+      "text": "Slingers"
+    },
+    {
+      "addr": "0x28eaf",
+      "text": "Longbowmen"
+    },
+    {
+      "addr": "0x28eba",
+      "text": "Elven Lords"
+    },
+    {
+      "addr": "0x28ec6",
+      "text": "Pegasai"
+    },
+    {
+      "addr": "0x28ece",
+      "text": "Pikemen"
+    },
+    {
+      "addr": "0x28ed6",
+      "text": "Paladins"
+    },
+    {
+      "addr": "0x28edf",
+      "text": "Stag Beetle"
+    },
+    {
+      "addr": "0x28eeb",
+      "text": "Javelineers"
+    },
+    {
+      "addr": "0x28ef7",
+      "text": "Dragon Turtle"
+    },
+    {
+      "addr": "0x28f05",
+      "text": "Horsebowmen"
+    },
+    {
+      "addr": "0x28f11",
+      "text": "Rangers"
+    },
+    {
+      "addr": "0x28f19",
+      "text": "Griffins"
+    },
+    {
+      "addr": "0x28f22",
+      "text": "Wyvern Riders"
+    },
+    {
+      "addr": "0x28f30",
+      "text": "War Trolls"
+    },
+    {
+      "addr": "0x28f3b",
+      "text": "War Mammoths"
+    },
+    {
+      "addr": "0x28f48",
+      "text": "Magic Spirit"
+    },
+    {
+      "addr": "0x28f55",
+      "text": "Hell Hounds"
+    },
+    {
+      "addr": "0x28f61",
+      "text": "Gargoyles"
+    },
+    {
+      "addr": "0x28f6b",
+      "text": "Fire Giant"
+    },
+    {
+      "addr": "0x28f76",
+      "text": "Fire Elemental"
+    },
+    {
+      "addr": "0x28f85",
+      "text": "Chaos Spawn"
+    },
+    {
+      "addr": "0x28f91",
+      "text": "Chimera"
+    },
+    {
+      "addr": "0x28f99",
+      "text": "Doom Bat"
+    },
+    {
+      "addr": "0x28fa2",
+      "text": "Efreet"
+    },
+    {
+      "addr": "0x28fa9",
+      "text": "Hydra"
+    },
+    {
+      "addr": "0x28faf",
+      "text": "Great Drake"
+    },
+    {
+      "addr": "0x28fbb",
+      "text": "Skeletons"
+    },
+    {
+      "addr": "0x28fc5",
+      "text": "Ghouls"
+    },
+    {
+      "addr": "0x28fcc",
+      "text": "Night Stalker"
+    },
+    {
+      "addr": "0x28fda",
+      "text": "Werewolves"
+    },
+    {
+      "addr": "0x28fe5",
+      "text": "Demon"
+    },
+    {
+      "addr": "0x28feb",
+      "text": "Wraiths"
+    },
+    {
+      "addr": "0x28ff3",
+      "text": "Shadow Demons"
+    },
+    {
+      "addr": "0x29001",
+      "text": "Death Knights"
+    },
+    {
+      "addr": "0x2900f",
+      "text": "Demon Lord"
+    },
+    {
+      "addr": "0x2901a",
+      "text": "Zombies"
+    },
+    {
+      "addr": "0x29022",
+      "text": "Unicorns"
+    },
+    {
+      "addr": "0x2902b",
+      "text": "Guardian Spirit"
+    },
+    {
+      "addr": "0x2903b",
+      "text": "Angel"
+    },
+    {
+      "addr": "0x29041",
+      "text": "Arch Angel"
+    },
+    {
+      "addr": "0x2904c",
+      "text": "War Bears"
+    },
+    {
+      "addr": "0x29056",
+      "text": "Sprites"
+    },
+    {
+      "addr": "0x2905e",
+      "text": "Cockatrices"
+    },
+    {
+      "addr": "0x2906a",
+      "text": "Basilisk"
+    },
+    {
+      "addr": "0x29073",
+      "text": "Giant Spiders"
+    },
+    {
+      "addr": "0x29081",
+      "text": "Stone Giant"
+    },
+    {
+      "addr": "0x2908d",
+      "text": "Colossus"
+    },
+    {
+      "addr": "0x29096",
+      "text": "Gorgons"
+    },
+    {
+      "addr": "0x2909e",
+      "text": "Earth Elemental"
+    },
+    {
+      "addr": "0x290ae",
+      "text": "Behemoth"
+    },
+    {
+      "addr": "0x290b7",
+      "text": "Great Wyrm"
+    },
+    {
+      "addr": "0x290c2",
+      "text": "Floating Island"
+    },
+    {
+      "addr": "0x290d2",
+      "text": "Phantom Beast"
+    },
+    {
+      "addr": "0x290e0",
+      "text": "Phantom Warriors"
+    },
+    {
+      "addr": "0x290f1",
+      "text": "Storm Giant"
+    },
+    {
+      "addr": "0x290fd",
+      "text": "Air Elemental"
+    },
+    {
+      "addr": "0x2910b",
+      "text": "Djinn"
+    },
+    {
+      "addr": "0x29111",
+      "text": "Sky Drake"
+    },
+    {
+      "addr": "0x2911b",
+      "text": "Nagas"
+    },
+    {
+      "addr": "0x29121",
+      "text": "Beastmen"
+    },
+    {
+      "addr": "0x2912a",
+      "text": "Dark Elf"
+    },
+    {
+      "addr": "0x29133",
+      "text": "Dwarven"
+    },
+    {
+      "addr": "0x2913b",
+      "text": "Gnoll"
+    },
+    {
+      "addr": "0x29141",
+      "text": "Halfling"
+    },
+    {
+      "addr": "0x2914a",
+      "text": "High Elf"
+    },
+    {
+      "addr": "0x29153",
+      "text": "High Men"
+    },
+    {
+      "addr": "0x2915c",
+      "text": "Klackon"
+    },
+    {
+      "addr": "0x29164",
+      "text": "Lizardman"
+    },
+    {
+      "addr": "0x2916e",
+      "text": "Nomad"
+    },
+    {
+      "addr": "0x29178",
+      "text": "Troll"
+    },
+    {
+      "addr": "0x2917e",
+      "text": "Arcane"
+    },
+    {
+      "addr": "0x29185",
+      "text": "Nature"
+    },
+    {
+      "addr": "0x2918c",
+      "text": "Sorcery"
+    },
+    {
+      "addr": "0x29194",
+      "text": "Chaos"
+    },
+    {
+      "addr": "0x2919a",
+      "text": "Death"
+    },
+    {
+      "addr": "0x291a0",
+      "text": "Wall of Fire"
+    },
+    {
+      "addr": "0x291ad",
+      "text": "Chaos Rift"
+    },
+    {
+      "addr": "0x291b8",
+      "text": "Evil Presence"
+    },
+    {
+      "addr": "0x291c6",
+      "text": "Cursed Lands"
+    },
+    {
+      "addr": "0x291d3",
+      "text": "Pestilence"
+    },
+    {
+      "addr": "0x291de",
+      "text": "Cloud of Shadow"
+    },
+    {
+      "addr": "0x291ee",
+      "text": "Famine"
+    },
+    {
+      "addr": "0x291f5",
+      "text": "Flying"
+    },
+    {
+      "addr": "0x291fc",
+      "text": "Nature Ward"
+    },
+    {
+      "addr": "0x29208",
+      "text": "Sorcery Ward"
+    },
+    {
+      "addr": "0x29215",
+      "text": "Chaos Ward"
+    },
+    {
+      "addr": "0x29220",
+      "text": "Life Ward"
+    },
+    {
+      "addr": "0x2922a",
+      "text": "Death Ward"
+    },
+    {
+      "addr": "0x29235",
+      "text": "Nature's Eye"
+    },
+    {
+      "addr": "0x29242",
+      "text": "Stream of Life"
+    },
+    {
+      "addr": "0x29251",
+      "text": "Gaia's Blessing"
+    },
+    {
+      "addr": "0x29261",
+      "text": "Inspirations"
+    },
+    {
+      "addr": "0x2926e",
+      "text": "Prosperity"
+    },
+    {
+      "addr": "0x29279",
+      "text": "Heavenly Light"
+    },
+    {
+      "addr": "0x29288",
+      "text": "Consecration"
+    },
+    {
+      "addr": "0x29295",
+      "text": "Wall of Darkness"
+    },
+    {
+      "addr": "0x292a6",
+      "text": "Nightshade"
+    },
+    {
+      "addr": "0x292b1",
+      "text": "Maniacal"
+    },
+    {
+      "addr": "0x292ba",
+      "text": "Ruthless"
+    },
+    {
+      "addr": "0x292c3",
+      "text": "Aggressive"
+    },
+    {
+      "addr": "0x292ce",
+      "text": "Chaotic"
+    },
+    {
+      "addr": "0x292d6",
+      "text": "Lawful"
+    },
+    {
+      "addr": "0x292dd",
+      "text": "Peaceful"
+    },
+    {
+      "addr": "0x292e6",
+      "text": "Pragmatist"
+    },
+    {
+      "addr": "0x292f1",
+      "text": "Militarist"
+    },
+    {
+      "addr": "0x292fc",
+      "text": "Theurgist"
+    },
+    {
+      "addr": "0x29306",
+      "text": "Perfectionist"
+    },
+    {
+      "addr": "0x29314",
+      "text": "Expansionist"
+    },
+    {
+      "addr": "0x29321",
+      "text": "CONFIG.MOM"
+    },
+    {
+      "addr": "0x2935b",
+      "text": "Initializing Roland Drivers...$"
+    },
+    {
+      "addr": "0x2937b",
+      "text": "SAVE"
+    },
+    {
+      "addr": "0x29380",
+      "text": ".GAM"
+    },
+    {
+      "addr": "0x29385",
+      "text": "MAGIC.SET"
+    },
+    {
+      "addr": "0x29392",
+      "text": "FONTS.LBX"
+    },
+    {
+      "addr": "0x2939c",
+      "text": "OVERXYZ"
+    },
+    {
+      "addr": "0x293a4",
+      "text": "SAVE"
+    },
+    {
+      "addr": "0x293a9",
+      "text": ".GAM"
+    },
+    {
+      "addr": "0x293b1",
+      "text": "MAGIC.SET"
+    },
+    {
+      "addr": "0x293be",
+      "text": "MAIN.LBX"
+    },
+    {
+      "addr": "0x293c7",
+      "text": "BACKGRND.LBX"
+    },
+    {
+      "addr": "0x293d4",
+      "text": "UNITS1.LBX"
+    },
+    {
+      "addr": "0x293df",
+      "text": "UNITS2.LBX"
+    },
+    {
+      "addr": "0x293ea",
+      "text": "UNITVIEW.LBX"
+    },
+    {
+      "addr": "0x293f7",
+      "text": "SPECIAL.LBX"
+    },
+    {
+      "addr": "0x29403",
+      "text": "SPECIAL2.LBX"
+    },
+    {
+      "addr": "0x29410",
+      "text": "ITEMS.LBX"
+    },
+    {
+      "addr": "0x2941a",
+      "text": "CHRIVER.LBX"
+    },
+    {
+      "addr": "0x29426",
+      "text": "ITEMISC.LBX"
+    },
+    {
+      "addr": "0x29432",
+      "text": "CITYSCAP.LBX"
+    },
+    {
+      "addr": "0x2943f",
+      "text": "MAPBACK.LBX"
+    },
+    {
+      "addr": "0x2944b",
+      "text": "CMBMAGIC.LBX"
+    },
+    {
+      "addr": "0x29458",
+      "text": "CMBTCITY.LBX"
+    },
+    {
+      "addr": "0x29465",
+      "text": "CITYWALL.LBX"
+    },
+    {
+      "addr": "0x29472",
+      "text": "TERRAIN.LBX"
+    },
+    {
+      "addr": "0x2947e",
+      "text": "TERRSTAT"
+    },
+    {
+      "addr": "0x29487",
+      "text": "MAPBACK"
+    },
+    {
+      "addr": "0x2948f",
+      "text": "MAIN"
+    },
+    {
+      "addr": "0x29494",
+      "text": "BACKGRND"
+    },
+    {
+      "addr": "0x2949d",
+      "text": "SOUNDFX"
+    },
+    {
+      "addr": "0x294a5",
+      "text": "SPELLDAT.LBX"
+    },
+    {
+      "addr": "0x294b2",
+      "text": "BUILDDAT.LBX"
+    },
+    {
+      "addr": "0x294bf",
+      "text": "UNITS1"
+    },
+    {
+      "addr": "0x294c6",
+      "text": "UNITS2"
+    },
+    {
+      "addr": "0x294cd",
+      "text": "CMBMAGIC"
+    },
+    {
+      "addr": "0x294d6",
+      "text": "CMBTCITY"
+    },
+    {
+      "addr": "0x294df",
+      "text": "CHRIVER"
+    },
+    {
+      "addr": "0x294e7",
+      "text": "CITYWALL"
+    },
+    {
+      "addr": "0x294f0",
+      "text": "CITYSCAP"
+    },
+    {
+      "addr": "0x294f9",
+      "text": "UNITVIEW"
+    },
+    {
+      "addr": "0x29502",
+      "text": "SPECIAL"
+    },
+    {
+      "addr": "0x2950a",
+      "text": "SPECIAL2"
+    },
+    {
+      "addr": "0x29513",
+      "text": "ITEMS"
+    },
+    {
+      "addr": "0x29519",
+      "text": "ITEMISC"
+    },
+    {
+      "addr": "0x29521",
+      "text": "special2"
+    },
+    {
+      "addr": "0x2952c",
+      "text": "population"
+    },
+    {
+      "addr": "0x29537",
+      "text": "production"
+    },
+    {
+      "addr": "0x29542",
+      "text": "city"
+    },
+    {
+      "addr": "0x29547",
+      "text": "walls"
+    },
+    {
+      "addr": "0x29564",
+      "text": " Gold"
+    },
+    {
+      "addr": "0x2956b",
+      "text": " by purchasing "
+    },
+    {
+      "addr": "0x2959c",
+      "text": " spell?"
+    },
+    {
+      "addr": "0x295a4",
+      "text": "You can only sell back one building each turn."
+    },
+    {
+      "addr": "0x2962c",
+      "text": " for "
+    },
+    {
+      "addr": "0x29632",
+      "text": " gold?"
+    },
+    {
+      "addr": "0x29639",
+      "text": "You cannot sell back the "
+    },
+    {
+      "addr": "0x29653",
+      "text": " because it is required by the "
+    },
+    {
+      "addr": "0x29673",
+      "text": "Converts production to gold."
+    },
+    {
+      "addr": "0x29690",
+      "text": "Increases population growth rate."
+    },
+    {
+      "addr": "0x296b2",
+      "text": " of "
+    },
+    {
+      "addr": "0x296b7",
+      "text": " (Plague)"
+    },
+    {
+      "addr": "0x296c1",
+      "text": " (Pop. Boom)"
+    },
+    {
+      "addr": "0x296ce",
+      "text": "Population: "
+    },
+    {
+      "addr": "0x296e5",
+      "text": "Turns"
+    },
+    {
+      "addr": "0x296eb",
+      "text": "Turn"
+    },
+    {
+      "addr": "0x296f8",
+      "text": "The "
+    },
+    {
+      "addr": "0x296fd",
+      "text": " has completed the construction of "
+    },
+    {
+      "addr": "0x29721",
+      "text": "MUSIC"
+    },
+    {
+      "addr": "0x29727",
+      "text": "Name Starting City"
+    },
+    {
+      "addr": "0x2973a",
+      "text": "RELOAD"
+    },
+    {
+      "addr": "0x29745",
+      "text": "city"
+    },
+    {
+      "addr": "0x2974c",
+      "text": "plane"
+    },
+    {
+      "addr": "0x29771",
+      "text": " spell?"
+    },
+    {
+      "addr": "0x29779",
+      "text": " of "
+    },
+    {
+      "addr": "0x2977e",
+      "text": "Units"
+    },
+    {
+      "addr": "0x29784",
+      "text": "No Report"
+    },
+    {
+      "addr": "0x2978e",
+      "text": "Destroyed"
+    },
+    {
+      "addr": "0x29798",
+      "text": "Nightshade"
+    },
+    {
+      "addr": "0x297a8",
+      "text": "HELP"
+    },
+    {
+      "addr": "0x297ad",
+      "text": "LISTDAT"
+    },
+    {
+      "addr": "0x297b7",
+      "text": "Food"
+    },
+    {
+      "addr": "0x297bc",
+      "text": " (Replaced)"
+    },
+    {
+      "addr": "0x297c8",
+      "text": "Production"
+    },
+    {
+      "addr": "0x297d3",
+      "text": "Building Maintenance"
+    },
+    {
+      "addr": "0x297e8",
+      "text": "More"
+    },
+    {
+      "addr": "0x297ed",
+      "text": "Gold"
+    },
+    {
+      "addr": "0x297f2",
+      "text": "Magical Power"
+    },
+    {
+      "addr": "0x29802",
+      "text": "Spell Research"
+    },
+    {
+      "addr": "0x29812",
+      "text": "BUILDESC"
+    },
+    {
+      "addr": "0x2981d",
+      "text": "There are already too many units currently in the city."
+    },
+    {
+      "addr": "0x29855",
+      "text": "There is not enough population to support new construction."
+    },
+    {
+      "addr": "0x29891",
+      "text": "Cancel"
+    },
+    {
+      "addr": "0x2989d",
+      "text": "Spearmen"
+    },
+    {
+      "addr": "0x298a6",
+      "text": "Swordsmen"
+    },
+    {
+      "addr": "0x298f2",
+      "text": "You may not throw any spells while you are banished.  There are at least "
+    },
+    {
+      "addr": "0x2993c",
+      "text": " turns remaining until you may return."
+    },
+    {
+      "addr": "0x29963",
+      "text": "Some units do not have enough food and will die unless you allocate more farmers in a city.  Do you wish to allow them to die?"
+    },
+    {
+      "addr": "0x299e2",
+      "text": "The selected units cannot move on this plane."
+    },
+    {
+      "addr": "0x29a10",
+      "text": "turn"
+    },
+    {
+      "addr": "0x29a26",
+      "text": "MUSIC"
+    },
+    {
+      "addr": "0x29a2c",
+      "text": "Planar Seal prevents your units from changing planes."
+    },
+    {
+      "addr": "0x29a62",
+      "text": "The selected units cannot Planar Travel at this location."
+    },
+    {
+      "addr": "0x29a9c",
+      "text": "The "
+    },
+    {
+      "addr": "0x29aa1",
+      "text": " of "
+    },
+    {
+      "addr": "0x29aa6",
+      "text": " can no longer produce "
+    },
+    {
+      "addr": "0x29ac0",
+      "text": "The Guardian Spirit occupying this node kills your spirit."
+    },
+    {
+      "addr": "0x29bc2",
+      "text": "DCBA@ABCCBA@ABCDBA@ABCDCA@ABCDCB@ABCDCBAABCDCBA@BCDCBA@ACDCBA@ABdcba`abccba`abcdba`abcdca`abcdcb`abcdcbaabcdcba`bcdcba`acdcba`abGP"
+    },
+    {
+      "addr": "0x29c4e",
+      "text": "Moves:"
+    },
+    {
+      "addr": "0x29c56",
+      "text": "Gold"
+    },
+    {
+      "addr": "0x29c5b",
+      "text": "Food"
+    },
+    {
+      "addr": "0x29c60",
+      "text": "Mana"
+    },
+    {
+      "addr": "0x29c65",
+      "text": "Conjunction"
+    },
+    {
+      "addr": "0x29c71",
+      "text": "Bad Moon"
+    },
+    {
+      "addr": "0x29c7a",
+      "text": "Good Moon"
+    },
+    {
+      "addr": "0x29c84",
+      "text": "Mana Short"
+    },
+    {
+      "addr": "0x29c99",
+      "text": "RELOAD"
+    },
+    {
+      "addr": "0x29ca0",
+      "text": "ARMYLIST"
+    },
+    {
+      "addr": "0x29ca9",
+      "text": "The Cities Of "
+    },
+    {
+      "addr": "0x29cb8",
+      "text": "Name"
+    },
+    {
+      "addr": "0x29cbd",
+      "text": "Race"
+    },
+    {
+      "addr": "0x29cc6",
+      "text": "Gold"
+    },
+    {
+      "addr": "0x29ccf",
+      "text": "Producing"
+    },
+    {
+      "addr": "0x29cd9",
+      "text": "Time"
+    },
+    {
+      "addr": "0x29cef",
+      "text": "The Armies Of "
+    },
+    {
+      "addr": "0x29cfe",
+      "text": "UPKEEP"
+    },
+    {
+      "addr": "0x29d05",
+      "text": "ARMYLIST"
+    },
+    {
+      "addr": "0x29d0e",
+      "text": "PORTRAIT"
+    },
+    {
+      "addr": "0x29d23",
+      "text": "Road"
+    },
+    {
+      "addr": "0x29d28",
+      "text": "Building"
+    },
+    {
+      "addr": "0x29d31",
+      "text": "Blocked.  Roads can not be built across large bodies of water."
+    },
+    {
+      "addr": "0x29d70",
+      "text": "It will take "
+    },
+    {
+      "addr": "0x29d7e",
+      "text": " turn"
+    },
+    {
+      "addr": "0x29d86",
+      "text": " to complete the construction of this road."
+    },
+    {
+      "addr": "0x29db7",
+      "text": "Select a"
+    },
+    {
+      "addr": "0x29dc0",
+      "text": " friendly unit "
+    },
+    {
+      "addr": "0x29dd0",
+      "text": " friendly group "
+    },
+    {
+      "addr": "0x29de1",
+      "text": "n enemy unit "
+    },
+    {
+      "addr": "0x29def",
+      "text": "n enemy group "
+    },
+    {
+      "addr": "0x29dfe",
+      "text": " space "
+    },
+    {
+      "addr": "0x29e06",
+      "text": " friendly city "
+    },
+    {
+      "addr": "0x29e16",
+      "text": "n enemy city "
+    },
+    {
+      "addr": "0x29e24",
+      "text": " magic node "
+    },
+    {
+      "addr": "0x29e31",
+      "text": "as the target for "
+    },
+    {
+      "addr": "0x29e48",
+      "text": " spell."
+    },
+    {
+      "addr": "0x29e50",
+      "text": "Casting"
+    },
+    {
+      "addr": "0x29e64",
+      "text": "PORTRAIT"
+    },
+    {
+      "addr": "0x29e72",
+      "text": "Dismiss"
+    },
+    {
+      "addr": "0x29ec1",
+      "text": "Cost"
+    },
+    {
+      "addr": "0x29ece",
+      "text": "Moves"
+    },
+    {
+      "addr": "0x29ed4",
+      "text": "Heads"
+    },
+    {
+      "addr": "0x29eda",
+      "text": "Damage"
+    },
+    {
+      "addr": "0x29ee1",
+      "text": "Upkeep"
+    },
+    {
+      "addr": "0x29ee8",
+      "text": "Melee"
+    },
+    {
+      "addr": "0x29eee",
+      "text": "Range"
+    },
+    {
+      "addr": "0x29ef4",
+      "text": "Armor"
+    },
+    {
+      "addr": "0x29efa",
+      "text": "Resist"
+    },
+    {
+      "addr": "0x29f01",
+      "text": "Hits"
+    },
+    {
+      "addr": "0x29f06",
+      "text": "Maintenance"
+    },
+    {
+      "addr": "0x29f12",
+      "text": "Allows"
+    },
+    {
+      "addr": "0x29f28",
+      "text": "DESTIN"
+    },
+    {
+      "addr": "0x29f33",
+      "text": "Write it up, give me a save game."
+    },
+    {
+      "addr": "0x29f73",
+      "text": " spell."
+    },
+    {
+      "addr": "0x29f7b",
+      "text": "You may not contact other wizards while you are banished."
+    },
+    {
+      "addr": "0x29fb9",
+      "text": "No Spell"
+    },
+    {
+      "addr": "0x29fca",
+      "text": "Casting Skill:"
+    },
+    {
+      "addr": "0x29fdd",
+      "text": "Magic Reserve:"
+    },
+    {
+      "addr": "0x29fec",
+      "text": "Power Base:"
+    },
+    {
+      "addr": "0x29ff8",
+      "text": "Casting:"
+    },
+    {
+      "addr": "0x2a001",
+      "text": "Researching:"
+    },
+    {
+      "addr": "0x2a00e",
+      "text": "Summon To:"
+    },
+    {
+      "addr": "0x2a019",
+      "text": "None"
+    },
+    {
+      "addr": "0x2a01e",
+      "text": "More..."
+    },
+    {
+      "addr": "0x2a02e",
+      "text": "MAGIC"
+    },
+    {
+      "addr": "0x2a034",
+      "text": "LILWIZ"
+    },
+    {
+      "addr": "0x2a05b",
+      "text": "6!6-666:6Hate"
+    },
+    {
+      "addr": "0x2a069",
+      "text": "Troubled"
+    },
+    {
+      "addr": "0x2a072",
+      "text": "Tense"
+    },
+    {
+      "addr": "0x2a078",
+      "text": "Restless"
+    },
+    {
+      "addr": "0x2a081",
+      "text": "Unease"
+    },
+    {
+      "addr": "0x2a088",
+      "text": "Neutral"
+    },
+    {
+      "addr": "0x2a090",
+      "text": "Relaxed"
+    },
+    {
+      "addr": "0x2a098",
+      "text": "Calm"
+    },
+    {
+      "addr": "0x2a09d",
+      "text": "Peaceful"
+    },
+    {
+      "addr": "0x2a0a6",
+      "text": "Friendly"
+    },
+    {
+      "addr": "0x2a0af",
+      "text": "Harmony"
+    },
+    {
+      "addr": "0x2a0b7",
+      "text": "No Treaty"
+    },
+    {
+      "addr": "0x2a0c1",
+      "text": "Wizard Pact"
+    },
+    {
+      "addr": "0x2a0cd",
+      "text": "Alliance"
+    },
+    {
+      "addr": "0x2a0da",
+      "text": "Final War"
+    },
+    {
+      "addr": "0x2a0e8",
+      "text": "Relations:"
+    },
+    {
+      "addr": "0x2a0f3",
+      "text": "Treaties:"
+    },
+    {
+      "addr": "0x2a0fd",
+      "text": "Personality:"
+    },
+    {
+      "addr": "0x2a10a",
+      "text": "Objective:"
+    },
+    {
+      "addr": "0x2a11b",
+      "text": "Fame"
+    },
+    {
+      "addr": "0x2a128",
+      "text": "Heroes"
+    },
+    {
+      "addr": "0x2a133",
+      "text": "LILWIZ"
+    },
+    {
+      "addr": "0x2a13a",
+      "text": "MAGIC"
+    },
+    {
+      "addr": "0x2a142",
+      "text": "Same Location"
+    },
+    {
+      "addr": "0x2a150",
+      "text": "Item Teleport"
+    },
+    {
+      "addr": "0x2a164",
+      "text": "ARMYLIST"
+    },
+    {
+      "addr": "0x2a16d",
+      "text": "PORTRAIT"
+    },
+    {
+      "addr": "0x2a195",
+      "text": " and gain "
+    },
+    {
+      "addr": "0x2a1a0",
+      "text": " mana crystals?"
+    },
+    {
+      "addr": "0x2a1f2",
+      "text": "You do not have enough mana crystals to transfer this item."
+    },
+    {
+      "addr": "0x2a232",
+      "text": "This unit will drown if the item is removed."
+    },
+    {
+      "addr": "0x2a264",
+      "text": "Surveyor"
+    },
+    {
+      "addr": "0x2a273",
+      "text": "Cartographer"
+    },
+    {
+      "addr": "0x2a283",
+      "text": "Apprentice"
+    },
+    {
+      "addr": "0x2a291",
+      "text": "Historian"
+    },
+    {
+      "addr": "0x2a29e",
+      "text": "Astrologer"
+    },
+    {
+      "addr": "0x2a2ac",
+      "text": "Chancellor"
+    },
+    {
+      "addr": "0x2a2ba",
+      "text": "Tax Collector"
+    },
+    {
+      "addr": "0x2a2cb",
+      "text": "Grand Vizier"
+    },
+    {
+      "addr": "0x2a2dd",
+      "text": "Mirror"
+    },
+    {
+      "addr": "0x2a2e7",
+      "text": "Select An Advisor"
+    },
+    {
+      "addr": "0x2a2f9",
+      "text": " gold,"
+    },
+    {
+      "addr": "0x2a300",
+      "text": "% unrest"
+    },
+    {
+      "addr": "0x2a337",
+      "text": " Tax Per Population "
+    },
+    {
+      "addr": "0x2a34c",
+      "text": "RELOAD"
+    },
+    {
+      "addr": "0x2a355",
+      "text": "January"
+    },
+    {
+      "addr": "0x2a35d",
+      "text": "February"
+    },
+    {
+      "addr": "0x2a366",
+      "text": "March"
+    },
+    {
+      "addr": "0x2a36c",
+      "text": "April"
+    },
+    {
+      "addr": "0x2a376",
+      "text": "June"
+    },
+    {
+      "addr": "0x2a37b",
+      "text": "July"
+    },
+    {
+      "addr": "0x2a380",
+      "text": "August"
+    },
+    {
+      "addr": "0x2a387",
+      "text": "September"
+    },
+    {
+      "addr": "0x2a391",
+      "text": "October"
+    },
+    {
+      "addr": "0x2a399",
+      "text": "November"
+    },
+    {
+      "addr": "0x2a3a2",
+      "text": "December"
+    },
+    {
+      "addr": "0x2a3ab",
+      "text": "History Of Wizards Power"
+    },
+    {
+      "addr": "0x2a3c4",
+      "text": "Current Status Of Wizards"
+    },
+    {
+      "addr": "0x2a3de",
+      "text": "Army"
+    },
+    {
+      "addr": "0x2a3e3",
+      "text": "Strength"
+    },
+    {
+      "addr": "0x2a3ec",
+      "text": "Magic"
+    },
+    {
+      "addr": "0x2a3f2",
+      "text": "Spell"
+    },
+    {
+      "addr": "0x2a3f8",
+      "text": "Research"
+    },
+    {
+      "addr": "0x2a405",
+      "text": "Neutral"
+    },
+    {
+      "addr": "0x2a40d",
+      "text": "Arcanus"
+    },
+    {
+      "addr": "0x2a415",
+      "text": "Myrror"
+    },
+    {
+      "addr": "0x2a41c",
+      "text": " Plane"
+    },
+    {
+      "addr": "0x2a423",
+      "text": "Do you wish to allow the Grand Vizier to select what buildings your cities create?"
+    },
+    {
+      "addr": "0x2a476",
+      "text": "MUSIC"
+    },
+    {
+      "addr": "0x2a47c",
+      "text": "No more outposts may be built."
+    },
+    {
+      "addr": "0x2a4bc",
+      "text": " spell?"
+    },
+    {
+      "addr": "0x2a4c4",
+      "text": "New Outpost Founded"
+    },
+    {
+      "addr": "0x2a4d8",
+      "text": "Outpost Of "
+    },
+    {
+      "addr": "0x2a4e4",
+      "text": "New Outpost"
+    },
+    {
+      "addr": "0x2aa44",
+      "text": "iC4G"
+    },
+    {
+      "addr": "0x2aa4c",
+      "text": "YCOG"
+    },
+    {
+      "addr": "0x2aa54",
+      "text": "jGoG"
+    },
+    {
+      "addr": "0x2aa9c",
+      "text": "9HFH"
+    },
+    {
+      "addr": "0x2aae3",
+      "text": " +D=I"
+    },
+    {
+      "addr": "0x2aaeb",
+      "text": "@9DVI"
+    },
+    {
+      "addr": "0x2ab04",
+      "text": "Large Shield"
+    },
+    {
+      "addr": "0x2ab11",
+      "text": "Plane Shift"
+    },
+    {
+      "addr": "0x2ab1d",
+      "text": "Wall Crusher"
+    },
+    {
+      "addr": "0x2ab2a",
+      "text": "Healer"
+    },
+    {
+      "addr": "0x2ab31",
+      "text": "Create Outpost"
+    },
+    {
+      "addr": "0x2ab40",
+      "text": "Invisibility"
+    },
+    {
+      "addr": "0x2ab4d",
+      "text": "Create Undead"
+    },
+    {
+      "addr": "0x2ab5b",
+      "text": "Long Range"
+    },
+    {
+      "addr": "0x2ab66",
+      "text": "Land Corruption"
+    },
+    {
+      "addr": "0x2ab76",
+      "text": "Meld With Node"
+    },
+    {
+      "addr": "0x2ab85",
+      "text": "Non Corporeal"
+    },
+    {
+      "addr": "0x2ab93",
+      "text": "Wind Walking"
+    },
+    {
+      "addr": "0x2aba0",
+      "text": "Regeneration"
+    },
+    {
+      "addr": "0x2abad",
+      "text": "Purify"
+    },
+    {
+      "addr": "0x2abb4",
+      "text": "Negate First Strike"
+    },
+    {
+      "addr": "0x2abc8",
+      "text": "Lucky"
+    },
+    {
+      "addr": "0x2abce",
+      "text": "Poison Immunity"
+    },
+    {
+      "addr": "0x2abde",
+      "text": "Fire Immunity"
+    },
+    {
+      "addr": "0x2abec",
+      "text": "Stoning Immunity"
+    },
+    {
+      "addr": "0x2abfd",
+      "text": "Weapon Immunity"
+    },
+    {
+      "addr": "0x2ac0d",
+      "text": "Missiles Immunity"
+    },
+    {
+      "addr": "0x2ac1f",
+      "text": "Illusions Immunity"
+    },
+    {
+      "addr": "0x2ac32",
+      "text": "Cold Immunity"
+    },
+    {
+      "addr": "0x2ac40",
+      "text": "Magic Immunity"
+    },
+    {
+      "addr": "0x2ac4f",
+      "text": "Death Immunity"
+    },
+    {
+      "addr": "0x2ac5e",
+      "text": "Healing Spell"
+    },
+    {
+      "addr": "0x2ac6c",
+      "text": "Fire Ball Spell"
+    },
+    {
+      "addr": "0x2ac7c",
+      "text": "Doombolt Spell"
+    },
+    {
+      "addr": "0x2ac8b",
+      "text": "Immolation"
+    },
+    {
+      "addr": "0x2ac96",
+      "text": "Cause Fear Spell"
+    },
+    {
+      "addr": "0x2aca7",
+      "text": "Web Spell"
+    },
+    {
+      "addr": "0x2acb1",
+      "text": "Resistance To All"
+    },
+    {
+      "addr": "0x2acc3",
+      "text": "Holy Bonus"
+    },
+    {
+      "addr": "0x2acce",
+      "text": "Armor Piercing"
+    },
+    {
+      "addr": "0x2acdd",
+      "text": "Poison"
+    },
+    {
+      "addr": "0x2ace4",
+      "text": "Life Steal"
+    },
+    {
+      "addr": "0x2acef",
+      "text": "Automatic Damage"
+    },
+    {
+      "addr": "0x2ad00",
+      "text": "Destruction"
+    },
+    {
+      "addr": "0x2ad0c",
+      "text": "Illusion"
+    },
+    {
+      "addr": "0x2ad15",
+      "text": "Stoning Touch"
+    },
+    {
+      "addr": "0x2ad23",
+      "text": "Death Touch"
+    },
+    {
+      "addr": "0x2ad2f",
+      "text": "Power Drain"
+    },
+    {
+      "addr": "0x2ad3b",
+      "text": "Dispel Evil"
+    },
+    {
+      "addr": "0x2ad47",
+      "text": "Chaos Channel"
+    },
+    {
+      "addr": "0x2ad55",
+      "text": "Thrown"
+    },
+    {
+      "addr": "0x2ad5c",
+      "text": "Fire Breath"
+    },
+    {
+      "addr": "0x2ad68",
+      "text": "Lightning"
+    },
+    {
+      "addr": "0x2ad72",
+      "text": "Stoning Gaze"
+    },
+    {
+      "addr": "0x2ad7f",
+      "text": "Doom Gaze"
+    },
+    {
+      "addr": "0x2ad89",
+      "text": "Death Gaze"
+    },
+    {
+      "addr": "0x2ad94",
+      "text": "Guardian Wind"
+    },
+    {
+      "addr": "0x2ada2",
+      "text": "Berserk"
+    },
+    {
+      "addr": "0x2adaa",
+      "text": "Cloak Of Fear"
+    },
+    {
+      "addr": "0x2adb8",
+      "text": "Black Channels"
+    },
+    {
+      "addr": "0x2adc7",
+      "text": "Wraith Form"
+    },
+    {
+      "addr": "0x2add3",
+      "text": "Regenerate"
+    },
+    {
+      "addr": "0x2adde",
+      "text": "Path Finding"
+    },
+    {
+      "addr": "0x2adeb",
+      "text": "Water Walking"
+    },
+    {
+      "addr": "0x2adf9",
+      "text": "Elemental Armor"
+    },
+    {
+      "addr": "0x2ae09",
+      "text": "Resist Elements"
+    },
+    {
+      "addr": "0x2ae19",
+      "text": "Stone Skin"
+    },
+    {
+      "addr": "0x2ae24",
+      "text": "Iron Skin"
+    },
+    {
+      "addr": "0x2ae2e",
+      "text": "Endurance"
+    },
+    {
+      "addr": "0x2ae38",
+      "text": "Spell Lock"
+    },
+    {
+      "addr": "0x2ae43",
+      "text": "Flight"
+    },
+    {
+      "addr": "0x2ae4a",
+      "text": "Resist Magic"
+    },
+    {
+      "addr": "0x2ae57",
+      "text": "Flame Blade"
+    },
+    {
+      "addr": "0x2ae63",
+      "text": "Eldritch Weapon"
+    },
+    {
+      "addr": "0x2ae73",
+      "text": "True Sight"
+    },
+    {
+      "addr": "0x2ae7e",
+      "text": "Holy Weapon"
+    },
+    {
+      "addr": "0x2ae8a",
+      "text": "Heroism"
+    },
+    {
+      "addr": "0x2ae92",
+      "text": "Bless"
+    },
+    {
+      "addr": "0x2ae98",
+      "text": "Lion Heart"
+    },
+    {
+      "addr": "0x2aea3",
+      "text": "Giant Strength"
+    },
+    {
+      "addr": "0x2aeb2",
+      "text": "Planar Travel"
+    },
+    {
+      "addr": "0x2aec0",
+      "text": "Holy Armor"
+    },
+    {
+      "addr": "0x2aecb",
+      "text": "Righteousness"
+    },
+    {
+      "addr": "0x2aed9",
+      "text": "Invulnerability"
+    },
+    {
+      "addr": "0x2aee9",
+      "text": "Vertigo"
+    },
+    {
+      "addr": "0x2aef1",
+      "text": "Confusion"
+    },
+    {
+      "addr": "0x2aefb",
+      "text": "Whirlwind"
+    },
+    {
+      "addr": "0x2af05",
+      "text": "Mind Storm"
+    },
+    {
+      "addr": "0x2af10",
+      "text": "Shatter"
+    },
+    {
+      "addr": "0x2af18",
+      "text": "Weakness"
+    },
+    {
+      "addr": "0x2af21",
+      "text": "Black Sleep"
+    },
+    {
+      "addr": "0x2af2d",
+      "text": "Warp Creature"
+    },
+    {
+      "addr": "0x2af3b",
+      "text": "Mind Twist"
+    },
+    {
+      "addr": "0x2af46",
+      "text": "Haste"
+    },
+    {
+      "addr": "0x2af50",
+      "text": "Creature Binding"
+    },
+    {
+      "addr": "0x2af61",
+      "text": "Posession"
+    },
+    {
+      "addr": "0x2af6b",
+      "text": "Merging"
+    },
+    {
+      "addr": "0x2af73",
+      "text": "Recruit"
+    },
+    {
+      "addr": "0x2af7b",
+      "text": "Regular"
+    },
+    {
+      "addr": "0x2af83",
+      "text": "Veteran"
+    },
+    {
+      "addr": "0x2af8b",
+      "text": "Elite"
+    },
+    {
+      "addr": "0x2af91",
+      "text": "Ultra Elite"
+    },
+    {
+      "addr": "0x2af9d",
+      "text": "Champion"
+    },
+    {
+      "addr": "0x2afa6",
+      "text": "Hero"
+    },
+    {
+      "addr": "0x2afab",
+      "text": "Myrmidon"
+    },
+    {
+      "addr": "0x2afb4",
+      "text": "Captain"
+    },
+    {
+      "addr": "0x2afbc",
+      "text": "Commander"
+    },
+    {
+      "addr": "0x2afc6",
+      "text": "Lord"
+    },
+    {
+      "addr": "0x2afcb",
+      "text": "Grand Lord"
+    },
+    {
+      "addr": "0x2afd6",
+      "text": "Super Hero"
+    },
+    {
+      "addr": "0x2afe1",
+      "text": "Demi-God"
+    },
+    {
+      "addr": "0x2aff9",
+      "text": " ep)"
+    },
+    {
+      "addr": "0x2affe",
+      "text": "Leadership"
+    },
+    {
+      "addr": "0x2b00b",
+      "text": "Legendary"
+    },
+    {
+      "addr": "0x2b015",
+      "text": "Blademaster"
+    },
+    {
+      "addr": "0x2b021",
+      "text": "Armsmaster"
+    },
+    {
+      "addr": "0x2b02c",
+      "text": "Constitution"
+    },
+    {
+      "addr": "0x2b039",
+      "text": "Might"
+    },
+    {
+      "addr": "0x2b03f",
+      "text": "Arcane Power"
+    },
+    {
+      "addr": "0x2b04c",
+      "text": "Sage"
+    },
+    {
+      "addr": "0x2b057",
+      "text": "Prayermaster"
+    },
+    {
+      "addr": "0x2b064",
+      "text": "Agility"
+    },
+    {
+      "addr": "0x2b06c",
+      "text": "Charmed"
+    },
+    {
+      "addr": "0x2b074",
+      "text": "Noble"
+    },
+    {
+      "addr": "0x2b07d",
+      "text": "Caster"
+    },
+    {
+      "addr": "0x2b088",
+      "text": "Rock"
+    },
+    {
+      "addr": "0x2b08d",
+      "text": "Arrow"
+    },
+    {
+      "addr": "0x2b093",
+      "text": "Bullet"
+    },
+    {
+      "addr": "0x2b09d",
+      "text": " To Hit"
+    },
+    {
+      "addr": "0x2b0a5",
+      "text": "Construction"
+    },
+    {
+      "addr": "0x2b0b2",
+      "text": "Scouting"
+    },
+    {
+      "addr": "0x2b0bb",
+      "text": "Teleporting"
+    },
+    {
+      "addr": "0x2b0c7",
+      "text": "Pathfinding"
+    },
+    {
+      "addr": "0x2b0d3",
+      "text": "Mountaineer"
+    },
+    {
+      "addr": "0x2b0df",
+      "text": "Forester"
+    },
+    {
+      "addr": "0x2b0e8",
+      "text": "Summon Demons"
+    },
+    {
+      "addr": "0x2b0f6",
+      "text": "Stasis"
+    },
+    {
+      "addr": "0x2b0fd",
+      "text": "Vampiric"
+    },
+    {
+      "addr": "0x2b106",
+      "text": ", life draining"
+    },
+    {
+      "addr": "0x2b116",
+      "text": ", armor piercing"
+    },
+    {
+      "addr": "0x2b127",
+      "text": "Cloak of Fear"
+    },
+    {
+      "addr": "0x2b135",
+      "text": ", as cloak of fear spell"
+    },
+    {
+      "addr": "0x2b14e",
+      "text": ", resist or be disintegrated"
+    },
+    {
+      "addr": "0x2b16b",
+      "text": "Wraithform"
+    },
+    {
+      "addr": "0x2b176",
+      "text": ", as wraithform spell"
+    },
+    {
+      "addr": "0x2b18c",
+      "text": ", as regeneration spell"
+    },
+    {
+      "addr": "0x2b1a4",
+      "text": ", as pathfinding spell"
+    },
+    {
+      "addr": "0x2b1bb",
+      "text": ", as water walking spell"
+    },
+    {
+      "addr": "0x2b1d4",
+      "text": ", as resist elements spell"
+    },
+    {
+      "addr": "0x2b1ef",
+      "text": ", as elemental armor spell"
+    },
+    {
+      "addr": "0x2b20a",
+      "text": "Doom"
+    },
+    {
+      "addr": "0x2b20f",
+      "text": ", ignores armor"
+    },
+    {
+      "addr": "0x2b21f",
+      "text": ", as swiftness spell"
+    },
+    {
+      "addr": "0x2b234",
+      "text": ", doubles attacks"
+    },
+    {
+      "addr": "0x2b246",
+      "text": ", as the invisibility spell"
+    },
+    {
+      "addr": "0x2b262",
+      "text": "Death"
+    },
+    {
+      "addr": "0x2b268",
+      "text": ", save at -3 or die"
+    },
+    {
+      "addr": "0x2b27c",
+      "text": ", as flight spell"
+    },
+    {
+      "addr": "0x2b28e",
+      "text": ", as resist magic spell"
+    },
+    {
+      "addr": "0x2b2a6",
+      "text": ", as magic immunity spell"
+    },
+    {
+      "addr": "0x2b2c0",
+      "text": ", target loses 2-20 mana"
+    },
+    {
+      "addr": "0x2b2d9",
+      "text": "Holy Avenger"
+    },
+    {
+      "addr": "0x2b2e6",
+      "text": ", as bless & dispel evil spell"
+    },
+    {
+      "addr": "0x2b305",
+      "text": ", as true sight spell"
+    },
+    {
+      "addr": "0x2b31b",
+      "text": "Phantasmal"
+    },
+    {
+      "addr": "0x2b326",
+      "text": ", ignores armor & illusion attacks"
+    },
+    {
+      "addr": "0x2b349",
+      "text": "Flaming"
+    },
+    {
+      "addr": "0x2b351",
+      "text": ", +3 attack strength"
+    },
+    {
+      "addr": "0x2b366",
+      "text": ", as bless spell"
+    },
+    {
+      "addr": "0x2b377",
+      "text": ", as lion heart spell"
+    },
+    {
+      "addr": "0x2b38d",
+      "text": "Stoning"
+    },
+    {
+      "addr": "0x2b395",
+      "text": ", resist at -1 or be stoned"
+    },
+    {
+      "addr": "0x2b3b1",
+      "text": ", as planar travel spell"
+    },
+    {
+      "addr": "0x2b3ca",
+      "text": ", as merging spell"
+    },
+    {
+      "addr": "0x2b3dd",
+      "text": ", as righteousness spell"
+    },
+    {
+      "addr": "0x2b3f6",
+      "text": ", as invulnerability spell"
+    },
+    {
+      "addr": "0x2b411",
+      "text": ", as guardian wind spell"
+    },
+    {
+      "addr": "0x2b42a",
+      "text": ", as giant strength spell"
+    },
+    {
+      "addr": "0x2b444",
+      "text": " Attack"
+    },
+    {
+      "addr": "0x2b44c",
+      "text": " Defense"
+    },
+    {
+      "addr": "0x2b455",
+      "text": " Movement"
+    },
+    {
+      "addr": "0x2b45f",
+      "text": " Resistance"
+    },
+    {
+      "addr": "0x2b46b",
+      "text": " Spell Skill"
+    },
+    {
+      "addr": "0x2b47a",
+      "text": " Spell Save"
+    },
+    {
+      "addr": "0x2b488",
+      "text": "Rampaging Monsters"
+    },
+    {
+      "addr": "0x2b49b",
+      "text": "Raiders"
+    },
+    {
+      "addr": "0x2b4a3",
+      "text": " Units"
+    },
+    {
+      "addr": "0x2b4e9",
+      "text": "n iron"
+    },
+    {
+      "addr": "0x2b4f0",
+      "text": " coal"
+    },
+    {
+      "addr": "0x2b4f6",
+      "text": " silver"
+    },
+    {
+      "addr": "0x2b4fe",
+      "text": " gold"
+    },
+    {
+      "addr": "0x2b504",
+      "text": " gem"
+    },
+    {
+      "addr": "0x2b509",
+      "text": " mithril"
+    },
+    {
+      "addr": "0x2b512",
+      "text": "n adamantium"
+    },
+    {
+      "addr": "0x2b51f",
+      "text": " quork"
+    },
+    {
+      "addr": "0x2b526",
+      "text": " crysx"
+    },
+    {
+      "addr": "0x2b52d",
+      "text": "MUSIC"
+    },
+    {
+      "addr": "0x2b533",
+      "text": "EVENTS"
+    },
+    {
+      "addr": "0x2b53a",
+      "text": "EVENTMSG"
+    },
+    {
+      "addr": "0x2b546",
+      "text": " thousand"
+    },
+    {
+      "addr": "0x2b55f",
+      "text": "K\"K1K@KMKSKaKaKaKaKaKaKcKcKaKfKaKtower"
+    },
+    {
+      "addr": "0x2b586",
+      "text": "chaos node"
+    },
+    {
+      "addr": "0x2b591",
+      "text": "nature node"
+    },
+    {
+      "addr": "0x2b59d",
+      "text": "sorcery node"
+    },
+    {
+      "addr": "0x2b5aa",
+      "text": "mysterious cave"
+    },
+    {
+      "addr": "0x2b5ba",
+      "text": "dungeon"
+    },
+    {
+      "addr": "0x2b5c2",
+      "text": "ancient temple"
+    },
+    {
+      "addr": "0x2b5d1",
+      "text": "abandoned keep"
+    },
+    {
+      "addr": "0x2b5e0",
+      "text": "monster lair"
+    },
+    {
+      "addr": "0x2b5ed",
+      "text": "ruins"
+    },
+    {
+      "addr": "0x2b5f3",
+      "text": "fallen temple"
+    },
+    {
+      "addr": "0x2b606",
+      "text": "some"
+    },
+    {
+      "addr": "0x2b60b",
+      "text": "MUSIC"
+    },
+    {
+      "addr": "0x2b611",
+      "text": "You have found "
+    },
+    {
+      "addr": "0x2b623",
+      "text": "  Scouts have spotted "
+    },
+    {
+      "addr": "0x2b63a",
+      "text": " within the "
+    },
+    {
+      "addr": "0x2b647",
+      "text": ".  Do you wish to enter?"
+    },
+    {
+      "addr": "0x2b660",
+      "text": "RELOAD"
+    },
+    {
+      "addr": "0x2b667",
+      "text": "RESOURCE"
+    },
+    {
+      "addr": "0x2b670",
+      "text": "Inside you find "
+    },
+    {
+      "addr": "0x2b681",
+      "text": "absolutely nothing"
+    },
+    {
+      "addr": "0x2b694",
+      "text": " gold"
+    },
+    {
+      "addr": "0x2b69a",
+      "text": " mana crystals"
+    },
+    {
+      "addr": "0x2b6a9",
+      "text": "a prisoner"
+    },
+    {
+      "addr": "0x2b6b4",
+      "text": " spell"
+    },
+    {
+      "addr": "0x2b6bb",
+      "text": " spell book"
+    },
+    {
+      "addr": "0x2b6c7",
+      "text": "a retort of "
+    },
+    {
+      "addr": "0x2b6d4",
+      "text": " and "
+    },
+    {
+      "addr": "0x2b710",
+      "text": "[ Agree    "
+    },
+    {
+      "addr": "0x2b71c",
+      "text": "[ Forget It"
+    },
+    {
+      "addr": "0x2b745",
+      "text": "M[ Propose Treaty"
+    },
+    {
+      "addr": "0x2b757",
+      "text": "[ Threaten/Break Treaty"
+    },
+    {
+      "addr": "0x2b76f",
+      "text": "[ Offer Tribute"
+    },
+    {
+      "addr": "0x2b77f",
+      "text": "[ Exchange Spells"
+    },
+    {
+      "addr": "0x2b791",
+      "text": "[ Good Bye"
+    },
+    {
+      "addr": "0x2b79c",
+      "text": "[ Wizard Pact"
+    },
+    {
+      "addr": "0x2b7aa",
+      "text": "[ Alliance"
+    },
+    {
+      "addr": "0x2b7b5",
+      "text": "[ Peace Treaty"
+    },
+    {
+      "addr": "0x2b7c4",
+      "text": "[ Declaration of War on Another Wizard"
+    },
+    {
+      "addr": "0x2b7eb",
+      "text": "[ Break Alliance With Another Wizard"
+    },
+    {
+      "addr": "0x2b810",
+      "text": "[ Forget It"
+    },
+    {
+      "addr": "0x2b81c",
+      "text": "[ Break Wizard Pact"
+    },
+    {
+      "addr": "0x2b830",
+      "text": "[ Break Alliance"
+    },
+    {
+      "addr": "0x2b841",
+      "text": "[ Threaten To Attack"
+    },
+    {
+      "addr": "0x2b856",
+      "text": "How may I serve you:"
+    },
+    {
+      "addr": "0x2b86b",
+      "text": "You propose a treaty: "
+    },
+    {
+      "addr": "0x2b882",
+      "text": "Your actions: "
+    },
+    {
+      "addr": "0x2b891",
+      "text": " spell"
+    },
+    {
+      "addr": "0x2b898",
+      "text": " gold"
+    },
+    {
+      "addr": "0x2b8a1",
+      "text": "Who should I declare war on?"
+    },
+    {
+      "addr": "0x2b8be",
+      "text": "Who should I break my treaty with?"
+    },
+    {
+      "addr": "0x2b8e1",
+      "text": "Perhaps if you were to throw in "
+    },
+    {
+      "addr": "0x2b902",
+      "text": " we could deal."
+    },
+    {
+      "addr": "0x2b912",
+      "text": "If you also offer me "
+    },
+    {
+      "addr": "0x2b928",
+      "text": " I would accept."
+    },
+    {
+      "addr": "0x2b939",
+      "text": "MUSIC"
+    },
+    {
+      "addr": "0x2b93f",
+      "text": "DIPLOMAC"
+    },
+    {
+      "addr": "0x2b948",
+      "text": "MOODWIZ"
+    },
+    {
+      "addr": "0x2b950",
+      "text": "BACKGRND"
+    },
+    {
+      "addr": "0x2b95f",
+      "text": "OWhat do you offer as tribute?"
+    },
+    {
+      "addr": "0x2b97e",
+      "text": "What type of spell interests you?"
+    },
+    {
+      "addr": "0x2b9a0",
+      "text": "What will you trade for it?"
+    },
+    {
+      "addr": "0x2b9bf",
+      "text": " gold"
+    },
+    {
+      "addr": "0x2b9c5",
+      "text": "[ Spells"
+    },
+    {
+      "addr": "0x2b9ce",
+      "text": "[ Forget It"
+    },
+    {
+      "addr": "0x2b9de",
+      "text": "Accept"
+    },
+    {
+      "addr": "0x2b9e5",
+      "text": "Reject"
+    },
+    {
+      "addr": "0x2b9ec",
+      "text": "Agree"
+    },
+    {
+      "addr": "0x2b9f2",
+      "text": "Forget It"
+    },
+    {
+      "addr": "0x2b9fc",
+      "text": "In exchange you will receive:"
+    },
+    {
+      "addr": "0x2ba1a",
+      "text": "What if we were to also offer "
+    },
+    {
+      "addr": "0x2ba39",
+      "text": "Perhaps you would reconsider if we also provided "
+    },
+    {
+      "addr": "0x2ba6b",
+      "text": " as an incentive"
+    },
+    {
+      "addr": "0x2ba7e",
+      "text": "DIPLOMSG"
+    },
+    {
+      "addr": "0x2ba87",
+      "text": " gold"
+    },
+    {
+      "addr": "0x2ba8d",
+      "text": "Alliance"
+    },
+    {
+      "addr": "0x2ba96",
+      "text": "Wizard Pact"
+    },
+    {
+      "addr": "0x2baa2",
+      "text": "treaty"
+    },
+    {
+      "addr": "0x2baaa",
+      "text": "FIGURE"
+    },
+    {
+      "addr": "0x2bab3",
+      "text": ".LBX"
+    },
+    {
+      "addr": "0x2bad7",
+      "text": " spell?"
+    },
+    {
+      "addr": "0x2badf",
+      "text": "  This unit will die if the spell is removed!"
+    },
+    {
+      "addr": "0x2bb0d",
+      "text": "  This unit and other units will die if the spell is removed!"
+    },
+    {
+      "addr": "0x2bb88",
+      "text": "SOUNDFX"
+    },
+    {
+      "addr": "0x2bb90",
+      "text": "MUSIC"
+    },
+    {
+      "addr": "0x2bba6",
+      "text": "Do you wish to flee?"
+    },
+    {
+      "addr": "0x2bc94",
+      "text": "MAGIC.EXE"
+    },
+    {
+      "addr": "0x2bc9e",
+      "text": "JENNY"
+    },
+    {
+      "addr": "0x2bca6",
+      "text": "WIZLAB"
+    },
+    {
+      "addr": "0x2bcad",
+      "text": "banishes"
+    },
+    {
+      "addr": "0x2bcb6",
+      "text": "defeats"
+    },
+    {
+      "addr": "0x2bcbe",
+      "text": "Raiders"
+    },
+    {
+      "addr": "0x2bcc6",
+      "text": "destroy"
+    },
+    {
+      "addr": "0x2bcce",
+      "text": "fortress"
+    },
+    {
+      "addr": "0x2bcd9",
+      "text": "CONQUEST"
+    },
+    {
+      "addr": "0x2bce2",
+      "text": "MUSIC"
+    },
+    {
+      "addr": "0x2bcea",
+      "text": "SOUNDFX"
+    },
+    {
+      "addr": "0x2bcf6",
+      "text": "Having conquered both the"
+    },
+    {
+      "addr": "0x2bd10",
+      "text": "world of Arcanus and Myrror,"
+    },
+    {
+      "addr": "0x2bd2d",
+      "text": "I and only I, remain the one"
+    },
+    {
+      "addr": "0x2bd4a",
+      "text": "and true Master of Magic."
+    },
+    {
+      "addr": "0x2bd64",
+      "text": "LOSE"
+    },
+    {
+      "addr": "0x2bd69",
+      "text": "There are at least "
+    },
+    {
+      "addr": "0x2bd7d",
+      "text": " turns remaining until you may return. Do you wish to resign?"
+    },
+    {
+      "addr": "0x2bdbb",
+      "text": " begins casting the Spell Of Return."
+    },
+    {
+      "addr": "0x2bde0",
+      "text": "VORTEX"
+    },
+    {
+      "addr": "0x2bde7",
+      "text": "CMBTFX"
+    },
+    {
+      "addr": "0x2bdf2",
+      "text": "Surveyor"
+    },
+    {
+      "addr": "0x2bdfb",
+      "text": "City Resources"
+    },
+    {
+      "addr": "0x2be0a",
+      "text": "Maximum Pop"
+    },
+    {
+      "addr": "0x2be16",
+      "text": "Prod Bonus"
+    },
+    {
+      "addr": "0x2be25",
+      "text": "Gold Bonus"
+    },
+    {
+      "addr": "0x2be30",
+      "text": "on water."
+    },
+    {
+      "addr": "0x2be3a",
+      "text": "on lairs."
+    },
+    {
+      "addr": "0x2be44",
+      "text": "on towers."
+    },
+    {
+      "addr": "0x2be4f",
+      "text": "on magic nodes."
+    },
+    {
+      "addr": "0x2be5f",
+      "text": "less than 3 squares from any other city."
+    },
+    {
+      "addr": "0x2be88",
+      "text": "Cities cannot be built "
+    },
+    {
+      "addr": "0x2bea0",
+      "text": "River"
+    },
+    {
+      "addr": "0x2bea6",
+      "text": "2 food"
+    },
+    {
+      "addr": "0x2bead",
+      "text": "+20% gold"
+    },
+    {
+      "addr": "0x2beb7",
+      "text": "River Mouth"
+    },
+    {
+      "addr": "0x2bec3",
+      "text": "1/2 food"
+    },
+    {
+      "addr": "0x2becc",
+      "text": "+30% gold"
+    },
+    {
+      "addr": "0x2bed6",
+      "text": "Grasslands"
+    },
+    {
+      "addr": "0x2bee1",
+      "text": "1   1/2 food"
+    },
+    {
+      "addr": "0x2beee",
+      "text": "Forest"
+    },
+    {
+      "addr": "0x2bef5",
+      "text": "+3% production"
+    },
+    {
+      "addr": "0x2bf04",
+      "text": "Mountain"
+    },
+    {
+      "addr": "0x2bf0d",
+      "text": "+5% production"
+    },
+    {
+      "addr": "0x2bf1c",
+      "text": "Desert"
+    },
+    {
+      "addr": "0x2bf23",
+      "text": "Swamp"
+    },
+    {
+      "addr": "0x2bf29",
+      "text": "Tundra"
+    },
+    {
+      "addr": "0x2bf30",
+      "text": "Hills"
+    },
+    {
+      "addr": "0x2bf36",
+      "text": "Plains"
+    },
+    {
+      "addr": "0x2bf3d",
+      "text": "1 food"
+    },
+    {
+      "addr": "0x2bf44",
+      "text": "Ocean"
+    },
+    {
+      "addr": "0x2bf4a",
+      "text": "Shore"
+    },
+    {
+      "addr": "0x2bf50",
+      "text": "+10% gold"
+    },
+    {
+      "addr": "0x2bf5a",
+      "text": "Volcano"
+    },
+    {
+      "addr": "0x2bf62",
+      "text": "Corruption"
+    },
+    {
+      "addr": "0x2bf71",
+      "text": "Gold Ore"
+    },
+    {
+      "addr": "0x2bf7a",
+      "text": "+3 gold"
+    },
+    {
+      "addr": "0x2bf82",
+      "text": "Silver Ore"
+    },
+    {
+      "addr": "0x2bf8d",
+      "text": "+2 gold"
+    },
+    {
+      "addr": "0x2bf95",
+      "text": "Gems"
+    },
+    {
+      "addr": "0x2bf9a",
+      "text": "+5 gold"
+    },
+    {
+      "addr": "0x2bfa2",
+      "text": "Mithril Ore"
+    },
+    {
+      "addr": "0x2bfae",
+      "text": "+1 power"
+    },
+    {
+      "addr": "0x2bfb7",
+      "text": "Adamantium Ore"
+    },
+    {
+      "addr": "0x2bfc6",
+      "text": "+2 power"
+    },
+    {
+      "addr": "0x2bfcf",
+      "text": "Quork Crystals"
+    },
+    {
+      "addr": "0x2bfde",
+      "text": "+3 power"
+    },
+    {
+      "addr": "0x2bfe7",
+      "text": "Crysx Crystals"
+    },
+    {
+      "addr": "0x2bff6",
+      "text": "+5 power"
+    },
+    {
+      "addr": "0x2bfff",
+      "text": "Iron Ore"
+    },
+    {
+      "addr": "0x2c008",
+      "text": "Reduces normal unit cost by 5%"
+    },
+    {
+      "addr": "0x2c027",
+      "text": "Coal"
+    },
+    {
+      "addr": "0x2c02c",
+      "text": "Reduces normal unit cost by 10%"
+    },
+    {
+      "addr": "0x2c04c",
+      "text": "Wild Game"
+    },
+    {
+      "addr": "0x2c056",
+      "text": "+2 food"
+    },
+    {
+      "addr": "0x2c05e",
+      "text": "Nightshade"
+    },
+    {
+      "addr": "0x2c069",
+      "text": "Protects city from spells"
+    },
+    {
+      "addr": "0x2c083",
+      "text": "Tower"
+    },
+    {
+      "addr": "0x2c089",
+      "text": "Cave"
+    },
+    {
+      "addr": "0x2c08e",
+      "text": "Dungeon"
+    },
+    {
+      "addr": "0x2c096",
+      "text": "Temple"
+    },
+    {
+      "addr": "0x2c09d",
+      "text": "Keep"
+    },
+    {
+      "addr": "0x2c0a2",
+      "text": "Lair"
+    },
+    {
+      "addr": "0x2c0a7",
+      "text": "Ruins"
+    },
+    {
+      "addr": "0x2c0ad",
+      "text": "Unexplored"
+    },
+    {
+      "addr": "0x2c0b8",
+      "text": "Sorcery Node"
+    },
+    {
+      "addr": "0x2c0c5",
+      "text": "Nature Node"
+    },
+    {
+      "addr": "0x2c0d1",
+      "text": "Chaos Node"
+    },
+    {
+      "addr": "0x2c0dc",
+      "text": "Warped"
+    },
+    {
+      "addr": "0x2c0e3",
+      "text": "Guardian Spirit"
+    },
+    {
+      "addr": "0x2c0f3",
+      "text": "Magic Spirit"
+    },
+    {
+      "addr": "0x2c100",
+      "text": "You have a treaty with "
+    },
+    {
+      "addr": "0x2c118",
+      "text": ".  Do you still wish to attack?"
+    },
+    {
+      "addr": "0x2c13b",
+      "text": " prevents your troops from entering the city."
+    },
+    {
+      "addr": "0x2c16d",
+      "text": "While fleeing you lost: "
+    },
+    {
+      "addr": "0x2c1a0",
+      "text": "Monsters"
+    },
+    {
+      "addr": "0x2c1a9",
+      "text": "Raiders"
+    },
+    {
+      "addr": "0x2c1b1",
+      "text": "All units are immobilized. Select an action."
+    },
+    {
+      "addr": "0x2c1de",
+      "text": "Move"
+    },
+    {
+      "addr": "0x2c1e3",
+      "text": "Magic"
+    },
+    {
+      "addr": "0x2c1e9",
+      "text": "Vortex"
+    },
+    {
+      "addr": "0x2c1f0",
+      "text": "1 Space"
+    },
+    {
+      "addr": "0x2c1f8",
+      "text": "Skill:"
+    },
+    {
+      "addr": "0x2c1ff",
+      "text": "Mana:"
+    },
+    {
+      "addr": "0x2c205",
+      "text": "Range:"
+    },
+    {
+      "addr": "0x2c20c",
+      "text": "RELOAD"
+    },
+    {
+      "addr": "0x2c213",
+      "text": "PORTRAIT"
+    },
+    {
+      "addr": "0x2c21c",
+      "text": "MUSIC"
+    },
+    {
+      "addr": "0x2c224",
+      "text": " has made a level."
+    },
+    {
+      "addr": "0x2c237",
+      "text": "+1 Hit Points"
+    },
+    {
+      "addr": "0x2c245",
+      "text": "+1 Resistance"
+    },
+    {
+      "addr": "0x2c253",
+      "text": "+1 Attack"
+    },
+    {
+      "addr": "0x2c25f",
+      "text": " Defense"
+    },
+    {
+      "addr": "0x2c268",
+      "text": " To Hit"
+    },
+    {
+      "addr": "0x2c270",
+      "text": "Leadership"
+    },
+    {
+      "addr": "0x2c27d",
+      "text": "Legendary"
+    },
+    {
+      "addr": "0x2c287",
+      "text": "Blademaster"
+    },
+    {
+      "addr": "0x2c293",
+      "text": "Armsmaster"
+    },
+    {
+      "addr": "0x2c29e",
+      "text": "Constitution"
+    },
+    {
+      "addr": "0x2c2ab",
+      "text": "Might"
+    },
+    {
+      "addr": "0x2c2b1",
+      "text": "Arcane Power"
+    },
+    {
+      "addr": "0x2c2be",
+      "text": "Sage"
+    },
+    {
+      "addr": "0x2c2c9",
+      "text": "Prayermaster"
+    },
+    {
+      "addr": "0x2c2d6",
+      "text": "Agility"
+    },
+    {
+      "addr": "0x2c2e1",
+      "text": "Caster"
+    },
+    {
+      "addr": "0x2c2f2",
+      "text": "COMPIX"
+    },
+    {
+      "addr": "0x2c2fb",
+      "text": " Spells"
+    },
+    {
+      "addr": "0x2c303",
+      "text": "Crusade"
+    },
+    {
+      "addr": "0x2c30b",
+      "text": "Holy Arms"
+    },
+    {
+      "addr": "0x2c315",
+      "text": "Charm Of Life"
+    },
+    {
+      "addr": "0x2c323",
+      "text": "Zombie Mastery"
+    },
+    {
+      "addr": "0x2c332",
+      "text": "Dispells Non-Sorcery"
+    },
+    {
+      "addr": "0x2c347",
+      "text": "Dispells Non-Chaos"
+    },
+    {
+      "addr": "0x2c35a",
+      "text": "Dispells Non-Nature"
+    },
+    {
+      "addr": "0x2c36e",
+      "text": "Sorcery Node Aura"
+    },
+    {
+      "addr": "0x2c380",
+      "text": "Nature Node Aura"
+    },
+    {
+      "addr": "0x2c391",
+      "text": "Chaos Node Aura"
+    },
+    {
+      "addr": "0x2c3a1",
+      "text": "Cloud Of Darkness"
+    },
+    {
+      "addr": "0x2c3b3",
+      "text": "Holy Light"
+    },
+    {
+      "addr": "0x2c3be",
+      "text": "Chaos Surge"
+    },
+    {
+      "addr": "0x2c3ca",
+      "text": "Eternal Night"
+    },
+    {
+      "addr": "0x2c3d8",
+      "text": "You are unable to throw spells at this time."
+    },
+    {
+      "addr": "0x2c405",
+      "text": "You may only cast once per turn."
+    },
+    {
+      "addr": "0x2c426",
+      "text": "Cancel"
+    },
+    {
+      "addr": "0x2c42d",
+      "text": "Who Will Cast"
+    },
+    {
+      "addr": "0x2c43c",
+      "text": "hlpentry"
+    },
+    {
+      "addr": "0x2c446",
+      "text": "Hits"
+    },
+    {
+      "addr": "0x2c44e",
+      "text": "ammo"
+    },
+    {
+      "addr": "0x2c465",
+      "text": "Z'Z0Z:ZAZFZBarbarians"
+    },
+    {
+      "addr": "0x2c47b",
+      "text": "Beastmen"
+    },
+    {
+      "addr": "0x2c484",
+      "text": "Dark Elves"
+    },
+    {
+      "addr": "0x2c48f",
+      "text": "Draconians"
+    },
+    {
+      "addr": "0x2c49a",
+      "text": "Dwarves"
+    },
+    {
+      "addr": "0x2c4a2",
+      "text": "Gnolls"
+    },
+    {
+      "addr": "0x2c4a9",
+      "text": "Halflings"
+    },
+    {
+      "addr": "0x2c4b3",
+      "text": "High Elves"
+    },
+    {
+      "addr": "0x2c4be",
+      "text": "High Men"
+    },
+    {
+      "addr": "0x2c4c7",
+      "text": "Klackons"
+    },
+    {
+      "addr": "0x2c4d0",
+      "text": "Lizardmen"
+    },
+    {
+      "addr": "0x2c4da",
+      "text": "Nomads"
+    },
+    {
+      "addr": "0x2c4e1",
+      "text": "Orcs"
+    },
+    {
+      "addr": "0x2c4e6",
+      "text": "Trolls"
+    },
+    {
+      "addr": "0x2c4ed",
+      "text": "HALOFAM"
+    },
+    {
+      "addr": "0x2c4f9",
+      "text": "Hall"
+    },
+    {
+      "addr": "0x2c501",
+      "text": "Fame"
+    },
+    {
+      "addr": "0x2c506",
+      "text": "Master"
+    },
+    {
+      "addr": "0x2c50f",
+      "text": " of the "
+    },
+    {
+      "addr": "0x2c51e",
+      "text": "HALOFAM"
+    },
+    {
+      "addr": "0x2c528",
+      "text": "MAGIC.SET"
+    },
+    {
+      "addr": "0x2c53b",
+      "text": "Spells"
+    },
+    {
+      "addr": "0x2c542",
+      "text": "Townsfolk"
+    },
+    {
+      "addr": "0x2c54f",
+      "text": "Banished"
+    },
+    {
+      "addr": "0x2c558",
+      "text": "Wizards"
+    },
+    {
+      "addr": "0x2c560",
+      "text": "Fame"
+    },
+    {
+      "addr": "0x2c565",
+      "text": "Year"
+    },
+    {
+      "addr": "0x2c56c",
+      "text": "Spell"
+    },
+    {
+      "addr": "0x2c575",
+      "text": "Mastery"
+    },
+    {
+      "addr": "0x2c57d",
+      "text": "Final Score:"
+    },
+    {
+      "addr": "0x2c58a",
+      "text": "message"
+    },
+    {
+      "addr": "0x2c592",
+      "text": "Counter Magic"
+    },
+    {
+      "addr": "0x2c5a0",
+      "text": "hlpentry"
+    },
+    {
+      "addr": "0x2c5af",
+      "text": "message"
+    },
+    {
+      "addr": "0x2c5b8",
+      "text": "cmbtfx"
+    },
+    {
+      "addr": "0x2c5c1",
+      "text": "Select a target for a "
+    },
+    {
+      "addr": "0x2c5d8",
+      "text": " spell."
+    },
+    {
+      "addr": "0x2c5e0",
+      "text": "message"
+    },
+    {
+      "addr": "0x2c5e8",
+      "text": "That unit already has "
+    },
+    {
+      "addr": "0x2c5ff",
+      "text": " cast on it"
+    },
+    {
+      "addr": "0x2c60b",
+      "text": "That unit is immune to Death spells"
+    },
+    {
+      "addr": "0x2c62f",
+      "text": "message.lbx"
+    },
+    {
+      "addr": "0x2c63b",
+      "text": "soundfx"
+    },
+    {
+      "addr": "0x2c643",
+      "text": " has cast "
+    },
+    {
+      "addr": "0x2c64e",
+      "text": "The "
+    },
+    {
+      "addr": "0x2c653",
+      "text": " have cast "
+    },
+    {
+      "addr": "0x2c65f",
+      "text": "summon demon"
+    },
+    {
+      "addr": "0x2c6dc",
+      "text": "ITEMPOW"
+    },
+    {
+      "addr": "0x2c6e4",
+      "text": "SPELLSCR"
+    },
+    {
+      "addr": "0x2c6f0",
+      "text": "Cost: "
+    },
+    {
+      "addr": "0x2c6f7",
+      "text": "Amulet"
+    },
+    {
+      "addr": "0x2c6fe",
+      "text": "Ring"
+    },
+    {
+      "addr": "0x2c703",
+      "text": "Cloak"
+    },
+    {
+      "addr": "0x2c709",
+      "text": "Gauntlet"
+    },
+    {
+      "addr": "0x2c712",
+      "text": "Helm"
+    },
+    {
+      "addr": "0x2c71b",
+      "text": "Sword"
+    },
+    {
+      "addr": "0x2c721",
+      "text": "Mace"
+    },
+    {
+      "addr": "0x2c72e",
+      "text": "Staff"
+    },
+    {
+      "addr": "0x2c734",
+      "text": "Wand"
+    },
+    {
+      "addr": "0x2c739",
+      "text": "Misc"
+    },
+    {
+      "addr": "0x2c73e",
+      "text": "Shield"
+    },
+    {
+      "addr": "0x2c745",
+      "text": "Chain Mail"
+    },
+    {
+      "addr": "0x2c750",
+      "text": "Plate Mail"
+    },
+    {
+      "addr": "0x2c75b",
+      "text": "Strength"
+    },
+    {
+      "addr": "0x2c764",
+      "text": "Accuracy"
+    },
+    {
+      "addr": "0x2c76d",
+      "text": "Defense"
+    },
+    {
+      "addr": "0x2c775",
+      "text": "Wizardry"
+    },
+    {
+      "addr": "0x2c77e",
+      "text": "Power"
+    },
+    {
+      "addr": "0x2c784",
+      "text": "Speed"
+    },
+    {
+      "addr": "0x2c78a",
+      "text": "Protection"
+    },
+    {
+      "addr": "0x2c797",
+      "text": " of "
+    },
+    {
+      "addr": "0x2c79e",
+      "text": "message"
+    },
+    {
+      "addr": "0x2c7a6",
+      "text": "Charges"
+    },
+    {
+      "addr": "0x2c7b2",
+      "text": "Itemdata"
+    },
+    {
+      "addr": "0x2c7bd",
+      "text": "Research"
+    },
+    {
+      "addr": "0x2c7c6",
+      "text": "Spells"
+    },
+    {
+      "addr": "0x2c7cd",
+      "text": "Special"
+    },
+    {
+      "addr": "0x2c7d5",
+      "text": "Instant"
+    },
+    {
+      "addr": "0x2c7e3",
+      "text": "Item"
+    },
+    {
+      "addr": "0x2c7e8",
+      "text": "book"
+    },
+    {
+      "addr": "0x2c7ed",
+      "text": "Summoning"
+    },
+    {
+      "addr": "0x2c7f7",
+      "text": "Special Spells"
+    },
+    {
+      "addr": "0x2c806",
+      "text": "City Spells"
+    },
+    {
+      "addr": "0x2c812",
+      "text": "Enchantment"
+    },
+    {
+      "addr": "0x2c81e",
+      "text": "Unit Spells"
+    },
+    {
+      "addr": "0x2c82a",
+      "text": "Combat Spells"
+    },
+    {
+      "addr": "0x2c838",
+      "text": "Arcane"
+    },
+    {
+      "addr": "0x2c83f",
+      "text": "Chaos"
+    },
+    {
+      "addr": "0x2c845",
+      "text": "Death"
+    },
+    {
+      "addr": "0x2c84b",
+      "text": "Life"
+    },
+    {
+      "addr": "0x2c850",
+      "text": "Nature"
+    },
+    {
+      "addr": "0x2c857",
+      "text": "Sorcery"
+    },
+    {
+      "addr": "0x2c878",
+      "text": "book"
+    },
+    {
+      "addr": "0x2c87d",
+      "text": "scroll"
+    },
+    {
+      "addr": "0x2c884",
+      "text": "Choose a new spell to research"
+    },
+    {
+      "addr": "0x2c8a3",
+      "text": "Wizlab"
+    },
+    {
+      "addr": "0x2c8aa",
+      "text": "music"
+    },
+    {
+      "addr": "0x2c8b0",
+      "text": "Scroll"
+    },
+    {
+      "addr": "0x2c8b7",
+      "text": "SPECFX"
+    },
+    {
+      "addr": "0x2c8be",
+      "text": "SP Cost :"
+    },
+    {
+      "addr": "0x2c8c8",
+      "text": "Spellscr"
+    },
+    {
+      "addr": "0x2c8d1",
+      "text": "You have mastered the spell of "
+    },
+    {
+      "addr": "0x2c8f1",
+      "text": "Desc"
+    },
+    {
+      "addr": "0x2c8f6",
+      "text": "hlpentry"
+    },
+    {
+      "addr": "0x2c901",
+      "text": "Casting Cost:"
+    },
+    {
+      "addr": "0x2c912",
+      "text": " turn)"
+    },
+    {
+      "addr": "0x2c919",
+      "text": " turns)"
+    },
+    {
+      "addr": "0x2c921",
+      "text": "Research Cost:"
+    },
+    {
+      "addr": "0x2c936",
+      "text": "message"
+    },
+    {
+      "addr": "0x2c93e",
+      "text": "message"
+    },
+    {
+      "addr": "0x2c946",
+      "text": "Do you wish to completely destroy this city?"
+    },
+    {
+      "addr": "0x2c973",
+      "text": " units have"
+    },
+    {
+      "addr": "0x2c97f",
+      "text": " unit has"
+    },
+    {
+      "addr": "0x2c989",
+      "text": " been transformed into zombies."
+    },
+    {
+      "addr": "0x2c9a9",
+      "text": " units rise from the dead to serve "
+    },
+    {
+      "addr": "0x2c9cd",
+      "text": " unit rises from the dead to serve "
+    },
+    {
+      "addr": "0x2c9f1",
+      "text": "you."
+    },
+    {
+      "addr": "0x2c9f6",
+      "text": " their creator."
+    },
+    {
+      "addr": "0x2ca06",
+      "text": " its creator."
+    },
+    {
+      "addr": "0x2ca14",
+      "text": "scroll"
+    },
+    {
+      "addr": "0x2ca1b",
+      "text": "help"
+    },
+    {
+      "addr": "0x2ca26",
+      "text": "message"
+    },
+    {
+      "addr": "0x2ca2e",
+      "text": " has been conquered"
+    },
+    {
+      "addr": "0x2ca42",
+      "text": " has been reduced to ruins"
+    },
+    {
+      "addr": "0x2ca5d",
+      "text": " has fallen to raiders"
+    },
+    {
+      "addr": "0x2ca74",
+      "text": "You have "
+    },
+    {
+      "addr": "0x2ca7e",
+      "text": "lost "
+    },
+    {
+      "addr": "0x2ca84",
+      "text": "gained "
+    },
+    {
+      "addr": "0x2ca8c",
+      "text": " fame."
+    },
+    {
+      "addr": "0x2ca93",
+      "text": " gold pieces were looted."
+    },
+    {
+      "addr": "0x2caad",
+      "text": "The city has been completly destroyed."
+    },
+    {
+      "addr": "0x2cad4",
+      "text": " thousand inhabitants killed."
+    },
+    {
+      "addr": "0x2caf2",
+      "text": "Destroyed Buildings"
+    },
+    {
+      "addr": "0x2cb06",
+      "text": "soundfx"
+    },
+    {
+      "addr": "0x2cb0e",
+      "text": "newsound"
+    },
+    {
+      "addr": "0x2cb17",
+      "text": "cmbtsnd"
+    },
+    {
+      "addr": "0x2cb1f",
+      "text": "SOUNDFX"
+    },
+    {
+      "addr": "0x2cb27",
+      "text": "NEWSOUND"
+    },
+    {
+      "addr": "0x2cb30",
+      "text": "Do you wish to completely destroy this city?"
+    },
+    {
+      "addr": "0x2cb5d",
+      "text": "RESOURCE"
+    },
+    {
+      "addr": "0x2cb66",
+      "text": "compix"
+    },
+    {
+      "addr": "0x2cb9c",
+      "text": "bbbbLOAD.LBX"
+    },
+    {
+      "addr": "0x2cba9",
+      "text": "MAGIC.SET"
+    },
+    {
+      "addr": "0x2cbbd",
+      "text": "Sound Effects"
+    },
+    {
+      "addr": "0x2cbcb",
+      "text": "Background Music"
+    },
+    {
+      "addr": "0x2cbdc",
+      "text": "Event Music"
+    },
+    {
+      "addr": "0x2cbe8",
+      "text": "City Spell Events"
+    },
+    {
+      "addr": "0x2cbfa",
+      "text": "Overland Spell Events"
+    },
+    {
+      "addr": "0x2cc10",
+      "text": "Summoning Events"
+    },
+    {
+      "addr": "0x2cc21",
+      "text": "End of Turn Summary"
+    },
+    {
+      "addr": "0x2cc35",
+      "text": "Raze City"
+    },
+    {
+      "addr": "0x2cc3f",
+      "text": "Random Events"
+    },
+    {
+      "addr": "0x2cc4d",
+      "text": "End of Turn Wait"
+    },
+    {
+      "addr": "0x2cc5e",
+      "text": "Strategic Combat Only"
+    },
+    {
+      "addr": "0x2cc74",
+      "text": "Auto Unit Information"
+    },
+    {
+      "addr": "0x2cc8a",
+      "text": "Movement Animations"
+    },
+    {
+      "addr": "0x2cc9e",
+      "text": "Enemy Moves"
+    },
+    {
+      "addr": "0x2ccaa",
+      "text": "Enemy Spells"
+    },
+    {
+      "addr": "0x2ccb7",
+      "text": "Spell Book Ordering"
+    },
+    {
+      "addr": "0x2cccb",
+      "text": "Spell Animations"
+    },
+    {
+      "addr": "0x2ccdc",
+      "text": "Show Node Owners"
+    },
+    {
+      "addr": "0x2cced",
+      "text": "Expanding Help"
+    },
+    {
+      "addr": "0x2ccfc",
+      "text": "Sound and Music"
+    },
+    {
+      "addr": "0x2cd0c",
+      "text": "Messages"
+    },
+    {
+      "addr": "0x2cd15",
+      "text": "Combat"
+    },
+    {
+      "addr": "0x2cd1c",
+      "text": "Display"
+    },
+    {
+      "addr": "0x2cd24",
+      "text": "hlpentry.lbx"
+    },
+    {
+      "addr": "0x2cd32",
+      "text": "Scroll"
+    },
+    {
+      "addr": "0x2cd39",
+      "text": "The outpost of "
+    },
+    {
+      "addr": "0x2cd49",
+      "text": " has been deserted."
+    },
+    {
+      "addr": "0x2cd5d",
+      "text": " has grown into a hamlet."
+    },
+    {
+      "addr": "0x2cd77",
+      "text": "scroll"
+    },
+    {
+      "addr": "0x2cd84",
+      "text": "RANDOM EVENTS"
+    },
+    {
+      "addr": "0x2cd92",
+      "text": "Plague in "
+    },
+    {
+      "addr": "0x2cd9d",
+      "text": "Population Boom in "
+    },
+    {
+      "addr": "0x2cdb1",
+      "text": "Good Moon"
+    },
+    {
+      "addr": "0x2cdbb",
+      "text": "Bad Moon"
+    },
+    {
+      "addr": "0x2cdc4",
+      "text": "Red Conjunction"
+    },
+    {
+      "addr": "0x2cdd4",
+      "text": "Green Conjunction"
+    },
+    {
+      "addr": "0x2cde6",
+      "text": "Blue Conjunction"
+    },
+    {
+      "addr": "0x2cdf7",
+      "text": "Mana Short"
+    },
+    {
+      "addr": "0x2ce02",
+      "text": "UNITS DISBANDED"
+    },
+    {
+      "addr": "0x2ce12",
+      "text": " - deserted: lack of food."
+    },
+    {
+      "addr": "0x2ce2d",
+      "text": " - deserted: lack of gold."
+    },
+    {
+      "addr": "0x2ce48",
+      "text": " - dispelled: lack of mana."
+    },
+    {
+      "addr": "0x2ce64",
+      "text": " deserted to make room for new units"
+    },
+    {
+      "addr": "0x2ce89",
+      "text": " drowned because unit carrying it was destroyed."
+    },
+    {
+      "addr": "0x2ceba",
+      "text": "UNITS KILLED"
+    },
+    {
+      "addr": "0x2cec7",
+      "text": " killed by "
+    },
+    {
+      "addr": "0x2ced3",
+      "text": "CITY GROWTH"
+    },
+    {
+      "addr": "0x2cedf",
+      "text": " has grown to a population of "
+    },
+    {
+      "addr": "0x2cefe",
+      "text": "CITY DEATHS"
+    },
+    {
+      "addr": "0x2cf0a",
+      "text": " now has a population of "
+    },
+    {
+      "addr": "0x2cf24",
+      "text": "Destroyed Buildings"
+    },
+    {
+      "addr": "0x2cf38",
+      "text": " has lost its "
+    },
+    {
+      "addr": "0x2cf47",
+      "text": "UNIT SPELLS DISSIPATED"
+    },
+    {
+      "addr": "0x2cf5e",
+      "text": "CITY SPELLS DISSIPATED"
+    },
+    {
+      "addr": "0x2cf75",
+      "text": "GLOBAL SPELLS DISSIPATED"
+    },
+    {
+      "addr": "0x2cf8e",
+      "text": "NO EVENTS THIS MONTH"
+    },
+    {
+      "addr": "0x2cfa4",
+      "text": "HIRE"
+    },
+    {
+      "addr": "0x2cfa9",
+      "text": "A merchant arrives and offers a magic "
+    },
+    {
+      "addr": "0x2cfd0",
+      "text": " for sale.  The price is only "
+    },
+    {
+      "addr": "0x2cfef",
+      "text": " gold pieces."
+    },
+    {
+      "addr": "0x2d001",
+      "text": "Reject"
+    },
+    {
+      "addr": "0x2d008",
+      "text": "NAMES"
+    },
+    {
+      "addr": "0x2d00e",
+      "text": "Hero for Hire: "
+    },
+    {
+      "addr": "0x2d01e",
+      "text": " gold"
+    },
+    {
+      "addr": "0x2d024",
+      "text": "Hero Summoned"
+    },
+    {
+      "addr": "0x2d032",
+      "text": "Champion Summoned"
+    },
+    {
+      "addr": "0x2d044",
+      "text": "A prisoner asks to join your army"
+    },
+    {
+      "addr": "0x2d066",
+      "text": "Name Your Hero"
+    },
+    {
+      "addr": "0x2d075",
+      "text": "Hire"
+    },
+    {
+      "addr": "0x2d07a",
+      "text": "Accept"
+    },
+    {
+      "addr": "0x2d085",
+      "text": "hlpentry"
+    },
+    {
+      "addr": "0x2d08e",
+      "text": "Mercenary for Hire: "
+    },
+    {
+      "addr": "0x2d0a3",
+      "text": " Mercenaries for Hire: "
+    },
+    {
+      "addr": "0x2d0bc",
+      "text": "You find no new spells in the ruins."
+    },
+    {
+      "addr": "0x2d0e1",
+      "text": "You found a "
+    },
+    {
+      "addr": "0x2d0ee",
+      "text": " spell in the ruins."
+    },
+    {
+      "addr": "0x2d103",
+      "text": " spell and a "
+    },
+    {
+      "addr": "0x2d111",
+      "text": " spell, a "
+    },
+    {
+      "addr": "0x2d11c",
+      "text": "Spellscr"
+    },
+    {
+      "addr": "0x2d126",
+      "text": "Call the Void"
+    },
+    {
+      "addr": "0x2d134",
+      "text": "Consecration"
+    },
+    {
+      "addr": "0x2d141",
+      "text": "Death Ward"
+    },
+    {
+      "addr": "0x2d14c",
+      "text": "Life Ward"
+    },
+    {
+      "addr": "0x2d156",
+      "text": "Nature Ward"
+    },
+    {
+      "addr": "0x2d162",
+      "text": "Chaos Ward"
+    },
+    {
+      "addr": "0x2d16d",
+      "text": "Sorcery Ward"
+    },
+    {
+      "addr": "0x2d17a",
+      "text": "Nightshade"
+    },
+    {
+      "addr": "0x2d185",
+      "text": "message"
+    },
+    {
+      "addr": "0x2d18d",
+      "text": "Chaos Channels"
+    },
+    {
+      "addr": "0x2d19c",
+      "text": "Warp Node"
+    },
+    {
+      "addr": "0x2d1a6",
+      "text": "Stasis"
+    },
+    {
+      "addr": "0x2d1ad",
+      "text": "Nature's Cures"
+    },
+    {
+      "addr": "0x2d1bc",
+      "text": "Move Fortress"
+    },
+    {
+      "addr": "0x2d1ca",
+      "text": "Earthquake"
+    },
+    {
+      "addr": "0x2d1d5",
+      "text": "music"
+    },
+    {
+      "addr": "0x2d1db",
+      "text": "Nature's Wrath strikes "
+    },
+    {
+      "addr": "0x2d1f7",
+      "text": "Specfx"
+    },
+    {
+      "addr": "0x2d1fe",
+      "text": "BACKGRND"
+    },
+    {
+      "addr": "0x2d208",
+      "text": "Black Wind"
+    },
+    {
+      "addr": "0x2d213",
+      "text": "Earth Lore"
+    },
+    {
+      "addr": "0x2d21e",
+      "text": "soundfx"
+    },
+    {
+      "addr": "0x2d226",
+      "text": "specfx"
+    },
+    {
+      "addr": "0x2d22d",
+      "text": "Change Terrain"
+    },
+    {
+      "addr": "0x2d23c",
+      "text": "message"
+    },
+    {
+      "addr": "0x2d244",
+      "text": "Raise Volcano"
+    },
+    {
+      "addr": "0x2d252",
+      "text": "Transmute"
+    },
+    {
+      "addr": "0x2d25c",
+      "text": "Corruption"
+    },
+    {
+      "addr": "0x2d267",
+      "text": "Word of Recall"
+    },
+    {
+      "addr": "0x2d276",
+      "text": "Enchant Road"
+    },
+    {
+      "addr": "0x2d283",
+      "text": "Nature Ward"
+    },
+    {
+      "addr": "0x2d28f",
+      "text": "Sorcery Ward"
+    },
+    {
+      "addr": "0x2d29c",
+      "text": "Chaos Ward"
+    },
+    {
+      "addr": "0x2d2a7",
+      "text": "Life Ward"
+    },
+    {
+      "addr": "0x2d2b1",
+      "text": "Death Ward"
+    },
+    {
+      "addr": "0x2d2bc",
+      "text": "Spell Ward"
+    },
+    {
+      "addr": "0x2d2c7",
+      "text": "Select a Spell Ward To Cast"
+    },
+    {
+      "addr": "0x2d2e4",
+      "text": "SPECFX"
+    },
+    {
+      "addr": "0x2d2eb",
+      "text": " has been dispelled."
+    },
+    {
+      "addr": "0x2d300",
+      "text": "message"
+    },
+    {
+      "addr": "0x2d308",
+      "text": "specfx"
+    },
+    {
+      "addr": "0x2d30f",
+      "text": "Select a unit to Raise"
+    },
+    {
+      "addr": "0x2d326",
+      "text": "Select a unit to Animate"
+    },
+    {
+      "addr": "0x2d340",
+      "text": "message"
+    },
+    {
+      "addr": "0x2d348",
+      "text": "NAMES"
+    },
+    {
+      "addr": "0x2d34e",
+      "text": "Plane Shift"
+    },
+    {
+      "addr": "0x2d35a",
+      "text": "soundfx"
+    },
+    {
+      "addr": "0x2d362",
+      "text": "Floating Island"
+    },
+    {
+      "addr": "0x2d372",
+      "text": "Lycanthropy"
+    },
+    {
+      "addr": "0x2d37e",
+      "text": "Wall of Stone"
+    },
+    {
+      "addr": "0x2d38c",
+      "text": "Spell of Return"
+    },
+    {
+      "addr": "0x2d39c",
+      "text": "Your "
+    },
+    {
+      "addr": "0x2d3a9",
+      "text": " spell has caused "
+    },
+    {
+      "addr": "0x2d3bc",
+      "text": "The power of the "
+    },
+    {
+      "addr": "0x2d3ce",
+      "text": "Sorcery"
+    },
+    {
+      "addr": "0x2d3d6",
+      "text": "Chaos"
+    },
+    {
+      "addr": "0x2d3dc",
+      "text": "Nature"
+    },
+    {
+      "addr": "0x2d3e3",
+      "text": " Node has caused "
+    },
+    {
+      "addr": "0x2d3f5",
+      "text": "your "
+    },
+    {
+      "addr": "0x2d3fb",
+      "text": " spell to fizzle."
+    },
+    {
+      "addr": "0x2d40d",
+      "text": "soundfx"
+    },
+    {
+      "addr": "0x2d415",
+      "text": "SOUNDFX"
+    },
+    {
+      "addr": "0x2d41d",
+      "text": "monster"
+    },
+    {
+      "addr": "0x2d425",
+      "text": "specfx"
+    },
+    {
+      "addr": "0x2d42c",
+      "text": "cmbtfx"
+    },
+    {
+      "addr": "0x2d434",
+      "text": "hlpentry"
+    },
+    {
+      "addr": "0x2d441",
+      "text": "Do you wish to abort your "
+    },
+    {
+      "addr": "0x2d45c",
+      "text": " spell?"
+    },
+    {
+      "addr": "0x2d466",
+      "text": "message"
+    },
+    {
+      "addr": "0x2d46e",
+      "text": "Specfx"
+    },
+    {
+      "addr": "0x2d475",
+      "text": "MUSIC"
+    },
+    {
+      "addr": "0x2d47b",
+      "text": "Your "
+    },
+    {
+      "addr": "0x2d488",
+      "text": " spell has caused "
+    },
+    {
+      "addr": "0x2d49b",
+      "text": " spell to fizzle."
+    },
+    {
+      "addr": "0x2d4ad",
+      "text": "cmbtfx"
+    },
+    {
+      "addr": "0x2d4b4",
+      "text": "specfx"
+    },
+    {
+      "addr": "0x2d4bb",
+      "text": "SPECFX"
+    },
+    {
+      "addr": "0x2d4c2",
+      "text": "CMBTFX"
+    },
+    {
+      "addr": "0x2d4c9",
+      "text": "SOUNDFX"
+    },
+    {
+      "addr": "0x2d4d1",
+      "text": "NEWSOUND"
+    },
+    {
+      "addr": "0x2d4da",
+      "text": "soundfx"
+    },
+    {
+      "addr": "0x2d4e2",
+      "text": "SpEcFx"
+    },
+    {
+      "addr": "0x2d4e9",
+      "text": " has been dispelled."
+    },
+    {
+      "addr": "0x2d4fe",
+      "text": "message"
+    },
+    {
+      "addr": "0x2d506",
+      "text": "Suppress Magic"
+    },
+    {
+      "addr": "0x2d515",
+      "text": "Tranquility"
+    },
+    {
+      "addr": "0x2d521",
+      "text": "Life Force"
+    },
+    {
+      "addr": "0x2d52c",
+      "text": "That unit already has "
+    },
+    {
+      "addr": "0x2d543",
+      "text": " cast on it"
+    },
+    {
+      "addr": "0x2d54f",
+      "text": "Only normal units may have "
+    },
+    {
+      "addr": "0x2d56b",
+      "text": " cast on them"
+    },
+    {
+      "addr": "0x2d579",
+      "text": "Only normal units and created undead may have "
+    },
+    {
+      "addr": "0x2d5a8",
+      "text": "That city already has "
+    },
+    {
+      "addr": "0x2d5bf",
+      "text": " spell has failed."
+    },
+    {
+      "addr": "0x2d5d2",
+      "text": "Spell Blast"
+    },
+    {
+      "addr": "0x2d5de",
+      "text": "Disjunction"
+    },
+    {
+      "addr": "0x2d5ea",
+      "text": " the "
+    },
+    {
+      "addr": "0x2d5f0",
+      "text": "Select a hero to Ressurect"
+    },
+    {
+      "addr": "0x2d60b",
+      "text": "SPELLSCR"
+    },
+    {
+      "addr": "0x2d616",
+      "text": "Additional Power:"
+    },
+    {
+      "addr": "0x2d62a",
+      "text": "Lilwiz"
+    },
+    {
+      "addr": "0x2d631",
+      "text": "MAGIC"
+    },
+    {
+      "addr": "0x2d637",
+      "text": "RESOURCE"
+    },
+    {
+      "addr": "0x2d640",
+      "text": "Select a spell to "
+    },
+    {
+      "addr": "0x2d653",
+      "text": "disjunct."
+    },
+    {
+      "addr": "0x2d65d",
+      "text": "bind."
+    },
+    {
+      "addr": "0x2d663",
+      "text": "Spell succesfully dispelled."
+    },
+    {
+      "addr": "0x2d680",
+      "text": "Spell succesfully bound."
+    },
+    {
+      "addr": "0x2d699",
+      "text": "Disjunction unsuccesful"
+    },
+    {
+      "addr": "0x2d6b1",
+      "text": "Spell Binding unsuccesful"
+    },
+    {
+      "addr": "0x2d6cb",
+      "text": "There are no global spells to "
+    },
+    {
+      "addr": "0x2d6ea",
+      "text": "Spellscr"
+    },
+    {
+      "addr": "0x2d6f3",
+      "text": "Monster"
+    },
+    {
+      "addr": "0x2d6fb",
+      "text": " Summoned"
+    },
+    {
+      "addr": "0x2d705",
+      "text": "Item Enchanted"
+    },
+    {
+      "addr": "0x2d714",
+      "text": "Hero Summoned"
+    },
+    {
+      "addr": "0x2d722",
+      "text": "Champion Summoned"
+    },
+    {
+      "addr": "0x2d734",
+      "text": "Music"
+    },
+    {
+      "addr": "0x2d73a",
+      "text": "spellscr"
+    },
+    {
+      "addr": "0x2d743",
+      "text": " of "
+    },
+    {
+      "addr": "0x2d748",
+      "text": "You cast "
+    },
+    {
+      "addr": "0x2d752",
+      "text": " casts "
+    },
+    {
+      "addr": "0x2d75a",
+      "text": "Destroyed"
+    },
+    {
+      "addr": "0x2d764",
+      "text": "moodwiz"
+    },
+    {
+      "addr": "0x2d76c",
+      "text": "BACKGRND"
+    },
+    {
+      "addr": "0x2d775",
+      "text": "Specfx"
+    },
+    {
+      "addr": "0x2d77c",
+      "text": "Diplomac"
+    },
+    {
+      "addr": "0x2d785",
+      "text": "You have completed casting..."
+    },
+    {
+      "addr": "0x2d7a3",
+      "text": " has cast..."
+    },
+    {
+      "addr": "0x2d7b0",
+      "text": "SPELLSCR"
+    },
+    {
+      "addr": "0x2d7b9",
+      "text": "MAGIC"
+    },
+    {
+      "addr": "0x2d7bf",
+      "text": "Lilwiz"
+    },
+    {
+      "addr": "0x2d7c6",
+      "text": "hlpentry"
+    },
+    {
+      "addr": "0x2d7d3",
+      "text": "Choose target for a "
+    },
+    {
+      "addr": "0x2d7e8",
+      "text": " spell"
+    },
+    {
+      "addr": "0x2d7ef",
+      "text": " has been spell blasted"
+    },
+    {
+      "addr": "0x2d807",
+      "text": " loses "
+    },
+    {
+      "addr": "0x2d80f",
+      "text": " points of casting ability"
+    },
+    {
+      "addr": "0x2d82a",
+      "text": " points of mana"
+    },
+    {
+      "addr": "0x2d841",
+      "text": " relations have been subverted"
+    },
+    {
+      "addr": "0x2d862",
+      "text": "message"
+    },
+    {
+      "addr": "0x2d86a",
+      "text": "spellose"
+    },
+    {
+      "addr": "0x2d873",
+      "text": " has cast the"
+    },
+    {
+      "addr": "0x2d881",
+      "text": "Spell of Mastery"
+    },
+    {
+      "addr": "0x2d892",
+      "text": "music"
+    },
+    {
+      "addr": "0x2d898",
+      "text": "MAGIC.EXE"
+    },
+    {
+      "addr": "0x2d8a2",
+      "text": "JENNY"
+    },
+    {
+      "addr": "0x2d8a8",
+      "text": " has started casting the"
+    },
+    {
+      "addr": "0x2d8c1",
+      "text": "spellscr"
+    },
+    {
+      "addr": "0x2d8cc",
+      "text": "wizlab"
+    },
+    {
+      "addr": "0x2d8d3",
+      "text": "splmastr"
+    },
+    {
+      "addr": "0x2d8dc",
+      "text": "cmbtfx"
+    },
+    {
+      "addr": "0x2d8e3",
+      "text": "Monster"
+    },
+    {
+      "addr": "0x2d8ec",
+      "text": "message"
+    },
+    {
+      "addr": "0x2d8f4",
+      "text": ". You must disband some units if you wish to build or summon any more."
+    },
+    {
+      "addr": "0x2d95e",
+      "text": "TERRTYPE"
+    },
+    {
+      "addr": "0x2d967",
+      "text": "CITYNAME"
+    },
+    {
+      "addr": "0x2da31",
+      "text": "-----"
+    },
+    {
+      "addr": "0x2da84",
+      "text": "RESOURCE"
+    },
+    {
+      "addr": "0x2daf6",
+      "text": "FIGUREX"
+    },
+    {
+      "addr": "0x2dafe",
+      "text": "TILEXXX"
+    },
+    {
+      "addr": "0x2db06",
+      "text": "CONTXXX"
+    },
+    {
+      "addr": "0x2db56",
+      "text": "COMBAT.TMP"
+    },
+    {
+      "addr": "0x2db98",
+      "text": " could not be found for CP."
+    },
+    {
+      "addr": "0x2dbbe",
+      "text": "7777HELP"
+    },
+    {
+      "addr": "0x2dbc7",
+      "text": "help"
+    },
+    {
+      "addr": "0x2dbcc",
+      "text": "LOAD.LBX"
+    },
+    {
+      "addr": "0x2dbd5",
+      "text": "SAVE"
+    },
+    {
+      "addr": "0x2dbda",
+      "text": ".GAM"
+    },
+    {
+      "addr": "0x2dbe1",
+      "text": "MAGIC.EXE"
+    },
+    {
+      "addr": "0x2dbeb",
+      "text": "JENNY"
+    },
+    {
+      "addr": "0x2dbf1",
+      "text": "Copyright  Simtex Software, 1995   V1.31"
+    },
+    {
+      "addr": "0x2dc1a",
+      "text": "hlpentry.lbx"
+    },
+    {
+      "addr": "0x2dc28",
+      "text": "CMBGRASS"
+    },
+    {
+      "addr": "0x2dc31",
+      "text": "CMBGRASC"
+    },
+    {
+      "addr": "0x2dc3a",
+      "text": "CMBDESRT"
+    },
+    {
+      "addr": "0x2dc43",
+      "text": "CMBDESRC"
+    },
+    {
+      "addr": "0x2dc4c",
+      "text": "CMBMOUNT"
+    },
+    {
+      "addr": "0x2dc55",
+      "text": "CMBMOUNC"
+    },
+    {
+      "addr": "0x2dc5e",
+      "text": "CMBTUNDR"
+    },
+    {
+      "addr": "0x2dc67",
+      "text": "CMBTUNDC"
+    },
+    {
+      "addr": "0x2dc70",
+      "text": "WALLRISE"
+    },
+    {
+      "addr": "0x2dc79",
+      "text": "FIGURE"
+    },
+    {
+      "addr": "0x2dc8c",
+      "text": "Data"
+    },
+    {
+      "addr": "0x2dc91",
+      "text": " Free: "
+    },
+    {
+      "addr": "0x2dc99",
+      "text": " bytes   Memory"
+    },
+    {
+      "addr": "0x2dca9",
+      "text": "k   Worst"
+    },
+    {
+      "addr": "0x2dcb3",
+      "text": "k   EMM: "
+    },
+    {
+      "addr": "0x2dcbd",
+      "text": " blocks"
+    },
+    {
+      "addr": "0x2dcc5",
+      "text": "Error- game file "
+    },
+    {
+      "addr": "0x2dcd7",
+      "text": " could not be found"
+    },
+    {
+      "addr": "0x2dd1e",
+      "text": "Near Allocation too large by "
+    },
+    {
+      "addr": "0x2dd3c",
+      "text": " bytes"
+    },
+    {
+      "addr": "0x2dd43",
+      "text": "Insufficient memory. You need at least "
+    },
+    {
+      "addr": "0x2dd6b",
+      "text": "K free. Try removing all TSR's."
+    },
+    {
+      "addr": "0x2dd8b",
+      "text": "Dynamic allocation too small for Allocate_Space()"
+    },
+    {
+      "addr": "0x2ddbd",
+      "text": " of "
+    },
+    {
+      "addr": "0x2ddc2",
+      "text": " blocks"
+    },
+    {
+      "addr": "0x2ddca",
+      "text": "Failed to reload"
+    },
+    {
+      "addr": "0x2dddb",
+      "text": " Allocate_Next_Block()"
+    },
+    {
+      "addr": "0x2ddf2",
+      "text": ": Short by "
+    },
+    {
+      "addr": "0x2ddfe",
+      "text": "Allocation space has been corrupted for"
+    },
+    {
+      "addr": "0x2de26",
+      "text": " (EMM) "
+    },
+    {
+      "addr": "0x2de66",
+      "text": ".LBX"
+    },
+    {
+      "addr": "0x2de6b",
+      "text": ".LBX [entry "
+    },
+    {
+      "addr": "0x2de7b",
+      "text": " could not be found."
+    },
+    {
+      "addr": "0x2de90",
+      "text": " has been corrupted."
+    },
+    {
+      "addr": "0x2dea5",
+      "text": "Insufficient memory. You need at least "
+    },
+    {
+      "addr": "0x2decd",
+      "text": "K free. Try removing all TSR's."
+    },
+    {
+      "addr": "0x2deed",
+      "text": " was not properly allocated or has been corrupted."
+    },
+    {
+      "addr": "0x2df20",
+      "text": " failed to reload. Allocation too small by "
+    },
+    {
+      "addr": "0x2df4c",
+      "text": " pages"
+    },
+    {
+      "addr": "0x2df53",
+      "text": " is not an LBX file"
+    },
+    {
+      "addr": "0x2df67",
+      "text": " exceeds number of LBX entries"
+    },
+    {
+      "addr": "0x2df86",
+      "text": " has an incorrect record size"
+    },
+    {
+      "addr": "0x2dfa4",
+      "text": " exceeds number of defined records"
+    },
+    {
+      "addr": "0x2dfc7",
+      "text": " cannot be reloaded into EMS w/o being first released."
+    },
+    {
+      "addr": "0x2dffe",
+      "text": " EMM loading error. Insufficient EMM."
+    },
+    {
+      "addr": "0x2e024",
+      "text": " Only pictures may be loaded into reserved EMM"
+    },
+    {
+      "addr": "0x2e053",
+      "text": " (Reserved EMM) "
+    },
+    {
+      "addr": "0x2e064",
+      "text": " LBX to"
+    },
+    {
+      "addr": "0x2e06c",
+      "text": " Vga file animation frames cannot exceed 65536 bytes"
+    },
+    {
+      "addr": "0x2e0ae",
+      "text": "EMMXXXX0"
+    },
+    {
+      "addr": "0x2e0cc",
+      "text": "YO MOMA"
+    },
+    {
+      "addr": "0x2e0d4",
+      "text": "YO MOMA"
+    },
+    {
+      "addr": "0x2e0de",
+      "text": "VGAFILEH"
+    },
+    {
+      "addr": "0x2e0e7",
+      "text": "EMMDATAH"
+    },
+    {
+      "addr": "0x2e0f0",
+      "text": ".LBX"
+    },
+    {
+      "addr": "0x2e0f5",
+      "text": "EMM reserved exceeded by "
+    },
+    {
+      "addr": "0x2e10f",
+      "text": " blocks ["
+    },
+    {
+      "addr": "0x2e119",
+      "text": ".LBX]"
+    },
+    {
+      "addr": "0x2e11f",
+      "text": " reloaded into EMM, diff size ="
+    },
+    {
+      "addr": "0x2e142",
+      "text": "EMM 2long"
+    },
+    {
+      "addr": "0x2e14c",
+      "text": "You must have at least "
+    },
+    {
+      "addr": "0x2e164",
+      "text": "K of expanded memory."
+    },
+    {
+      "addr": "0x2e182",
+      "text": "FONTS.LBX"
+    },
+    {
+      "addr": "0x2e2d1",
+      "text": "0hiUxKKQXiw"
+    },
+    {
+      "addr": "0x2e302",
+      "text": "RND no 0's"
+    },
+    {
+      "addr": "0x2e30d",
+      "text": "NO_HELP"
+    },
+    {
+      "addr": "0x2e318",
+      "text": "SCRDMP00.FLI"
+    },
+    {
+      "addr": "0x2e327",
+      "text": "SCRDMP"
+    },
+    {
+      "addr": "0x2ed16",
+      "text": "NOT IN USE"
+    },
+    {
+      "addr": "0x2ed60",
+      "text": "AIDT"
+    },
+    {
+      "addr": "0x2ed76",
+      "text": "SNDDRV.LBX"
+    },
+    {
+      "addr": "0x2ed81",
+      "text": "FAT."
+    },
+    {
+      "addr": "0x2ed89",
+      "text": "BLASTER"
+    },
+    {
+      "addr": "0x2ed91",
+      "text": "0123456789ABCDEF"
+    },
+    {
+      "addr": "0x2eda2",
+      "text": "You selected an invalid sound driver, "
+    },
+    {
+      "addr": "0x2edc9",
+      "text": "reconfigure hardware options"
+    },
+    {
+      "addr": "0x2ede6",
+      "text": "You selected an invalid digi driver, "
+    },
+    {
+      "addr": "0x2ee0c",
+      "text": "Sound driver is not a valid XMIDI driver, "
+    },
+    {
+      "addr": "0x2ee37",
+      "text": "Digi driver is not a valid DSP driver, "
+    },
+    {
+      "addr": "0x2ee5f",
+      "text": "Music "
+    },
+    {
+      "addr": "0x2ee66",
+      "text": "I/O parameters are incorrect, "
+    },
+    {
+      "addr": "0x2ee85",
+      "text": "Music I/O parameters are incorrect, "
+    },
+    {
+      "addr": "0x2eeaa",
+      "text": "Digi Driver "
+    },
+    {
+      "addr": "0x2eeb7",
+      "text": "Not a valid sound file"
+    },
+    {
+      "addr": "0x2eece",
+      "text": "Couldn't load XMIDI file"
+    },
+    {
+      "addr": "0x2eee7",
+      "text": "Sequence did not register"
+    },
+    {
+      "addr": "0x2ef01",
+      "text": "Timbre not found"
+    },
+    {
+      "addr": "0x2ef12",
+      "text": "Could not load"
+    },
+    {
+      "addr": "0x2ef21",
+      "text": "Not a valid"
+    },
+    {
+      "addr": "0x2ef2d",
+      "text": "Could not load sound file"
+    },
+    {
+      "addr": "0x2efc6",
+      "text": "@@@@ "
+    },
+    {
+      "addr": "0x2f228",
+      "text": ".$$$"
+    },
+    {
+      "addr": "0x2f22e",
+      "text": ".COM"
+    },
+    {
+      "addr": "0x2f233",
+      "text": ".EXE"
+    },
+    {
+      "addr": "0x2f238",
+      "text": "PATH"
+    },
+    {
+      "addr": "0x2f240",
+      "text": "(null)"
+    },
+    {
+      "addr": "0x2f2bb",
+      "text": "COMPAQ"
+    }
+  ],
+  "xrefs": {
+    "0x948d": [
+      "0x99e8",
+      "0x9aa7",
+      "0x9ae8",
+      "0x9b3b"
+    ],
+    "0x28b2a": [
+      "0x28b28"
+    ],
+    "0x28b40": [
+      "0x28b3e"
+    ],
+    "0x28b4f": [
+      "0x28b4d"
+    ],
+    "0x28bd7": [
+      "0x28b5b",
+      "0x28b5c",
+      "0x28bd4",
+      "0x28bd5"
+    ],
+    "0x28b5f": [
+      "0x28b5d"
+    ],
+    "0x28b6e": [
+      "0x28b6b",
+      "0x28b6c"
+    ],
+    "0x28b7b": [
+      "0x28b78",
+      "0x28b79"
+    ],
+    "0x28b87": [
+      "0x28b84",
+      "0x28b85"
+    ],
+    "0x28b91": [
+      "0x28b8e",
+      "0x28b8f"
+    ],
+    "0x28bbc": [
+      "0x28bba"
+    ],
+    "0x28bc3": [
+      "0x28bc1"
+    ],
+    "0x28bce": [
+      "0x28bcb",
+      "0x28bcc"
+    ],
+    "0x28bed": [
+      "0x28bea",
+      "0x28beb"
+    ],
+    "0x28bf5": [
+      "0x28bf3"
+    ],
+    "0x28bfc": [
+      "0x28bf9",
+      "0x28bfa"
+    ],
+    "0x28c0e": [
+      "0x28c0c"
+    ],
+    "0x28c56": [
+      "0x28c54"
+    ],
+    "0x28c63": [
+      "0x28c61"
+    ],
+    "0x28cdf": [
+      "0x28c7b"
+    ],
+    "0x28d02": [
+      "0x28c89",
+      "0x28c8a",
+      "0x28cfe",
+      "0x28cff",
+      "0x28d00"
+    ],
+    "0x28c9c": [
+      "0x28c99",
+      "0x28c9a"
+    ],
+    "0x28cad": [
+      "0x28cab"
+    ],
+    "0x28cb4": [
+      "0x28cb1",
+      "0x28cb2"
+    ],
+    "0x28cbd": [
+      "0x28cbb"
+    ],
+    "0x28d30": [
+      "0x28cc5"
+    ],
+    "0x28d40": [
+      "0x28cd5"
+    ],
+    "0x28d4c": [
+      "0x28d4a"
+    ],
+    "0x28d60": [
+      "0x28d5e"
+    ],
+    "0x28d75": [
+      "0x28d73"
+    ],
+    "0x28d82": [
+      "0x28d7f",
+      "0x28d80"
+    ],
+    "0x28d8e": [
+      "0x28d8b",
+      "0x28d8c"
+    ],
+    "0x28d9c": [
+      "0x28d9a"
+    ],
+    "0x28db2": [
+      "0x28daf",
+      "0x28db0"
+    ],
+    "0x28dbb": [
+      "0x28db9"
+    ],
+    "0x28e28": [
+      "0x28dbe",
+      "0x28e26"
+    ],
+    "0x28dc3": [
+      "0x28dc1"
+    ],
+    "0x28de5": [
+      "0x28de3"
+    ],
+    "0x28df5": [
+      "0x28df3"
+    ],
+    "0x28e72": [
+      "0x28dfc",
+      "0x28dfd",
+      "0x28e6f",
+      "0x28e70"
+    ],
+    "0x28e00": [
+      "0x28dfe"
+    ],
+    "0x28e0c": [
+      "0x28e0a"
+    ],
+    "0x28e14": [
+      "0x28e12"
+    ],
+    "0x28e1e": [
+      "0x28e1c"
+    ],
+    "0x28e9a": [
+      "0x28e23",
+      "0x28e24",
+      "0x28e25"
+    ],
+    "0x28e31": [
+      "0x28e2f"
+    ],
+    "0x28e3c": [
+      "0x28e39",
+      "0x28e3a"
+    ],
+    "0x28e46": [
+      "0x28e44"
+    ],
+    "0x28e52": [
+      "0x28e4e",
+      "0x28e4f",
+      "0x28e50"
+    ],
+    "0x28e5b": [
+      "0x28e59"
+    ],
+    "0x28ece": [
+      "0x28e5f"
+    ],
+    "0x28e66": [
+      "0x28e63",
+      "0x28e64"
+    ],
+    "0x28e7b": [
+      "0x28e79"
+    ],
+    "0x28e87": [
+      "0x28e84",
+      "0x28e85"
+    ],
+    "0x28ea6": [
+      "0x28ea4"
+    ],
+    "0x28eaf": [
+      "0x28ead"
+    ],
+    "0x28ec6": [
+      "0x28ec3",
+      "0x28ec4"
+    ],
+    "0x28edf": [
+      "0x28edd"
+    ],
+    "0x28f55": [
+      "0x28ee5",
+      "0x28ee6",
+      "0x28ee7",
+      "0x28f53"
+    ],
+    "0x28ef7": [
+      "0x28ef5"
+    ],
+    "0x28f76": [
+      "0x28f00",
+      "0x28f74"
+    ],
+    "0x28f19": [
+      "0x28f17"
+    ],
+    "0x28f85": [
+      "0x28f1a"
+    ],
+    "0x28f22": [
+      "0x28f20"
+    ],
+    "0x28fa2": [
+      "0x28f2b",
+      "0x28f2c",
+      "0x28f2d",
+      "0x28fa0"
+    ],
+    "0x28f30": [
+      "0x28f2e"
+    ],
+    "0x28f3b": [
+      "0x28f39"
+    ],
+    "0x28f48": [
+      "0x28f46"
+    ],
+    "0x28fcc": [
+      "0x28f5c",
+      "0x28f63",
+      "0x28fca"
+    ],
+    "0x28f61": [
+      "0x28f5e",
+      "0x28f5f"
+    ],
+    "0x28f6b": [
+      "0x28f68",
+      "0x28f69"
+    ],
+    "0x28fa9": [
+      "0x28fa5",
+      "0x28fa6",
+      "0x28fa7"
+    ],
+    "0x2900f": [
+      "0x28fab",
+      "0x28fac",
+      "0x2900d"
+    ],
+    "0x28fc5": [
+      "0x28fc3"
+    ],
+    "0x28fda": [
+      "0x28fd7",
+      "0x28fd8"
+    ],
+    "0x28fe5": [
+      "0x28fe2",
+      "0x28fe3"
+    ],
+    "0x28ff3": [
+      "0x28ff1"
+    ],
+    "0x2901a": [
+      "0x28ff8"
+    ],
+    "0x29001": [
+      "0x28fff"
+    ],
+    "0x29081": [
+      "0x2900c",
+      "0x2907f"
+    ],
+    "0x29022": [
+      "0x2901f",
+      "0x29020"
+    ],
+    "0x2902b": [
+      "0x29029"
+    ],
+    "0x2903b": [
+      "0x29039"
+    ],
+    "0x29056": [
+      "0x29054"
+    ],
+    "0x2905e": [
+      "0x2905b",
+      "0x2905c"
+    ],
+    "0x2906a": [
+      "0x29067",
+      "0x29068"
+    ],
+    "0x2908d": [
+      "0x2908b"
+    ],
+    "0x29096": [
+      "0x29094"
+    ],
+    "0x2909e": [
+      "0x2909c"
+    ],
+    "0x2910b": [
+      "0x290a1"
+    ],
+    "0x29153": [
+      "0x290dd"
+    ],
+    "0x290e0": [
+      "0x290de"
+    ],
+    "0x290f1": [
+      "0x290ef"
+    ],
+    "0x290fd": [
+      "0x290fb"
+    ],
+    "0x29121": [
+      "0x290ff",
+      "0x2911f"
+    ],
+    "0x2919a": [
+      "0x29124",
+      "0x29198"
+    ],
+    "0x29194": [
+      "0x29125",
+      "0x29192"
+    ],
+    "0x291fc": [
+      "0x29188"
+    ],
+    "0x291d3": [
+      "0x291b1",
+      "0x291d0",
+      "0x291d1"
+    ],
+    "0x291b8": [
+      "0x291b5",
+      "0x291b6"
+    ],
+    "0x291ee": [
+      "0x291ec"
+    ],
+    "0x29288": [
+      "0x2920c",
+      "0x2920d",
+      "0x29286"
+    ],
+    "0x292a6": [
+      "0x2923f",
+      "0x292a4"
+    ],
+    "0x2926e": [
+      "0x2926c"
+    ],
+    "0x292f1": [
+      "0x29276",
+      "0x2928e",
+      "0x292ef"
+    ],
+    "0x29279": [
+      "0x29277"
+    ],
+    "0x292c3": [
+      "0x292c1"
+    ],
+    "0x292fc": [
+      "0x292fa"
+    ],
+    "0x29306": [
+      "0x29304"
+    ],
+    "0x29314": [
+      "0x29312"
+    ],
+    "0x29321": [
+      "0x2931f"
+    ],
+    "0x293a9": [
+      "0x29338",
+      "0x29342"
+    ],
+    "0x29547": [
+      "0x29545"
+    ],
+    "0x295a4": [
+      "0x29582"
+    ],
+    "0x29673": [
+      "0x29602"
+    ],
+    "0x296ce": [
+      "0x29667"
+    ],
+    "0x296e5": [
+      "0x2967f",
+      "0x29680"
+    ],
+    "0x296f8": [
+      "0x29687"
+    ],
+    "0x296fd": [
+      "0x29696"
+    ],
+    "0x296eb": [
+      "0x296e9"
+    ],
+    "0x2973a": [
+      "0x29738"
+    ],
+    "0x29779": [
+      "0x29757"
+    ],
+    "0x297d3": [
+      "0x29763"
+    ],
+    "0x29784": [
+      "0x29782"
+    ],
+    "0x2978e": [
+      "0x2978c"
+    ],
+    "0x297a8": [
+      "0x297a6"
+    ],
+    "0x298f2": [
+      "0x2987c"
+    ],
+    "0x29963": [
+      "0x29941"
+    ],
+    "0x29a10": [
+      "0x299a9"
+    ],
+    "0x29a26": [
+      "0x299b0",
+      "0x299b1"
+    ],
+    "0x29a9c": [
+      "0x29a7a"
+    ],
+    "0x29cd9": [
+      "0x29c69"
+    ],
+    "0x29cc6": [
+      "0x29cc4"
+    ],
+    "0x29d86": [
+      "0x29d63",
+      "0x29d64",
+      "0x29d84"
+    ],
+    "0x29def": [
+      "0x29dcd"
+    ],
+    "0x29ef4": [
+      "0x29e83"
+    ],
+    "0x29f01": [
+      "0x29e97",
+      "0x29eff"
+    ],
+    "0x29f28": [
+      "0x29eb9"
+    ],
+    "0x29ed4": [
+      "0x29ed1",
+      "0x29ed2"
+    ],
+    "0x29eda": [
+      "0x29ed7",
+      "0x29ed8"
+    ],
+    "0x29ee8": [
+      "0x29ee4",
+      "0x29ee5",
+      "0x29ee6"
+    ],
+    "0x29efa": [
+      "0x29ef8"
+    ],
+    "0x29f06": [
+      "0x29f04"
+    ],
+    "0x2a019": [
+      "0x29faf"
+    ],
+    "0x2a05b": [
+      "0x29ff4"
+    ],
+    "0x2a0cd": [
+      "0x2a066",
+      "0x2a0cb"
+    ],
+    "0x2a0f3": [
+      "0x2a07d",
+      "0x2a07e"
+    ],
+    "0x2a081": [
+      "0x2a07f"
+    ],
+    "0x2a0af": [
+      "0x2a0ad"
+    ],
+    "0x2a0b7": [
+      "0x2a0b5"
+    ],
+    "0x2a0c1": [
+      "0x2a0bf"
+    ],
+    "0x2a0da": [
+      "0x2a0d8"
+    ],
+    "0x2a1f2": [
+      "0x2a1ce",
+      "0x2a1cf",
+      "0x2a1d0"
+    ],
+    "0x2a2e7": [
+      "0x2a276"
+    ],
+    "0x2a2f9": [
+      "0x2a285",
+      "0x2a2f7"
+    ],
+    "0x2a366": [
+      "0x2a2f5",
+      "0x2a364"
+    ],
+    "0x2a35d": [
+      "0x2a35b"
+    ],
+    "0x2a3c4": [
+      "0x2a361",
+      "0x2a3c1",
+      "0x2a3c2"
+    ],
+    "0x2a3de": [
+      "0x2a363",
+      "0x2a3bb",
+      "0x2a3bc",
+      "0x2a3db",
+      "0x2a3dc"
+    ],
+    "0x2a376": [
+      "0x2a374"
+    ],
+    "0x2a380": [
+      "0x2a37e"
+    ],
+    "0x2a3f8": [
+      "0x2a382",
+      "0x2a383"
+    ],
+    "0x2a387": [
+      "0x2a385"
+    ],
+    "0x2a391": [
+      "0x2a38e",
+      "0x2a38f"
+    ],
+    "0x2a399": [
+      "0x2a396",
+      "0x2a397"
+    ],
+    "0x2a3a2": [
+      "0x2a39f",
+      "0x2a3a0"
+    ],
+    "0x2a3ab": [
+      "0x2a3a8",
+      "0x2a3a9"
+    ],
+    "0x2a423": [
+      "0x2a3ad"
+    ],
+    "0x2a3ec": [
+      "0x2a3ca"
+    ],
+    "0x2a3e3": [
+      "0x2a3e1"
+    ],
+    "0x2a47c": [
+      "0x2a408"
+    ],
+    "0x2a415": [
+      "0x2a413"
+    ],
+    "0x2a41c": [
+      "0x2a41a"
+    ],
+    "0x2a4c4": [
+      "0x2a459",
+      "0x2a4a2"
+    ],
+    "0x2a4d8": [
+      "0x2a464"
+    ],
+    "0x2ab1d": [
+      "0x2ab1a",
+      "0x2ab1b"
+    ],
+    "0x2ab2a": [
+      "0x2ab27",
+      "0x2ab28"
+    ],
+    "0x2ab31": [
+      "0x2ab2e",
+      "0x2ab2f"
+    ],
+    "0x2ab40": [
+      "0x2ab3e"
+    ],
+    "0x2abad": [
+      "0x2ab42"
+    ],
+    "0x2ab4d": [
+      "0x2ab4b"
+    ],
+    "0x2abfd": [
+      "0x2ab8b",
+      "0x2ab8c",
+      "0x2abfb"
+    ],
+    "0x2abb4": [
+      "0x2abb1",
+      "0x2abb2"
+    ],
+    "0x2ac1f": [
+      "0x2abb8",
+      "0x2ac1d"
+    ],
+    "0x2ac32": [
+      "0x2abbd",
+      "0x2ac30"
+    ],
+    "0x2abce": [
+      "0x2abcc"
+    ],
+    "0x2abde": [
+      "0x2abdc"
+    ],
+    "0x2abec": [
+      "0x2abea"
+    ],
+    "0x2ac5e": [
+      "0x2abed",
+      "0x2ac5c"
+    ],
+    "0x2ac0d": [
+      "0x2ac0b"
+    ],
+    "0x2ac40": [
+      "0x2ac3e"
+    ],
+    "0x2ac4f": [
+      "0x2ac4d"
+    ],
+    "0x2acce": [
+      "0x2ac67",
+      "0x2accc"
+    ],
+    "0x2ad00": [
+      "0x2ac99"
+    ],
+    "0x2ad72": [
+      "0x2ad07"
+    ],
+    "0x2ad55": [
+      "0x2ad32",
+      "0x2ad33"
+    ],
+    "0x2ae19": [
+      "0x2ada3",
+      "0x2ada4",
+      "0x2ae17"
+    ],
+    "0x2adb8": [
+      "0x2adb6"
+    ],
+    "0x2adc7": [
+      "0x2adc5"
+    ],
+    "0x2ae4a": [
+      "0x2ade0",
+      "0x2ae48"
+    ],
+    "0x2ae73": [
+      "0x2ae04"
+    ],
+    "0x2ae09": [
+      "0x2ae07"
+    ],
+    "0x2ae7e": [
+      "0x2ae7c"
+    ],
+    "0x2aea3": [
+      "0x2ae81",
+      "0x2aea1"
+    ],
+    "0x2ae98": [
+      "0x2ae96"
+    ],
+    "0x2aed9": [
+      "0x2aeb7",
+      "0x2aed7"
+    ],
+    "0x2aecb": [
+      "0x2aec9"
+    ],
+    "0x2af61": [
+      "0x2aee6",
+      "0x2aeea",
+      "0x2aeeb",
+      "0x2aef6"
+    ],
+    "0x2aee9": [
+      "0x2aee7"
+    ],
+    "0x2af6b": [
+      "0x2af00"
+    ],
+    "0x2af7b": [
+      "0x2af14",
+      "0x2af79"
+    ],
+    "0x2af18": [
+      "0x2af15",
+      "0x2af16"
+    ],
+    "0x2af21": [
+      "0x2af1f"
+    ],
+    "0x2af2d": [
+      "0x2af29",
+      "0x2af2a",
+      "0x2af2b"
+    ],
+    "0x2afab": [
+      "0x2af37"
+    ],
+    "0x2af46": [
+      "0x2af44"
+    ],
+    "0x2afcb": [
+      "0x2af54"
+    ],
+    "0x2afd6": [
+      "0x2af6c",
+      "0x2af6d"
+    ],
+    "0x2af83": [
+      "0x2af81"
+    ],
+    "0x2b02c": [
+      "0x2afb6",
+      "0x2b029",
+      "0x2b02a"
+    ],
+    "0x2afc6": [
+      "0x2afc2",
+      "0x2afc3",
+      "0x2afc4"
+    ],
+    "0x2b039": [
+      "0x2afd3"
+    ],
+    "0x2b03f": [
+      "0x2afd8",
+      "0x2b03d"
+    ],
+    "0x2b00b": [
+      "0x2b009"
+    ],
+    "0x2b08d": [
+      "0x2b012"
+    ],
+    "0x2b015": [
+      "0x2b013"
+    ],
+    "0x2b021": [
+      "0x2b01e",
+      "0x2b01f"
+    ],
+    "0x2b093": [
+      "0x2b024",
+      "0x2b091"
+    ],
+    "0x2b09d": [
+      "0x2b027",
+      "0x2b09b"
+    ],
+    "0x2b0a5": [
+      "0x2b02f",
+      "0x2b040",
+      "0x2b0a3"
+    ],
+    "0x2b04c": [
+      "0x2b049",
+      "0x2b04a"
+    ],
+    "0x2b057": [
+      "0x2b055"
+    ],
+    "0x2b0bb": [
+      "0x2b058"
+    ],
+    "0x2b0c7": [
+      "0x2b060"
+    ],
+    "0x2b064": [
+      "0x2b061",
+      "0x2b062"
+    ],
+    "0x2b06c": [
+      "0x2b06a"
+    ],
+    "0x2b088": [
+      "0x2b086"
+    ],
+    "0x2b0df": [
+      "0x2b0db",
+      "0x2b0dc",
+      "0x2b0dd"
+    ],
+    "0x2b0e8": [
+      "0x2b0e5",
+      "0x2b0e6"
+    ],
+    "0x2b0f6": [
+      "0x2b0f4"
+    ],
+    "0x2b0fd": [
+      "0x2b0fb"
+    ],
+    "0x2b16b": [
+      "0x2b100"
+    ],
+    "0x2b135": [
+      "0x2b133"
+    ],
+    "0x2b1ef": [
+      "0x2b17b"
+    ],
+    "0x2b246": [
+      "0x2b1da",
+      "0x2b1db",
+      "0x2b244"
+    ],
+    "0x2b27c": [
+      "0x2b215",
+      "0x2b25a"
+    ],
+    "0x2b21f": [
+      "0x2b21d"
+    ],
+    "0x2b2e6": [
+      "0x2b2e2",
+      "0x2b2e3",
+      "0x2b2e4"
+    ],
+    "0x2b366": [
+      "0x2b2fa",
+      "0x2b2fb"
+    ],
+    "0x2b349": [
+      "0x2b347"
+    ],
+    "0x2b411": [
+      "0x2b39b"
+    ],
+    "0x2b3dd": [
+      "0x2b3bb"
+    ],
+    "0x2b47a": [
+      "0x2b416",
+      "0x2b417"
+    ],
+    "0x2b455": [
+      "0x2b433"
+    ],
+    "0x2b45f": [
+      "0x2b45d"
+    ],
+    "0x2b49b": [
+      "0x2b499"
+    ],
+    "0x2b4a3": [
+      "0x2b4a1"
+    ],
+    "0x2b4fe": [
+      "0x2b4fb",
+      "0x2b4fc"
+    ],
+    "0x2b52d": [
+      "0x2b52b"
+    ],
+    "0x2b586": [
+      "0x2b583",
+      "0x2b584"
+    ],
+    "0x2b5e0": [
+      "0x2b5dc",
+      "0x2b5dd",
+      "0x2b5de"
+    ],
+    "0x2b5ed": [
+      "0x2b5eb"
+    ],
+    "0x2b5f3": [
+      "0x2b5f1"
+    ],
+    "0x2b6c7": [
+      "0x2b656"
+    ],
+    "0x2b71c": [
+      "0x2b6a1"
+    ],
+    "0x2b6a9": [
+      "0x2b6a7"
+    ],
+    "0x2b6b4": [
+      "0x2b6b1",
+      "0x2b6b2"
+    ],
+    "0x2b745": [
+      "0x2b721",
+      "0x2b722",
+      "0x2b723"
+    ],
+    "0x2b757": [
+      "0x2b755"
+    ],
+    "0x2b76f": [
+      "0x2b76d"
+    ],
+    "0x2b791": [
+      "0x2b78f"
+    ],
+    "0x2b7aa": [
+      "0x2b7a8"
+    ],
+    "0x2b7c4": [
+      "0x2b7c2"
+    ],
+    "0x2b81c": [
+      "0x2b81a"
+    ],
+    "0x2b830": [
+      "0x2b82e"
+    ],
+    "0x2b8e1": [
+      "0x2b870",
+      "0x2b87a"
+    ],
+    "0x2b948": [
+      "0x2b8d4"
+    ],
+    "0x2b939": [
+      "0x2b917"
+    ],
+    "0x2b9ec": [
+      "0x2b985",
+      "0x2b9ea"
+    ],
+    "0x2b9fc": [
+      "0x2b994",
+      "0x2b995",
+      "0x2b9fa"
+    ],
+    "0x2b9de": [
+      "0x2b99d"
+    ],
+    "0x2b9c5": [
+      "0x2b9a3"
+    ],
+    "0x2b9ce": [
+      "0x2b9ac",
+      "0x2b9cc"
+    ],
+    "0x2b9e5": [
+      "0x2b9e3"
+    ],
+    "0x2bab3": [
+      "0x2ba3e"
+    ],
+    "0x2baa2": [
+      "0x2baa0"
+    ],
+    "0x2badf": [
+      "0x2babd"
+    ],
+    "0x2bb88": [
+      "0x2bb1e"
+    ],
+    "0x2bcb6": [
+      "0x2bcb3",
+      "0x2bcb4"
+    ],
+    "0x2bcbe": [
+      "0x2bcbc"
+    ],
+    "0x2bcc6": [
+      "0x2bcc4"
+    ],
+    "0x2bcce": [
+      "0x2bccc"
+    ],
+    "0x2bdfb": [
+      "0x2bd90",
+      "0x2bdf9"
+    ],
+    "0x2be16": [
+      "0x2bdab",
+      "0x2be14"
+    ],
+    "0x2be4f": [
+      "0x2bddb"
+    ],
+    "0x2be0a": [
+      "0x2be07",
+      "0x2be08"
+    ],
+    "0x2be88": [
+      "0x2be17"
+    ],
+    "0x2be30": [
+      "0x2be2e"
+    ],
+    "0x2bed6": [
+      "0x2be60",
+      "0x2be61",
+      "0x2be6f"
+    ],
+    "0x2bef5": [
+      "0x2be8a",
+      "0x2bef3"
+    ],
+    "0x2bea6": [
+      "0x2bea3",
+      "0x2bea4"
+    ],
+    "0x2bee1": [
+      "0x2bede",
+      "0x2bedf"
+    ],
+    "0x2bf62": [
+      "0x2befc",
+      "0x2befd"
+    ],
+    "0x2bf7a": [
+      "0x2bf14",
+      "0x2bf15"
+    ],
+    "0x2bf82": [
+      "0x2bf17"
+    ],
+    "0x2bf23": [
+      "0x2bf21"
+    ],
+    "0x2bf29": [
+      "0x2bf27"
+    ],
+    "0x2bf9a": [
+      "0x2bf2a",
+      "0x2bf98"
+    ],
+    "0x2bf36": [
+      "0x2bf34"
+    ],
+    "0x2bf3d": [
+      "0x2bf3b"
+    ],
+    "0x2bfde": [
+      "0x2bf77",
+      "0x2bfdc"
+    ],
+    "0x2bfb7": [
+      "0x2bfb4",
+      "0x2bfb5"
+    ],
+    "0x2bfcf": [
+      "0x2bfcc",
+      "0x2bfcd"
+    ],
+    "0x2c04c": [
+      "0x2bfd7"
+    ],
+    "0x2bfe7": [
+      "0x2bfe4",
+      "0x2bfe5"
+    ],
+    "0x2c05e": [
+      "0x2bfe9"
+    ],
+    "0x2c069": [
+      "0x2bfee"
+    ],
+    "0x2bff6": [
+      "0x2bff4"
+    ],
+    "0x2bfff": [
+      "0x2bffc",
+      "0x2bffd"
+    ],
+    "0x2c0b8": [
+      "0x2c042"
+    ],
+    "0x2c083": [
+      "0x2c081"
+    ],
+    "0x2c089": [
+      "0x2c086",
+      "0x2c087"
+    ],
+    "0x2c0a2": [
+      "0x2c09e",
+      "0x2c09f",
+      "0x2c0a0"
+    ],
+    "0x2c0a7": [
+      "0x2c0a5"
+    ],
+    "0x2c0ad": [
+      "0x2c0ab"
+    ],
+    "0x2c0f3": [
+      "0x2c0f1"
+    ],
+    "0x2c100": [
+      "0x2c0fe"
+    ],
+    "0x2c16d": [
+      "0x2c106"
+    ],
+    "0x2c1a9": [
+      "0x2c1a7"
+    ],
+    "0x2c1b1": [
+      "0x2c1af"
+    ],
+    "0x2c253": [
+      "0x2c1ec"
+    ],
+    "0x2c1f0": [
+      "0x2c1ed",
+      "0x2c1ee"
+    ],
+    "0x2c245": [
+      "0x2c243"
+    ],
+    "0x2c270": [
+      "0x2c26e"
+    ],
+    "0x2c27d": [
+      "0x2c27b"
+    ],
+    "0x2c287": [
+      "0x2c285"
+    ],
+    "0x2c293": [
+      "0x2c290",
+      "0x2c291"
+    ],
+    "0x2c303": [
+      "0x2c294",
+      "0x2c301"
+    ],
+    "0x2c29e": [
+      "0x2c29b",
+      "0x2c29c"
+    ],
+    "0x2c2b1": [
+      "0x2c2af"
+    ],
+    "0x2c2be": [
+      "0x2c2bb",
+      "0x2c2bc"
+    ],
+    "0x2c2c9": [
+      "0x2c2c7"
+    ],
+    "0x2c347": [
+      "0x2c2d1",
+      "0x2c345"
+    ],
+    "0x2c2d6": [
+      "0x2c2d3",
+      "0x2c2d4"
+    ],
+    "0x2c380": [
+      "0x2c311"
+    ],
+    "0x2c315": [
+      "0x2c313"
+    ],
+    "0x2c332": [
+      "0x2c330"
+    ],
+    "0x2c35a": [
+      "0x2c358"
+    ],
+    "0x2c3b3": [
+      "0x2c3b1"
+    ],
+    "0x2c3d8": [
+      "0x2c3b6",
+      "0x2c3d6"
+    ],
+    "0x2c3be": [
+      "0x2c3bc"
+    ],
+    "0x2c42d": [
+      "0x2c40b"
+    ],
+    "0x2c44e": [
+      "0x2c44c"
+    ],
+    "0x2c47b": [
+      "0x2c479"
+    ],
+    "0x2c48f": [
+      "0x2c48c",
+      "0x2c48d"
+    ],
+    "0x2c49a": [
+      "0x2c498"
+    ],
+    "0x2c4a2": [
+      "0x2c49f",
+      "0x2c4a0"
+    ],
+    "0x2c4a9": [
+      "0x2c4a7"
+    ],
+    "0x2c4b3": [
+      "0x2c4b0",
+      "0x2c4b1"
+    ],
+    "0x2c4be": [
+      "0x2c4bb",
+      "0x2c4bc"
+    ],
+    "0x2c4d0": [
+      "0x2c4ce"
+    ],
+    "0x2c4e1": [
+      "0x2c4de",
+      "0x2c4df"
+    ],
+    "0x2c4e6": [
+      "0x2c4e4"
+    ],
+    "0x2c558": [
+      "0x2c4e7"
+    ],
+    "0x2c4ed": [
+      "0x2c4eb"
+    ],
+    "0x2c57d": [
+      "0x2c513",
+      "0x2c57b"
+    ],
+    "0x2c542": [
+      "0x2c540"
+    ],
+    "0x2c560": [
+      "0x2c55d",
+      "0x2c55e"
+    ],
+    "0x2c5e8": [
+      "0x2c5c6"
+    ],
+    "0x2c60b": [
+      "0x2c609"
+    ],
+    "0x2c62f": [
+      "0x2c62d"
+    ],
+    "0x2c63b": [
+      "0x2c639"
+    ],
+    "0x2c643": [
+      "0x2c63f",
+      "0x2c640",
+      "0x2c641"
+    ],
+    "0x2c6f0": [
+      "0x2c6ee"
+    ],
+    "0x2c6fe": [
+      "0x2c6fb",
+      "0x2c6fc"
+    ],
+    "0x2c712": [
+      "0x2c70f",
+      "0x2c710"
+    ],
+    "0x2c784": [
+      "0x2c71e",
+      "0x2c781",
+      "0x2c782"
+    ],
+    "0x2c72e": [
+      "0x2c72c"
+    ],
+    "0x2c76d": [
+      "0x2c76b"
+    ],
+    "0x2c77e": [
+      "0x2c77c"
+    ],
+    "0x2c812": [
+      "0x2c7a9",
+      "0x2c810"
+    ],
+    "0x2c7cd": [
+      "0x2c7cb"
+    ],
+    "0x2c84b": [
+      "0x2c7e4"
+    ],
+    "0x2c806": [
+      "0x2c804"
+    ],
+    "0x2c81e": [
+      "0x2c81c"
+    ],
+    "0x2c82a": [
+      "0x2c828"
+    ],
+    "0x2c838": [
+      "0x2c836"
+    ],
+    "0x2c845": [
+      "0x2c843"
+    ],
+    "0x2c8be": [
+      "0x2c859"
+    ],
+    "0x2c901": [
+      "0x2c89a"
+    ],
+    "0x2c8d1": [
+      "0x2c8cf"
+    ],
+    "0x2c93e": [
+      "0x2c8d7"
+    ],
+    "0x2c946": [
+      "0x2c8de",
+      "0x2c8df"
+    ],
+    "0x2c989": [
+      "0x2c987"
+    ],
+    "0x2ca1b": [
+      "0x2c9b0"
+    ],
+    "0x2ca8c": [
+      "0x2ca29"
+    ],
+    "0x2ca5d": [
+      "0x2ca5b"
+    ],
+    "0x2ca74": [
+      "0x2ca72"
+    ],
+    "0x2cb30": [
+      "0x2cac2"
+    ],
+    "0x2cb06": [
+      "0x2cb03",
+      "0x2cb04"
+    ],
+    "0x2cb0e": [
+      "0x2cb0a",
+      "0x2cb0b",
+      "0x2cb0c"
+    ],
+    "0x2cbcb": [
+      "0x2cbc9"
+    ],
+    "0x2cbfa": [
+      "0x2cbf8"
+    ],
+    "0x2cc10": [
+      "0x2cc0e"
+    ],
+    "0x2cc21": [
+      "0x2cc1f"
+    ],
+    "0x2cc35": [
+      "0x2cc33"
+    ],
+    "0x2cc9e": [
+      "0x2cc37",
+      "0x2cc7c",
+      "0x2cc9c"
+    ],
+    "0x2ccb7": [
+      "0x2cc3c",
+      "0x2ccb5"
+    ],
+    "0x2cc3f": [
+      "0x2cc3d"
+    ],
+    "0x2cc4d": [
+      "0x2cc4b"
+    ],
+    "0x2cc5e": [
+      "0x2cc5c"
+    ],
+    "0x2cc74": [
+      "0x2cc72"
+    ],
+    "0x2ccaa": [
+      "0x2cca7",
+      "0x2cca8"
+    ],
+    "0x2ccdc": [
+      "0x2ccda"
+    ],
+    "0x2cced": [
+      "0x2cceb"
+    ],
+    "0x2ccfc": [
+      "0x2ccfa"
+    ],
+    "0x2cd15": [
+      "0x2cd11",
+      "0x2cd12",
+      "0x2cd13"
+    ],
+    "0x2cd1c": [
+      "0x2cd1a"
+    ],
+    "0x2cd24": [
+      "0x2cd22"
+    ],
+    "0x2cd9d": [
+      "0x2cd29"
+    ],
+    "0x2cdb1": [
+      "0x2cd3f",
+      "0x2cd40"
+    ],
+    "0x2cdd4": [
+      "0x2cd62",
+      "0x2cd63"
+    ],
+    "0x2ce02": [
+      "0x2ce00"
+    ],
+    "0x2cedf": [
+      "0x2ce68",
+      "0x2ce69",
+      "0x2ce6e"
+    ],
+    "0x2ce89": [
+      "0x2ce87"
+    ],
+    "0x2cefe": [
+      "0x2ce97"
+    ],
+    "0x2cf0a": [
+      "0x2ce9a"
+    ],
+    "0x2cf24": [
+      "0x2ceb3"
+    ],
+    "0x2cf8e": [
+      "0x2cf17"
+    ],
+    "0x2cf38": [
+      "0x2cf35",
+      "0x2cf36"
+    ],
+    "0x2d00e": [
+      "0x2cfec"
+    ],
+    "0x2d001": [
+      "0x2cfff"
+    ],
+    "0x2d008": [
+      "0x2d006"
+    ],
+    "0x2d066": [
+      "0x2d064"
+    ],
+    "0x2d0e1": [
+      "0x2d06d"
+    ],
+    "0x2d0ee": [
+      "0x2d087"
+    ],
+    "0x2d08e": [
+      "0x2d08c"
+    ],
+    "0x2d0bc": [
+      "0x2d09a"
+    ],
+    "0x2d134": [
+      "0x2d0cd"
+    ],
+    "0x2d162": [
+      "0x2d0f8"
+    ],
+    "0x2d17a": [
+      "0x2d113"
+    ],
+    "0x2d19c": [
+      "0x2d19a"
+    ],
+    "0x2d1ad": [
+      "0x2d1ab"
+    ],
+    "0x2d226": [
+      "0x2d1af",
+      "0x2d222",
+      "0x2d223",
+      "0x2d224"
+    ],
+    "0x2d1bc": [
+      "0x2d1b9",
+      "0x2d1ba"
+    ],
+    "0x2d23c": [
+      "0x2d1c6",
+      "0x2d1c7"
+    ],
+    "0x2d1ca": [
+      "0x2d1c8"
+    ],
+    "0x2d252": [
+      "0x2d1de"
+    ],
+    "0x2d1f7": [
+      "0x2d1f5"
+    ],
+    "0x2d1fe": [
+      "0x2d1fb",
+      "0x2d1fc"
+    ],
+    "0x2d28f": [
+      "0x2d21e"
+    ],
+    "0x2d22d": [
+      "0x2d22a",
+      "0x2d22b"
+    ],
+    "0x2d30f": [
+      "0x2d293",
+      "0x2d294",
+      "0x2d30c",
+      "0x2d30d"
+    ],
+    "0x2d35a": [
+      "0x2d357",
+      "0x2d358"
+    ],
+    "0x2d362": [
+      "0x2d35e",
+      "0x2d35f",
+      "0x2d360"
+    ],
+    "0x2d37e": [
+      "0x2d37c"
+    ],
+    "0x2d3d6": [
+      "0x2d3d4"
+    ],
+    "0x2d3dc": [
+      "0x2d3da"
+    ],
+    "0x2d40d": [
+      "0x2d3eb"
+    ],
+    "0x2d466": [
+      "0x2d3f5"
+    ],
+    "0x2d46e": [
+      "0x2d3fc"
+    ],
+    "0x2d415": [
+      "0x2d411",
+      "0x2d412",
+      "0x2d413"
+    ],
+    "0x2d488": [
+      "0x2d421"
+    ],
+    "0x2d425": [
+      "0x2d422",
+      "0x2d423"
+    ],
+    "0x2d42c": [
+      "0x2d429",
+      "0x2d42a"
+    ],
+    "0x2d4ad": [
+      "0x2d439"
+    ],
+    "0x2d4b4": [
+      "0x2d44a",
+      "0x2d4b1",
+      "0x2d4b2"
+    ],
+    "0x2d4c9": [
+      "0x2d453"
+    ],
+    "0x2d47b": [
+      "0x2d459"
+    ],
+    "0x2d475": [
+      "0x2d472",
+      "0x2d473"
+    ],
+    "0x2d4bb": [
+      "0x2d4b8",
+      "0x2d4b9"
+    ],
+    "0x2d4e2": [
+      "0x2d4de",
+      "0x2d4df",
+      "0x2d4e0"
+    ],
+    "0x2d4e9": [
+      "0x2d4e7"
+    ],
+    "0x2d579": [
+      "0x2d507",
+      "0x2d516"
+    ],
+    "0x2d521": [
+      "0x2d51f"
+    ],
+    "0x2d54f": [
+      "0x2d54d"
+    ],
+    "0x2d5de": [
+      "0x2d574",
+      "0x2d5bc",
+      "0x2d5dc"
+    ],
+    "0x2d60b": [
+      "0x2d5a4",
+      "0x2d609"
+    ],
+    "0x2d62a": [
+      "0x2d5af"
+    ],
+    "0x2d5d2": [
+      "0x2d5b0"
+    ],
+    "0x2d5ea": [
+      "0x2d5c8"
+    ],
+    "0x2d631": [
+      "0x2d62f"
+    ],
+    "0x2d6b1": [
+      "0x2d64a"
+    ],
+    "0x2d6cb": [
+      "0x2d664"
+    ],
+    "0x2d6f3": [
+      "0x2d68a",
+      "0x2d68b",
+      "0x2d6f1"
+    ],
+    "0x2d6fb": [
+      "0x2d68c",
+      "0x2d68d",
+      "0x2d6f8",
+      "0x2d6f9"
+    ],
+    "0x2d714": [
+      "0x2d6ab",
+      "0x2d6ac"
+    ],
+    "0x2d752": [
+      "0x2d6eb"
+    ],
+    "0x2d76c": [
+      "0x2d6f6",
+      "0x2d6fd",
+      "0x2d74a",
+      "0x2d76a"
+    ],
+    "0x2d743": [
+      "0x2d741"
+    ],
+    "0x2d7d3": [
+      "0x2d767",
+      "0x2d768"
+    ],
+    "0x2d77c": [
+      "0x2d779",
+      "0x2d77a"
+    ],
+    "0x2d7c6": [
+      "0x2d7c4"
+    ],
+    "0x2d86a": [
+      "0x2d803"
+    ],
+    "0x2d881": [
+      "0x2d810"
+    ],
+    "0x2d892": [
+      "0x2d81c",
+      "0x2d890"
+    ],
+    "0x2d8a2": [
+      "0x2d827"
+    ],
+    "0x2d82a": [
+      "0x2d828"
+    ],
+    "0x2d8dc": [
+      "0x2d86a",
+      "0x2d8da"
+    ],
+    "0x2d898": [
+      "0x2d876"
+    ],
+    "0x2d8f4": [
+      "0x2d88d"
+    ],
+    "0x2d8e3": [
+      "0x2d8e0",
+      "0x2d8e1"
+    ],
+    "0x2dbcc": [
+      "0x2dbca"
+    ],
+    "0x2dc70": [
+      "0x2dc09"
+    ],
+    "0x2dca9": [
+      "0x2dca7"
+    ],
+    "0x2dcb3": [
+      "0x2dcb1"
+    ],
+    "0x2dcc5": [
+      "0x2dcc3"
+    ],
+    "0x2dd43": [
+      "0x2dd21",
+      "0x2dd40",
+      "0x2dd41"
+    ],
+    "0x2ddca": [
+      "0x2ddc8"
+    ],
+    "0x2de7b": [
+      "0x2de09"
+    ],
+    "0x2de26": [
+      "0x2de24"
+    ],
+    "0x2dfa4": [
+      "0x2df39"
+    ],
+    "0x2df53": [
+      "0x2df4f",
+      "0x2df50",
+      "0x2df51"
+    ],
+    "0x2df86": [
+      "0x2df83",
+      "0x2df84"
+    ],
+    "0x2dfc7": [
+      "0x2dfc4",
+      "0x2dfc5"
+    ],
+    "0x2e053": [
+      "0x2e030",
+      "0x2e031"
+    ],
+    "0x2e0ae": [
+      "0x2e08c"
+    ],
+    "0x2e30d": [
+      "0x2e30b"
+    ],
+    "0x2d640": [
+      "0x2ed73"
+    ],
+    "0x2ede6": [
+      "0x2ede4"
+    ],
+    "0x2ee85": [
+      "0x2ee22"
+    ],
+    "0x2ee66": [
+      "0x2ee44"
+    ],
+    "0x2eee7": [
+      "0x2ee71",
+      "0x2ee72"
+    ],
+    "0x2ef01": [
+      "0x2eefe",
+      "0x2eeff"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+MAGIC main: total=813 done=813 missing=0 stubbed=0
+MAGIC overlay: total=144 done=144 missing=0 stubbed=0
+WIZARDS main: total=923 done=923 missing=0 stubbed=0
+WIZARDS overlay: total=1374 done=1374 missing=0 stubbed=0

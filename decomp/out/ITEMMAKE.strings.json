@@ -1,0 +1,764 @@
+{
+  "strings": [
+    {
+      "addr": "0xe1b7",
+      "text": "SQR="
+    },
+    {
+      "addr": "0x11baf",
+      "text": "vy=d"
+    },
+    {
+      "addr": "0x24216",
+      "text": "Test"
+    },
+    {
+      "addr": "0x26894",
+      "text": "Borland C++ - Copyright 1991 Borland Intl."
+    },
+    {
+      "addr": "0x26b82",
+      "text": "Alchemy"
+    },
+    {
+      "addr": "0x26b8a",
+      "text": "Warlord"
+    },
+    {
+      "addr": "0x26b92",
+      "text": "Chaos Mastery"
+    },
+    {
+      "addr": "0x26ba0",
+      "text": "Nature Mastery"
+    },
+    {
+      "addr": "0x26baf",
+      "text": "Sorcery Mastery"
+    },
+    {
+      "addr": "0x26bbf",
+      "text": "Infernal Power"
+    },
+    {
+      "addr": "0x26bce",
+      "text": "Divine Power"
+    },
+    {
+      "addr": "0x26bdb",
+      "text": "Sage Master"
+    },
+    {
+      "addr": "0x26be7",
+      "text": "Channeler"
+    },
+    {
+      "addr": "0x26bf1",
+      "text": "Myrran"
+    },
+    {
+      "addr": "0x26bf8",
+      "text": "Archmage"
+    },
+    {
+      "addr": "0x26c01",
+      "text": "Mana Focusing"
+    },
+    {
+      "addr": "0x26c0f",
+      "text": "Node Mastery"
+    },
+    {
+      "addr": "0x26c1c",
+      "text": "Famous"
+    },
+    {
+      "addr": "0x26c23",
+      "text": "Runemaster"
+    },
+    {
+      "addr": "0x26c2e",
+      "text": "Conjurer"
+    },
+    {
+      "addr": "0x26c37",
+      "text": "Charismatic"
+    },
+    {
+      "addr": "0x26c43",
+      "text": "Artificer"
+    },
+    {
+      "addr": "0x26c4d",
+      "text": "CONFIG.MOM"
+    },
+    {
+      "addr": "0x26c87",
+      "text": "Initializing Roland Drivers...$"
+    },
+    {
+      "addr": "0x26ca7",
+      "text": "SAVE"
+    },
+    {
+      "addr": "0x26cac",
+      "text": ".GAM"
+    },
+    {
+      "addr": "0x26cb1",
+      "text": "MAGIC.SET"
+    },
+    {
+      "addr": "0x26cbe",
+      "text": "FONTS.LBX"
+    },
+    {
+      "addr": "0x26cc8",
+      "text": "RESOURCE.LBX"
+    },
+    {
+      "addr": "0x26cd5",
+      "text": "SPEcial2.LBX"
+    },
+    {
+      "addr": "0x26ce2",
+      "text": "SPELLDAT.LBX"
+    },
+    {
+      "addr": "0x26cef",
+      "text": "ITEMS.LBX"
+    },
+    {
+      "addr": "0x26cf9",
+      "text": "ITEMDATA.LBX"
+    },
+    {
+      "addr": "0x26d09",
+      "text": "special2.LBX"
+    },
+    {
+      "addr": "0x26d16",
+      "text": "ITEMPOW.LBX"
+    },
+    {
+      "addr": "0x26d22",
+      "text": "SPELLSCR.LBX"
+    },
+    {
+      "addr": "0x26d32",
+      "text": "Cost: "
+    },
+    {
+      "addr": "0x26d39",
+      "text": "Item #"
+    },
+    {
+      "addr": "0x26d40",
+      "text": "Strength"
+    },
+    {
+      "addr": "0x26d49",
+      "text": "Accuracy"
+    },
+    {
+      "addr": "0x26d52",
+      "text": "Defense"
+    },
+    {
+      "addr": "0x26d5a",
+      "text": "Wizardry"
+    },
+    {
+      "addr": "0x26d63",
+      "text": "Speed"
+    },
+    {
+      "addr": "0x26d69",
+      "text": "Protection"
+    },
+    {
+      "addr": "0x26d74",
+      "text": "Amulet"
+    },
+    {
+      "addr": "0x26d7b",
+      "text": "Ring"
+    },
+    {
+      "addr": "0x26d80",
+      "text": "Cloak"
+    },
+    {
+      "addr": "0x26d86",
+      "text": "Gauntlet"
+    },
+    {
+      "addr": "0x26d8f",
+      "text": "Helm"
+    },
+    {
+      "addr": "0x26d98",
+      "text": "Sword"
+    },
+    {
+      "addr": "0x26d9e",
+      "text": "Mace"
+    },
+    {
+      "addr": "0x26dab",
+      "text": "Staff"
+    },
+    {
+      "addr": "0x26db1",
+      "text": "Wand"
+    },
+    {
+      "addr": "0x26db6",
+      "text": "Misc"
+    },
+    {
+      "addr": "0x26dbb",
+      "text": "Shield"
+    },
+    {
+      "addr": "0x26dc2",
+      "text": "Chain Mail"
+    },
+    {
+      "addr": "0x26dcd",
+      "text": "Plate Mail"
+    },
+    {
+      "addr": "0x26dd8",
+      "text": " of "
+    },
+    {
+      "addr": "0x26ddf",
+      "text": "Only four powers may be enchanted into an item"
+    },
+    {
+      "addr": "0x26e0e",
+      "text": "Choose a spell to embed in this item"
+    },
+    {
+      "addr": "0x26e33",
+      "text": "Charges"
+    },
+    {
+      "addr": "0x26e3b",
+      "text": "Itemdata.LBX"
+    },
+    {
+      "addr": "0x26e48",
+      "text": "Time:"
+    },
+    {
+      "addr": "0x26e4e",
+      "text": "SOUNDFX.LBX"
+    },
+    {
+      "addr": "0x26e73",
+      "text": "-----"
+    },
+    {
+      "addr": "0x26ec6",
+      "text": "RESOURCE"
+    },
+    {
+      "addr": "0x26edc",
+      "text": "7777HELP"
+    },
+    {
+      "addr": "0x26ee5",
+      "text": "help"
+    },
+    {
+      "addr": "0x26ef6",
+      "text": "Data"
+    },
+    {
+      "addr": "0x26efb",
+      "text": " Free: "
+    },
+    {
+      "addr": "0x26f03",
+      "text": " bytes   Memory"
+    },
+    {
+      "addr": "0x26f13",
+      "text": "k   Worst"
+    },
+    {
+      "addr": "0x26f1d",
+      "text": "k   EMM: "
+    },
+    {
+      "addr": "0x26f27",
+      "text": " blocks"
+    },
+    {
+      "addr": "0x26f2f",
+      "text": "Error- game file "
+    },
+    {
+      "addr": "0x26f41",
+      "text": " could not be found"
+    },
+    {
+      "addr": "0x26f88",
+      "text": "Near Allocation too large by "
+    },
+    {
+      "addr": "0x26fa6",
+      "text": " bytes"
+    },
+    {
+      "addr": "0x26fad",
+      "text": "Dynamic allocation too small for Allocate_Space()"
+    },
+    {
+      "addr": "0x26fdf",
+      "text": " of "
+    },
+    {
+      "addr": "0x26fe4",
+      "text": " blocks"
+    },
+    {
+      "addr": "0x26fec",
+      "text": "Failed to reload"
+    },
+    {
+      "addr": "0x26ffd",
+      "text": " Allocate_Next_Block()"
+    },
+    {
+      "addr": "0x27014",
+      "text": ": Short by "
+    },
+    {
+      "addr": "0x27020",
+      "text": "Allocation space has been corrupted for"
+    },
+    {
+      "addr": "0x27048",
+      "text": " (EMM) "
+    },
+    {
+      "addr": "0x27056",
+      "text": ".LBX"
+    },
+    {
+      "addr": "0x2705b",
+      "text": ".LBX [entry "
+    },
+    {
+      "addr": "0x2706b",
+      "text": " could not be found."
+    },
+    {
+      "addr": "0x27080",
+      "text": " has been corrupted."
+    },
+    {
+      "addr": "0x27095",
+      "text": "Insufficient memory. You need at least "
+    },
+    {
+      "addr": "0x270bd",
+      "text": "K free. Try removing all TSR's."
+    },
+    {
+      "addr": "0x270dd",
+      "text": " was not properly allocated or has been corrupted."
+    },
+    {
+      "addr": "0x27110",
+      "text": " failed to reload. Allocation too small by "
+    },
+    {
+      "addr": "0x2713c",
+      "text": " pages"
+    },
+    {
+      "addr": "0x27143",
+      "text": " is not an LBX file"
+    },
+    {
+      "addr": "0x27157",
+      "text": " exceeds number of LBX entries"
+    },
+    {
+      "addr": "0x27176",
+      "text": " has an incorrect record size"
+    },
+    {
+      "addr": "0x27194",
+      "text": " exceeds number of defined records"
+    },
+    {
+      "addr": "0x271b7",
+      "text": " cannot be reloaded into EMS w/o being first released."
+    },
+    {
+      "addr": "0x271ee",
+      "text": " EMM loading error. Insufficient EMM."
+    },
+    {
+      "addr": "0x27214",
+      "text": " Only pictures may be loaded into reserved EMM"
+    },
+    {
+      "addr": "0x27243",
+      "text": " (Reserved EMM) "
+    },
+    {
+      "addr": "0x27254",
+      "text": " LBX to"
+    },
+    {
+      "addr": "0x2725c",
+      "text": " Vga file animation frames cannot exceed 65536 bytes"
+    },
+    {
+      "addr": "0x2729e",
+      "text": "EMMXXXX0"
+    },
+    {
+      "addr": "0x272bc",
+      "text": "YO MOMA"
+    },
+    {
+      "addr": "0x272c4",
+      "text": "YO MOMA"
+    },
+    {
+      "addr": "0x272ce",
+      "text": "VGAFILEH"
+    },
+    {
+      "addr": "0x272d7",
+      "text": "EMMDATAH"
+    },
+    {
+      "addr": "0x272e0",
+      "text": ".LBX"
+    },
+    {
+      "addr": "0x272e5",
+      "text": "EMM reserved exceeded by "
+    },
+    {
+      "addr": "0x272ff",
+      "text": " blocks ["
+    },
+    {
+      "addr": "0x27309",
+      "text": ".LBX]"
+    },
+    {
+      "addr": "0x2730f",
+      "text": " reloaded into EMM, diff size ="
+    },
+    {
+      "addr": "0x27332",
+      "text": "EMM 2long"
+    },
+    {
+      "addr": "0x2733c",
+      "text": "You must have at least "
+    },
+    {
+      "addr": "0x27354",
+      "text": "K of expanded memory."
+    },
+    {
+      "addr": "0x27372",
+      "text": "FONTS.LBX"
+    },
+    {
+      "addr": "0x274c1",
+      "text": "0hiUxKKQXiw"
+    },
+    {
+      "addr": "0x274f2",
+      "text": "RND no 0's"
+    },
+    {
+      "addr": "0x274fd",
+      "text": "NO_HELP"
+    },
+    {
+      "addr": "0x27508",
+      "text": "SCRDMP00.FLI"
+    },
+    {
+      "addr": "0x27517",
+      "text": "SCRDMP"
+    },
+    {
+      "addr": "0x27f06",
+      "text": "NOT IN USE"
+    },
+    {
+      "addr": "0x27f50",
+      "text": "AIDT"
+    },
+    {
+      "addr": "0x27f65",
+      "text": "^SNDDRV.LBX"
+    },
+    {
+      "addr": "0x27f71",
+      "text": "FAT."
+    },
+    {
+      "addr": "0x27f79",
+      "text": "BLASTER"
+    },
+    {
+      "addr": "0x27f81",
+      "text": "0123456789ABCDEF"
+    },
+    {
+      "addr": "0x27f92",
+      "text": "You selected an invalid sound driver, "
+    },
+    {
+      "addr": "0x27fb9",
+      "text": "reconfigure hardware options"
+    },
+    {
+      "addr": "0x27fd6",
+      "text": "You selected an invalid digi driver, "
+    },
+    {
+      "addr": "0x27ffc",
+      "text": "Sound driver is not a valid XMIDI driver, "
+    },
+    {
+      "addr": "0x28027",
+      "text": "Digi driver is not a valid DSP driver, "
+    },
+    {
+      "addr": "0x2804f",
+      "text": "Music "
+    },
+    {
+      "addr": "0x28056",
+      "text": "I/O parameters are incorrect, "
+    },
+    {
+      "addr": "0x28075",
+      "text": "Music I/O parameters are incorrect, "
+    },
+    {
+      "addr": "0x2809a",
+      "text": "Digi Driver "
+    },
+    {
+      "addr": "0x280a7",
+      "text": "Not a valid sound file"
+    },
+    {
+      "addr": "0x280be",
+      "text": "Couldn't load XMIDI file"
+    },
+    {
+      "addr": "0x280d7",
+      "text": "Sequence did not register"
+    },
+    {
+      "addr": "0x280f1",
+      "text": "Timbre not found"
+    },
+    {
+      "addr": "0x28102",
+      "text": "Could not load"
+    },
+    {
+      "addr": "0x28111",
+      "text": "Not a valid"
+    },
+    {
+      "addr": "0x2811d",
+      "text": "Could not load sound file"
+    },
+    {
+      "addr": "0x281b6",
+      "text": "@@@@ "
+    },
+    {
+      "addr": "0x28418",
+      "text": ".$$$"
+    },
+    {
+      "addr": "0x2841e",
+      "text": ".COM"
+    },
+    {
+      "addr": "0x28423",
+      "text": ".EXE"
+    },
+    {
+      "addr": "0x28428",
+      "text": "PATH"
+    }
+  ],
+  "xrefs": {
+    "0xe1b7": [
+      "0xe712",
+      "0xe7d1",
+      "0xe812",
+      "0xe865"
+    ],
+    "0x26b8a": [
+      "0x26b88"
+    ],
+    "0x26ba0": [
+      "0x26b9e"
+    ],
+    "0x26baf": [
+      "0x26bad"
+    ],
+    "0x26c37": [
+      "0x26bbb",
+      "0x26bbc",
+      "0x26c34",
+      "0x26c35"
+    ],
+    "0x26bbf": [
+      "0x26bbd"
+    ],
+    "0x26bce": [
+      "0x26bcb",
+      "0x26bcc"
+    ],
+    "0x26bdb": [
+      "0x26bd8",
+      "0x26bd9"
+    ],
+    "0x26be7": [
+      "0x26be4",
+      "0x26be5"
+    ],
+    "0x26bf1": [
+      "0x26bee",
+      "0x26bef"
+    ],
+    "0x26c1c": [
+      "0x26c1a"
+    ],
+    "0x26c23": [
+      "0x26c21"
+    ],
+    "0x26c2e": [
+      "0x26c2b",
+      "0x26c2c"
+    ],
+    "0x26c4d": [
+      "0x26c4a",
+      "0x26c4b"
+    ],
+    "0x26cd5": [
+      "0x26c64",
+      "0x26c6e"
+    ],
+    "0x26d7b": [
+      "0x26d09",
+      "0x26d78",
+      "0x26d79"
+    ],
+    "0x26d32": [
+      "0x26d30"
+    ],
+    "0x26d52": [
+      "0x26d50"
+    ],
+    "0x26d63": [
+      "0x26d61"
+    ],
+    "0x26d8f": [
+      "0x26d8c",
+      "0x26d8d"
+    ],
+    "0x26dab": [
+      "0x26da9"
+    ],
+    "0x26e4e": [
+      "0x26e2c"
+    ],
+    "0x26e3b": [
+      "0x26e37",
+      "0x26e38",
+      "0x26e39"
+    ],
+    "0x26f13": [
+      "0x26f11"
+    ],
+    "0x26f1d": [
+      "0x26f1b"
+    ],
+    "0x26f2f": [
+      "0x26f2d"
+    ],
+    "0x26fad": [
+      "0x26f8b",
+      "0x26faa",
+      "0x26fab"
+    ],
+    "0x26fec": [
+      "0x26fea"
+    ],
+    "0x2706b": [
+      "0x27004",
+      "0x2700a"
+    ],
+    "0x27048": [
+      "0x27046"
+    ],
+    "0x27194": [
+      "0x27129"
+    ],
+    "0x27143": [
+      "0x2713f",
+      "0x27140",
+      "0x27141"
+    ],
+    "0x27176": [
+      "0x27173",
+      "0x27174"
+    ],
+    "0x271b7": [
+      "0x271b4",
+      "0x271b5"
+    ],
+    "0x27243": [
+      "0x27220",
+      "0x27221"
+    ],
+    "0x2729e": [
+      "0x2727c"
+    ],
+    "0x274fd": [
+      "0x274fb"
+    ],
+    "0x27fd6": [
+      "0x27fd4"
+    ],
+    "0x28075": [
+      "0x28012"
+    ],
+    "0x28056": [
+      "0x28034"
+    ],
+    "0x280d7": [
+      "0x28061",
+      "0x28062"
+    ],
+    "0x280f1": [
+      "0x280ee",
+      "0x280ef"
+    ]
+  }
+}

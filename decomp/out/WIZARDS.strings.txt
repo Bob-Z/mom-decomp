@@ -1,0 +1,1388 @@
+; Strings recovered from WIZARDS.EXE load image
+
+0x00948d  'SQR='                                             refs: 0x99e8 0x9aa7 0x9ae8 0x9b3b
+0x00ce85  'vy=d'                                             refs: 
+0x01fdc0  'Test'                                             refs: 
+0x022438  '&PATH='                                           refs: 
+0x0231b2  'EMMXXXX0'                                         refs: 
+0x0236b0  'VDISK'                                            refs: 
+0x0237f2  'VDISK FAKE'                                       refs: 
+0x023db0  'wizards.exe'                                      refs: 
+0x026aa4  'Borland C++ - Copyright 1991 Borland Intl.'       refs: 
+0x028a5f  '(#(.(6(=('                                        refs: 
+0x028a74  'F(Q(\\(f(t(('                                     refs: 
+0x028b22  'Alchemy'                                          refs: 
+0x028b2a  'Warlord'                                          refs: 0x28b28
+0x028b32  'Chaos Mastery'                                    refs: 
+0x028b40  'Nature Mastery'                                   refs: 0x28b3e
+0x028b4f  'Sorcery Mastery'                                  refs: 0x28b4d
+0x028b5f  'Infernal Power'                                   refs: 0x28b5d
+0x028b6e  'Divine Power'                                     refs: 0x28b6b 0x28b6c
+0x028b7b  'Sage Master'                                      refs: 0x28b78 0x28b79
+0x028b87  'Channeler'                                        refs: 0x28b84 0x28b85
+0x028b91  'Myrran'                                           refs: 0x28b8e 0x28b8f
+0x028b98  'Archmage'                                         refs: 
+0x028ba1  'Mana Focusing'                                    refs: 
+0x028baf  'Node Mastery'                                     refs: 
+0x028bbc  'Famous'                                           refs: 0x28bba
+0x028bc3  'Runemaster'                                       refs: 0x28bc1
+0x028bce  'Conjurer'                                         refs: 0x28bcb 0x28bcc
+0x028bd7  'Charismatic'                                      refs: 0x28b5b 0x28b5c 0x28bd4 0x28bd5
+0x028be3  'Artificer'                                        refs: 
+0x028bed  'Outpost'                                          refs: 0x28bea 0x28beb
+0x028bf5  'Hamlet'                                           refs: 0x28bf3
+0x028bfc  'Village'                                          refs: 0x28bf9 0x28bfa
+0x028c04  'Town'                                             refs: 
+0x028c09  'City'                                             refs: 
+0x028c0e  'Capital'                                          refs: 0x28c0c
+0x028c16  'Summoning Circle'                                 refs: 
+0x028c27  'Earth Gate'                                       refs: 
+0x028c32  'Stream Of Life'                                   refs: 
+0x028c41  'Astral Gate'                                      refs: 
+0x028c4d  'Fortress'                                         refs: 
+0x028c56  'Dark Rituals'                                     refs: 0x28c54
+0x028c63  'Altar of Battle'                                  refs: 0x28c61
+0x028c73  'Dwarf'                                            refs: 
+0x028c79  'Barbarian'                                        refs: 
+0x028c83  'Sage'                                             refs: 
+0x028c88  'Dervish'                                          refs: 
+0x028c90  'Beastmaster'                                      refs: 
+0x028c9c  'Bard'                                             refs: 0x28c99 0x28c9a
+0x028ca1  'Orc Warrior'                                      refs: 
+0x028cad  'Healer'                                           refs: 0x28cab
+0x028cb4  'Huntress'                                         refs: 0x28cb1 0x28cb2
+0x028cbd  'Thief'                                            refs: 0x28cbb
+0x028cc3  'Druid'                                            refs: 
+0x028cc9  'War Monk'                                         refs: 
+0x028cd2  'Warrior Mage'                                     refs: 
+0x028cdf  'Magician'                                         refs: 0x28c7b
+0x028ce8  'Assassin'                                         refs: 
+0x028cf1  'Wind Mage'                                        refs: 
+0x028cfb  'Ranger'                                           refs: 
+0x028d02  'Draconian'                                        refs: 0x28c89 0x28c8a 0x28cfe 0x28cff 0x28d00
+0x028d0c  'Witch'                                            refs: 
+0x028d12  'Golden One'                                       refs: 
+0x028d1d  'Ninja'                                            refs: 
+0x028d23  'Rogue'                                            refs: 
+0x028d29  'Amazon'                                           refs: 
+0x028d30  'Warlock'                                          refs: 0x28cc5
+0x028d38  'Unknown'                                          refs: 
+0x028d40  'Illusionist'                                      refs: 0x28cd5
+0x028d4c  'Swordsman'                                        refs: 0x28d4a
+0x028d56  'Priestess'                                        refs: 
+0x028d60  'Paladin'                                          refs: 0x28d5e
+0x028d68  'Black Knight'                                     refs: 
+0x028d75  'Elven Archer'                                     refs: 0x28d73
+0x028d82  'Necromancer'                                      refs: 0x28d7f 0x28d80
+0x028d8e  'Chaos Warrior'                                    refs: 0x28d8b 0x28d8c
+0x028d9c  'Chosen'                                           refs: 0x28d9a
+0x028da3  'Trireme'                                          refs: 
+0x028dab  'Galley'                                           refs: 
+0x028db2  'Catapult'                                         refs: 0x28daf 0x28db0
+0x028dbb  'Warship'                                          refs: 0x28db9
+0x028dc3  'Spearmen'                                         refs: 0x28dc1
+0x028dcc  'Swordsmen'                                        refs: 
+0x028dd6  'Bowmen'                                           refs: 
+0x028ddd  'Cavalry'                                          refs: 
+0x028de5  'Shaman'                                           refs: 0x28de3
+0x028dec  'Settlers'                                         refs: 
+0x028df5  'Berserkers'                                       refs: 0x28df3
+0x028e00  'Halberdiers'                                      refs: 0x28dfe
+0x028e0c  'Priests'                                          refs: 0x28e0a
+0x028e14  'Magicians'                                        refs: 0x28e12
+0x028e1e  'Engineers'                                        refs: 0x28e1c
+0x028e28  'Centaurs'                                         refs: 0x28dbe 0x28e26
+0x028e31  'Manticores'                                       refs: 0x28e2f
+0x028e3c  'Minotaurs'                                        refs: 0x28e39 0x28e3a
+0x028e46  'Nightblades'                                      refs: 0x28e44
+0x028e52  'Warlocks'                                         refs: 0x28e4e 0x28e4f 0x28e50
+0x028e5b  'Nightmares'                                       refs: 0x28e59
+0x028e66  'Doom Drakes'                                      refs: 0x28e63 0x28e64
+0x028e72  'Air Ship'                                         refs: 0x28dfc 0x28dfd 0x28e6f 0x28e70
+0x028e7b  'Hammerhands'                                      refs: 0x28e79
+0x028e87  'Steam Cannon'                                     refs: 0x28e84 0x28e85
+0x028e94  'Golem'                                            refs: 
+0x028e9a  'Wolf Riders'                                      refs: 0x28e23 0x28e24 0x28e25
+0x028ea6  'Slingers'                                         refs: 0x28ea4
+0x028eaf  'Longbowmen'                                       refs: 0x28ead
+0x028eba  'Elven Lords'                                      refs: 
+0x028ec6  'Pegasai'                                          refs: 0x28ec3 0x28ec4
+0x028ece  'Pikemen'                                          refs: 0x28e5f
+0x028ed6  'Paladins'                                         refs: 
+0x028edf  'Stag Beetle'                                      refs: 0x28edd
+0x028eeb  'Javelineers'                                      refs: 
+0x028ef7  'Dragon Turtle'                                    refs: 0x28ef5
+0x028f05  'Horsebowmen'                                      refs: 
+0x028f11  'Rangers'                                          refs: 
+0x028f19  'Griffins'                                         refs: 0x28f17
+0x028f22  'Wyvern Riders'                                    refs: 0x28f20
+0x028f30  'War Trolls'                                       refs: 0x28f2e
+0x028f3b  'War Mammoths'                                     refs: 0x28f39
+0x028f48  'Magic Spirit'                                     refs: 0x28f46
+0x028f55  'Hell Hounds'                                      refs: 0x28ee5 0x28ee6 0x28ee7 0x28f53
+0x028f61  'Gargoyles'                                        refs: 0x28f5e 0x28f5f
+0x028f6b  'Fire Giant'                                       refs: 0x28f68 0x28f69
+0x028f76  'Fire Elemental'                                   refs: 0x28f00 0x28f74
+0x028f85  'Chaos Spawn'                                      refs: 0x28f1a
+0x028f91  'Chimera'                                          refs: 
+0x028f99  'Doom Bat'                                         refs: 
+0x028fa2  'Efreet'                                           refs: 0x28f2b 0x28f2c 0x28f2d 0x28fa0
+0x028fa9  'Hydra'                                            refs: 0x28fa5 0x28fa6 0x28fa7
+0x028faf  'Great Drake'                                      refs: 
+0x028fbb  'Skeletons'                                        refs: 
+0x028fc5  'Ghouls'                                           refs: 0x28fc3
+0x028fcc  'Night Stalker'                                    refs: 0x28f5c 0x28f63 0x28fca
+0x028fda  'Werewolves'                                       refs: 0x28fd7 0x28fd8
+0x028fe5  'Demon'                                            refs: 0x28fe2 0x28fe3
+0x028feb  'Wraiths'                                          refs: 
+0x028ff3  'Shadow Demons'                                    refs: 0x28ff1
+0x029001  'Death Knights'                                    refs: 0x28fff
+0x02900f  'Demon Lord'                                       refs: 0x28fab 0x28fac 0x2900d
+0x02901a  'Zombies'                                          refs: 0x28ff8
+0x029022  'Unicorns'                                         refs: 0x2901f 0x29020
+0x02902b  'Guardian Spirit'                                  refs: 0x29029
+0x02903b  'Angel'                                            refs: 0x29039
+0x029041  'Arch Angel'                                       refs: 
+0x02904c  'War Bears'                                        refs: 
+0x029056  'Sprites'                                          refs: 0x29054
+0x02905e  'Cockatrices'                                      refs: 0x2905b 0x2905c
+0x02906a  'Basilisk'                                         refs: 0x29067 0x29068
+0x029073  'Giant Spiders'                                    refs: 
+0x029081  'Stone Giant'                                      refs: 0x2900c 0x2907f
+0x02908d  'Colossus'                                         refs: 0x2908b
+0x029096  'Gorgons'                                          refs: 0x29094
+0x02909e  'Earth Elemental'                                  refs: 0x2909c
+0x0290ae  'Behemoth'                                         refs: 
+0x0290b7  'Great Wyrm'                                       refs: 
+0x0290c2  'Floating Island'                                  refs: 
+0x0290d2  'Phantom Beast'                                    refs: 
+0x0290e0  'Phantom Warriors'                                 refs: 0x290de
+0x0290f1  'Storm Giant'                                      refs: 0x290ef
+0x0290fd  'Air Elemental'                                    refs: 0x290fb
+0x02910b  'Djinn'                                            refs: 0x290a1
+0x029111  'Sky Drake'                                        refs: 
+0x02911b  'Nagas'                                            refs: 
+0x029121  'Beastmen'                                         refs: 0x290ff 0x2911f
+0x02912a  'Dark Elf'                                         refs: 
+0x029133  'Dwarven'                                          refs: 
+0x02913b  'Gnoll'                                            refs: 
+0x029141  'Halfling'                                         refs: 
+0x02914a  'High Elf'                                         refs: 
+0x029153  'High Men'                                         refs: 0x290dd
+0x02915c  'Klackon'                                          refs: 
+0x029164  'Lizardman'                                        refs: 
+0x02916e  'Nomad'                                            refs: 
+0x029178  'Troll'                                            refs: 
+0x02917e  'Arcane'                                           refs: 
+0x029185  'Nature'                                           refs: 
+0x02918c  'Sorcery'                                          refs: 
+0x029194  'Chaos'                                            refs: 0x29125 0x29192
+0x02919a  'Death'                                            refs: 0x29124 0x29198
+0x0291a0  'Wall of Fire'                                     refs: 
+0x0291ad  'Chaos Rift'                                       refs: 
+0x0291b8  'Evil Presence'                                    refs: 0x291b5 0x291b6
+0x0291c6  'Cursed Lands'                                     refs: 
+0x0291d3  'Pestilence'                                       refs: 0x291b1 0x291d0 0x291d1
+0x0291de  'Cloud of Shadow'                                  refs: 
+0x0291ee  'Famine'                                           refs: 0x291ec
+0x0291f5  'Flying'                                           refs: 
+0x0291fc  'Nature Ward'                                      refs: 0x29188
+0x029208  'Sorcery Ward'                                     refs: 
+0x029215  'Chaos Ward'                                       refs: 
+0x029220  'Life Ward'                                        refs: 
+0x02922a  'Death Ward'                                       refs: 
+0x029235  "Nature's Eye"                                     refs: 
+0x029242  'Stream of Life'                                   refs: 
+0x029251  "Gaia's Blessing"                                  refs: 
+0x029261  'Inspirations'                                     refs: 
+0x02926e  'Prosperity'                                       refs: 0x2926c
+0x029279  'Heavenly Light'                                   refs: 0x29277
+0x029288  'Consecration'                                     refs: 0x2920c 0x2920d 0x29286
+0x029295  'Wall of Darkness'                                 refs: 
+0x0292a6  'Nightshade'                                       refs: 0x2923f 0x292a4
+0x0292b1  'Maniacal'                                         refs: 
+0x0292ba  'Ruthless'                                         refs: 
+0x0292c3  'Aggressive'                                       refs: 0x292c1
+0x0292ce  'Chaotic'                                          refs: 
+0x0292d6  'Lawful'                                           refs: 
+0x0292dd  'Peaceful'                                         refs: 
+0x0292e6  'Pragmatist'                                       refs: 
+0x0292f1  'Militarist'                                       refs: 0x29276 0x2928e 0x292ef
+0x0292fc  'Theurgist'                                        refs: 0x292fa
+0x029306  'Perfectionist'                                    refs: 0x29304
+0x029314  'Expansionist'                                     refs: 0x29312
+0x029321  'CONFIG.MOM'                                       refs: 0x2931f
+0x02935b  'Initializing Roland Drivers...$'                  refs: 
+0x02937b  'SAVE'                                             refs: 
+0x029380  '.GAM'                                             refs: 
+0x029385  'MAGIC.SET'                                        refs: 
+0x029392  'FONTS.LBX'                                        refs: 
+0x02939c  'OVERXYZ'                                          refs: 
+0x0293a4  'SAVE'                                             refs: 
+0x0293a9  '.GAM'                                             refs: 0x29338 0x29342
+0x0293b1  'MAGIC.SET'                                        refs: 
+0x0293be  'MAIN.LBX'                                         refs: 
+0x0293c7  'BACKGRND.LBX'                                     refs: 
+0x0293d4  'UNITS1.LBX'                                       refs: 
+0x0293df  'UNITS2.LBX'                                       refs: 
+0x0293ea  'UNITVIEW.LBX'                                     refs: 
+0x0293f7  'SPECIAL.LBX'                                      refs: 
+0x029403  'SPECIAL2.LBX'                                     refs: 
+0x029410  'ITEMS.LBX'                                        refs: 
+0x02941a  'CHRIVER.LBX'                                      refs: 
+0x029426  'ITEMISC.LBX'                                      refs: 
+0x029432  'CITYSCAP.LBX'                                     refs: 
+0x02943f  'MAPBACK.LBX'                                      refs: 
+0x02944b  'CMBMAGIC.LBX'                                     refs: 
+0x029458  'CMBTCITY.LBX'                                     refs: 
+0x029465  'CITYWALL.LBX'                                     refs: 
+0x029472  'TERRAIN.LBX'                                      refs: 
+0x02947e  'TERRSTAT'                                         refs: 
+0x029487  'MAPBACK'                                          refs: 
+0x02948f  'MAIN'                                             refs: 
+0x029494  'BACKGRND'                                         refs: 
+0x02949d  'SOUNDFX'                                          refs: 
+0x0294a5  'SPELLDAT.LBX'                                     refs: 
+0x0294b2  'BUILDDAT.LBX'                                     refs: 
+0x0294bf  'UNITS1'                                           refs: 
+0x0294c6  'UNITS2'                                           refs: 
+0x0294cd  'CMBMAGIC'                                         refs: 
+0x0294d6  'CMBTCITY'                                         refs: 
+0x0294df  'CHRIVER'                                          refs: 
+0x0294e7  'CITYWALL'                                         refs: 
+0x0294f0  'CITYSCAP'                                         refs: 
+0x0294f9  'UNITVIEW'                                         refs: 
+0x029502  'SPECIAL'                                          refs: 
+0x02950a  'SPECIAL2'                                         refs: 
+0x029513  'ITEMS'                                            refs: 
+0x029519  'ITEMISC'                                          refs: 
+0x029521  'special2'                                         refs: 
+0x02952c  'population'                                       refs: 
+0x029537  'production'                                       refs: 
+0x029542  'city'                                             refs: 
+0x029547  'walls'                                            refs: 0x29545
+0x029564  ' Gold'                                            refs: 
+0x02956b  ' by purchasing '                                  refs: 
+0x02959c  ' spell?'                                          refs: 
+0x0295a4  'You can only sell back one building each turn.'   refs: 0x29582
+0x02962c  ' for '                                            refs: 
+0x029632  ' gold?'                                           refs: 
+0x029639  'You cannot sell back the '                        refs: 
+0x029653  ' because it is required by the '                  refs: 
+0x029673  'Converts production to gold.'                     refs: 0x29602
+0x029690  'Increases population growth rate.'                refs: 
+0x0296b2  ' of '                                             refs: 
+0x0296b7  ' (Plague)'                                        refs: 
+0x0296c1  ' (Pop. Boom)'                                     refs: 
+0x0296ce  'Population: '                                     refs: 0x29667
+0x0296e5  'Turns'                                            refs: 0x2967f 0x29680
+0x0296eb  'Turn'                                             refs: 0x296e9
+0x0296f8  'The '                                             refs: 0x29687
+0x0296fd  ' has completed the construction of '              refs: 0x29696
+0x029721  'MUSIC'                                            refs: 
+0x029727  'Name Starting City'                               refs: 
+0x02973a  'RELOAD'                                           refs: 0x29738
+0x029745  'city'                                             refs: 
+0x02974c  'plane'                                            refs: 
+0x029771  ' spell?'                                          refs: 
+0x029779  ' of '                                             refs: 0x29757
+0x02977e  'Units'                                            refs: 
+0x029784  'No Report'                                        refs: 0x29782
+0x02978e  'Destroyed'                                        refs: 0x2978c
+0x029798  'Nightshade'                                       refs: 
+0x0297a8  'HELP'                                             refs: 0x297a6
+0x0297ad  'LISTDAT'                                          refs: 
+0x0297b7  'Food'                                             refs: 
+0x0297bc  ' (Replaced)'                                      refs: 
+0x0297c8  'Production'                                       refs: 
+0x0297d3  'Building Maintenance'                             refs: 0x29763
+0x0297e8  'More'                                             refs: 
+0x0297ed  'Gold'                                             refs: 
+0x0297f2  'Magical Power'                                    refs: 
+0x029802  'Spell Research'                                   refs: 
+0x029812  'BUILDESC'                                         refs: 
+0x02981d  'There are already too many units currently in the city.' refs: 
+0x029855  'There is not enough population to support new construction.' refs: 
+0x029891  'Cancel'                                           refs: 
+0x02989d  'Spearmen'                                         refs: 
+0x0298a6  'Swordsmen'                                        refs: 
+0x0298f2  'You may not throw any spells while you are banished.  There are at least ' refs: 0x2987c
+0x02993c  ' turns remaining until you may return.'           refs: 
+0x029963  'Some units do not have enough food and will die unless you allocate more farmers in a city.  Do you wish to allow them to die?' refs: 0x29941
+0x0299e2  'The selected units cannot move on this plane.'    refs: 
+0x029a10  'turn'                                             refs: 0x299a9
+0x029a26  'MUSIC'                                            refs: 0x299b0 0x299b1
+0x029a2c  'Planar Seal prevents your units from changing planes.' refs: 
+0x029a62  'The selected units cannot Planar Travel at this location.' refs: 
+0x029a9c  'The '                                             refs: 0x29a7a
+0x029aa1  ' of '                                             refs: 
+0x029aa6  ' can no longer produce '                          refs: 
+0x029ac0  'The Guardian Spirit occupying this node kills your spirit.' refs: 
+0x029bc2  'DCBA@ABCCBA@ABCDBA@ABCDCA@ABCDCB@ABCDCBAABCDCBA@BCDCBA@ACDCBA@ABdcba`abccba`abcdba`abcdca`abcdcb`abcdcbaabcdcba`bcdcba`acdcba`abGP' refs: 
+0x029c4e  'Moves:'                                           refs: 
+0x029c56  'Gold'                                             refs: 
+0x029c5b  'Food'                                             refs: 
+0x029c60  'Mana'                                             refs: 
+0x029c65  'Conjunction'                                      refs: 
+0x029c71  'Bad Moon'                                         refs: 
+0x029c7a  'Good Moon'                                        refs: 
+0x029c84  'Mana Short'                                       refs: 
+0x029c99  'RELOAD'                                           refs: 
+0x029ca0  'ARMYLIST'                                         refs: 
+0x029ca9  'The Cities Of '                                   refs: 
+0x029cb8  'Name'                                             refs: 
+0x029cbd  'Race'                                             refs: 
+0x029cc6  'Gold'                                             refs: 0x29cc4
+0x029ccf  'Producing'                                        refs: 
+0x029cd9  'Time'                                             refs: 0x29c69
+0x029cef  'The Armies Of '                                   refs: 
+0x029cfe  'UPKEEP'                                           refs: 
+0x029d05  'ARMYLIST'                                         refs: 
+0x029d0e  'PORTRAIT'                                         refs: 
+0x029d23  'Road'                                             refs: 
+0x029d28  'Building'                                         refs: 
+0x029d31  'Blocked.  Roads can not be built across large bodies of water.' refs: 
+0x029d70  'It will take '                                    refs: 
+0x029d7e  ' turn'                                            refs: 
+0x029d86  ' to complete the construction of this road.'      refs: 0x29d63 0x29d64 0x29d84
+0x029db7  'Select a'                                         refs: 
+0x029dc0  ' friendly unit '                                  refs: 
+0x029dd0  ' friendly group '                                 refs: 
+0x029de1  'n enemy unit '                                    refs: 
+0x029def  'n enemy group '                                   refs: 0x29dcd
+0x029dfe  ' space '                                          refs: 
+0x029e06  ' friendly city '                                  refs: 
+0x029e16  'n enemy city '                                    refs: 
+0x029e24  ' magic node '                                     refs: 
+0x029e31  'as the target for '                               refs: 
+0x029e48  ' spell.'                                          refs: 
+0x029e50  'Casting'                                          refs: 
+0x029e64  'PORTRAIT'                                         refs: 
+0x029e72  'Dismiss'                                          refs: 
+0x029ec1  'Cost'                                             refs: 
+0x029ece  'Moves'                                            refs: 
+0x029ed4  'Heads'                                            refs: 0x29ed1 0x29ed2
+0x029eda  'Damage'                                           refs: 0x29ed7 0x29ed8
+0x029ee1  'Upkeep'                                           refs: 
+0x029ee8  'Melee'                                            refs: 0x29ee4 0x29ee5 0x29ee6
+0x029eee  'Range'                                            refs: 
+0x029ef4  'Armor'                                            refs: 0x29e83
+0x029efa  'Resist'                                           refs: 0x29ef8
+0x029f01  'Hits'                                             refs: 0x29e97 0x29eff
+0x029f06  'Maintenance'                                      refs: 0x29f04
+0x029f12  'Allows'                                           refs: 
+0x029f28  'DESTIN'                                           refs: 0x29eb9
+0x029f33  'Write it up, give me a save game.'                refs: 
+0x029f73  ' spell.'                                          refs: 
+0x029f7b  'You may not contact other wizards while you are banished.' refs: 
+0x029fb9  'No Spell'                                         refs: 
+0x029fca  'Casting Skill:'                                   refs: 
+0x029fdd  'Magic Reserve:'                                   refs: 
+0x029fec  'Power Base:'                                      refs: 
+0x029ff8  'Casting:'                                         refs: 
+0x02a001  'Researching:'                                     refs: 
+0x02a00e  'Summon To:'                                       refs: 
+0x02a019  'None'                                             refs: 0x29faf
+0x02a01e  'More...'                                          refs: 
+0x02a02e  'MAGIC'                                            refs: 
+0x02a034  'LILWIZ'                                           refs: 
+0x02a05b  '6!6-666:6Hate'                                    refs: 0x29ff4
+0x02a069  'Troubled'                                         refs: 
+0x02a072  'Tense'                                            refs: 
+0x02a078  'Restless'                                         refs: 
+0x02a081  'Unease'                                           refs: 0x2a07f
+0x02a088  'Neutral'                                          refs: 
+0x02a090  'Relaxed'                                          refs: 
+0x02a098  'Calm'                                             refs: 
+0x02a09d  'Peaceful'                                         refs: 
+0x02a0a6  'Friendly'                                         refs: 
+0x02a0af  'Harmony'                                          refs: 0x2a0ad
+0x02a0b7  'No Treaty'                                        refs: 0x2a0b5
+0x02a0c1  'Wizard Pact'                                      refs: 0x2a0bf
+0x02a0cd  'Alliance'                                         refs: 0x2a066 0x2a0cb
+0x02a0da  'Final War'                                        refs: 0x2a0d8
+0x02a0e8  'Relations:'                                       refs: 
+0x02a0f3  'Treaties:'                                        refs: 0x2a07d 0x2a07e
+0x02a0fd  'Personality:'                                     refs: 
+0x02a10a  'Objective:'                                       refs: 
+0x02a11b  'Fame'                                             refs: 
+0x02a128  'Heroes'                                           refs: 
+0x02a133  'LILWIZ'                                           refs: 
+0x02a13a  'MAGIC'                                            refs: 
+0x02a142  'Same Location'                                    refs: 
+0x02a150  'Item Teleport'                                    refs: 
+0x02a164  'ARMYLIST'                                         refs: 
+0x02a16d  'PORTRAIT'                                         refs: 
+0x02a195  ' and gain '                                       refs: 
+0x02a1a0  ' mana crystals?'                                  refs: 
+0x02a1f2  'You do not have enough mana crystals to transfer this item.' refs: 0x2a1ce 0x2a1cf 0x2a1d0
+0x02a232  'This unit will drown if the item is removed.'     refs: 
+0x02a264  'Surveyor'                                         refs: 
+0x02a273  'Cartographer'                                     refs: 
+0x02a283  'Apprentice'                                       refs: 
+0x02a291  'Historian'                                        refs: 
+0x02a29e  'Astrologer'                                       refs: 
+0x02a2ac  'Chancellor'                                       refs: 
+0x02a2ba  'Tax Collector'                                    refs: 
+0x02a2cb  'Grand Vizier'                                     refs: 
+0x02a2dd  'Mirror'                                           refs: 
+0x02a2e7  'Select An Advisor'                                refs: 0x2a276
+0x02a2f9  ' gold,'                                           refs: 0x2a285 0x2a2f7
+0x02a300  '% unrest'                                         refs: 
+0x02a337  ' Tax Per Population '                             refs: 
+0x02a34c  'RELOAD'                                           refs: 
+0x02a355  'January'                                          refs: 
+0x02a35d  'February'                                         refs: 0x2a35b
+0x02a366  'March'                                            refs: 0x2a2f5 0x2a364
+0x02a36c  'April'                                            refs: 
+0x02a376  'June'                                             refs: 0x2a374
+0x02a37b  'July'                                             refs: 
+0x02a380  'August'                                           refs: 0x2a37e
+0x02a387  'September'                                        refs: 0x2a385
+0x02a391  'October'                                          refs: 0x2a38e 0x2a38f
+0x02a399  'November'                                         refs: 0x2a396 0x2a397
+0x02a3a2  'December'                                         refs: 0x2a39f 0x2a3a0
+0x02a3ab  'History Of Wizards Power'                         refs: 0x2a3a8 0x2a3a9
+0x02a3c4  'Current Status Of Wizards'                        refs: 0x2a361 0x2a3c1 0x2a3c2
+0x02a3de  'Army'                                             refs: 0x2a363 0x2a3bb 0x2a3bc 0x2a3db 0x2a3dc
+0x02a3e3  'Strength'                                         refs: 0x2a3e1
+0x02a3ec  'Magic'                                            refs: 0x2a3ca
+0x02a3f2  'Spell'                                            refs: 
+0x02a3f8  'Research'                                         refs: 0x2a382 0x2a383
+0x02a405  'Neutral'                                          refs: 
+0x02a40d  'Arcanus'                                          refs: 
+0x02a415  'Myrror'                                           refs: 0x2a413
+0x02a41c  ' Plane'                                           refs: 0x2a41a
+0x02a423  'Do you wish to allow the Grand Vizier to select what buildings your cities create?' refs: 0x2a3ad
+0x02a476  'MUSIC'                                            refs: 
+0x02a47c  'No more outposts may be built.'                   refs: 0x2a408
+0x02a4bc  ' spell?'                                          refs: 
+0x02a4c4  'New Outpost Founded'                              refs: 0x2a459 0x2a4a2
+0x02a4d8  'Outpost Of '                                      refs: 0x2a464
+0x02a4e4  'New Outpost'                                      refs: 
+0x02aa44  'iC4G'                                             refs: 
+0x02aa4c  'YCOG'                                             refs: 
+0x02aa54  'jGoG'                                             refs: 
+0x02aa9c  '9HFH'                                             refs: 
+0x02aae3  ' +D=I'                                            refs: 
+0x02aaeb  '@9DVI'                                            refs: 
+0x02ab04  'Large Shield'                                     refs: 
+0x02ab11  'Plane Shift'                                      refs: 
+0x02ab1d  'Wall Crusher'                                     refs: 0x2ab1a 0x2ab1b
+0x02ab2a  'Healer'                                           refs: 0x2ab27 0x2ab28
+0x02ab31  'Create Outpost'                                   refs: 0x2ab2e 0x2ab2f
+0x02ab40  'Invisibility'                                     refs: 0x2ab3e
+0x02ab4d  'Create Undead'                                    refs: 0x2ab4b
+0x02ab5b  'Long Range'                                       refs: 
+0x02ab66  'Land Corruption'                                  refs: 
+0x02ab76  'Meld With Node'                                   refs: 
+0x02ab85  'Non Corporeal'                                    refs: 
+0x02ab93  'Wind Walking'                                     refs: 
+0x02aba0  'Regeneration'                                     refs: 
+0x02abad  'Purify'                                           refs: 0x2ab42
+0x02abb4  'Negate First Strike'                              refs: 0x2abb1 0x2abb2
+0x02abc8  'Lucky'                                            refs: 
+0x02abce  'Poison Immunity'                                  refs: 0x2abcc
+0x02abde  'Fire Immunity'                                    refs: 0x2abdc
+0x02abec  'Stoning Immunity'                                 refs: 0x2abea
+0x02abfd  'Weapon Immunity'                                  refs: 0x2ab8b 0x2ab8c 0x2abfb
+0x02ac0d  'Missiles Immunity'                                refs: 0x2ac0b
+0x02ac1f  'Illusions Immunity'                               refs: 0x2abb8 0x2ac1d
+0x02ac32  'Cold Immunity'                                    refs: 0x2abbd 0x2ac30
+0x02ac40  'Magic Immunity'                                   refs: 0x2ac3e
+0x02ac4f  'Death Immunity'                                   refs: 0x2ac4d
+0x02ac5e  'Healing Spell'                                    refs: 0x2abed 0x2ac5c
+0x02ac6c  'Fire Ball Spell'                                  refs: 
+0x02ac7c  'Doombolt Spell'                                   refs: 
+0x02ac8b  'Immolation'                                       refs: 
+0x02ac96  'Cause Fear Spell'                                 refs: 
+0x02aca7  'Web Spell'                                        refs: 
+0x02acb1  'Resistance To All'                                refs: 
+0x02acc3  'Holy Bonus'                                       refs: 
+0x02acce  'Armor Piercing'                                   refs: 0x2ac67 0x2accc
+0x02acdd  'Poison'                                           refs: 
+0x02ace4  'Life Steal'                                       refs: 
+0x02acef  'Automatic Damage'                                 refs: 
+0x02ad00  'Destruction'                                      refs: 0x2ac99
+0x02ad0c  'Illusion'                                         refs: 
+0x02ad15  'Stoning Touch'                                    refs: 
+0x02ad23  'Death Touch'                                      refs: 
+0x02ad2f  'Power Drain'                                      refs: 
+0x02ad3b  'Dispel Evil'                                      refs: 
+0x02ad47  'Chaos Channel'                                    refs: 
+0x02ad55  'Thrown'                                           refs: 0x2ad32 0x2ad33
+0x02ad5c  'Fire Breath'                                      refs: 
+0x02ad68  'Lightning'                                        refs: 
+0x02ad72  'Stoning Gaze'                                     refs: 0x2ad07
+0x02ad7f  'Doom Gaze'                                        refs: 
+0x02ad89  'Death Gaze'                                       refs: 
+0x02ad94  'Guardian Wind'                                    refs: 
+0x02ada2  'Berserk'                                          refs: 
+0x02adaa  'Cloak Of Fear'                                    refs: 
+0x02adb8  'Black Channels'                                   refs: 0x2adb6
+0x02adc7  'Wraith Form'                                      refs: 0x2adc5
+0x02add3  'Regenerate'                                       refs: 
+0x02adde  'Path Finding'                                     refs: 
+0x02adeb  'Water Walking'                                    refs: 
+0x02adf9  'Elemental Armor'                                  refs: 
+0x02ae09  'Resist Elements'                                  refs: 0x2ae07
+0x02ae19  'Stone Skin'                                       refs: 0x2ada3 0x2ada4 0x2ae17
+0x02ae24  'Iron Skin'                                        refs: 
+0x02ae2e  'Endurance'                                        refs: 
+0x02ae38  'Spell Lock'                                       refs: 
+0x02ae43  'Flight'                                           refs: 
+0x02ae4a  'Resist Magic'                                     refs: 0x2ade0 0x2ae48
+0x02ae57  'Flame Blade'                                      refs: 
+0x02ae63  'Eldritch Weapon'                                  refs: 
+0x02ae73  'True Sight'                                       refs: 0x2ae04
+0x02ae7e  'Holy Weapon'                                      refs: 0x2ae7c
+0x02ae8a  'Heroism'                                          refs: 
+0x02ae92  'Bless'                                            refs: 
+0x02ae98  'Lion Heart'                                       refs: 0x2ae96
+0x02aea3  'Giant Strength'                                   refs: 0x2ae81 0x2aea1
+0x02aeb2  'Planar Travel'                                    refs: 
+0x02aec0  'Holy Armor'                                       refs: 
+0x02aecb  'Righteousness'                                    refs: 0x2aec9
+0x02aed9  'Invulnerability'                                  refs: 0x2aeb7 0x2aed7
+0x02aee9  'Vertigo'                                          refs: 0x2aee7
+0x02aef1  'Confusion'                                        refs: 
+0x02aefb  'Whirlwind'                                        refs: 
+0x02af05  'Mind Storm'                                       refs: 
+0x02af10  'Shatter'                                          refs: 
+0x02af18  'Weakness'                                         refs: 0x2af15 0x2af16
+0x02af21  'Black Sleep'                                      refs: 0x2af1f
+0x02af2d  'Warp Creature'                                    refs: 0x2af29 0x2af2a 0x2af2b
+0x02af3b  'Mind Twist'                                       refs: 
+0x02af46  'Haste'                                            refs: 0x2af44
+0x02af50  'Creature Binding'                                 refs: 
+0x02af61  'Posession'                                        refs: 0x2aee6 0x2aeea 0x2aeeb 0x2aef6
+0x02af6b  'Merging'                                          refs: 0x2af00
+0x02af73  'Recruit'                                          refs: 
+0x02af7b  'Regular'                                          refs: 0x2af14 0x2af79
+0x02af83  'Veteran'                                          refs: 0x2af81
+0x02af8b  'Elite'                                            refs: 
+0x02af91  'Ultra Elite'                                      refs: 
+0x02af9d  'Champion'                                         refs: 
+0x02afa6  'Hero'                                             refs: 
+0x02afab  'Myrmidon'                                         refs: 0x2af37
+0x02afb4  'Captain'                                          refs: 
+0x02afbc  'Commander'                                        refs: 
+0x02afc6  'Lord'                                             refs: 0x2afc2 0x2afc3 0x2afc4
+0x02afcb  'Grand Lord'                                       refs: 0x2af54
+0x02afd6  'Super Hero'                                       refs: 0x2af6c 0x2af6d
+0x02afe1  'Demi-God'                                         refs: 
+0x02aff9  ' ep)'                                             refs: 
+0x02affe  'Leadership'                                       refs: 
+0x02b00b  'Legendary'                                        refs: 0x2b009
+0x02b015  'Blademaster'                                      refs: 0x2b013
+0x02b021  'Armsmaster'                                       refs: 0x2b01e 0x2b01f
+0x02b02c  'Constitution'                                     refs: 0x2afb6 0x2b029 0x2b02a
+0x02b039  'Might'                                            refs: 0x2afd3
+0x02b03f  'Arcane Power'                                     refs: 0x2afd8 0x2b03d
+0x02b04c  'Sage'                                             refs: 0x2b049 0x2b04a
+0x02b057  'Prayermaster'                                     refs: 0x2b055
+0x02b064  'Agility'                                          refs: 0x2b061 0x2b062
+0x02b06c  'Charmed'                                          refs: 0x2b06a
+0x02b074  'Noble'                                            refs: 
+0x02b07d  'Caster'                                           refs: 
+0x02b088  'Rock'                                             refs: 0x2b086
+0x02b08d  'Arrow'                                            refs: 0x2b012
+0x02b093  'Bullet'                                           refs: 0x2b024 0x2b091
+0x02b09d  ' To Hit'                                          refs: 0x2b027 0x2b09b
+0x02b0a5  'Construction'                                     refs: 0x2b02f 0x2b040 0x2b0a3
+0x02b0b2  'Scouting'                                         refs: 
+0x02b0bb  'Teleporting'                                      refs: 0x2b058
+0x02b0c7  'Pathfinding'                                      refs: 0x2b060
+0x02b0d3  'Mountaineer'                                      refs: 
+0x02b0df  'Forester'                                         refs: 0x2b0db 0x2b0dc 0x2b0dd
+0x02b0e8  'Summon Demons'                                    refs: 0x2b0e5 0x2b0e6
+0x02b0f6  'Stasis'                                           refs: 0x2b0f4
+0x02b0fd  'Vampiric'                                         refs: 0x2b0fb
+0x02b106  ', life draining'                                  refs: 
+0x02b116  ', armor piercing'                                 refs: 
+0x02b127  'Cloak of Fear'                                    refs: 
+0x02b135  ', as cloak of fear spell'                         refs: 0x2b133
+0x02b14e  ', resist or be disintegrated'                     refs: 
+0x02b16b  'Wraithform'                                       refs: 0x2b100
+0x02b176  ', as wraithform spell'                            refs: 
+0x02b18c  ', as regeneration spell'                          refs: 
+0x02b1a4  ', as pathfinding spell'                           refs: 
+0x02b1bb  ', as water walking spell'                         refs: 
+0x02b1d4  ', as resist elements spell'                       refs: 
+0x02b1ef  ', as elemental armor spell'                       refs: 0x2b17b
+0x02b20a  'Doom'                                             refs: 
+0x02b20f  ', ignores armor'                                  refs: 
+0x02b21f  ', as swiftness spell'                             refs: 0x2b21d
+0x02b234  ', doubles attacks'                                refs: 
+0x02b246  ', as the invisibility spell'                      refs: 0x2b1da 0x2b1db 0x2b244
+0x02b262  'Death'                                            refs: 
+0x02b268  ', save at -3 or die'                              refs: 
+0x02b27c  ', as flight spell'                                refs: 0x2b215 0x2b25a
+0x02b28e  ', as resist magic spell'                          refs: 
+0x02b2a6  ', as magic immunity spell'                        refs: 
+0x02b2c0  ', target loses 2-20 mana'                         refs: 
+0x02b2d9  'Holy Avenger'                                     refs: 
+0x02b2e6  ', as bless & dispel evil spell'                   refs: 0x2b2e2 0x2b2e3 0x2b2e4
+0x02b305  ', as true sight spell'                            refs: 
+0x02b31b  'Phantasmal'                                       refs: 
+0x02b326  ', ignores armor & illusion attacks'               refs: 
+0x02b349  'Flaming'                                          refs: 0x2b347
+0x02b351  ', +3 attack strength'                             refs: 
+0x02b366  ', as bless spell'                                 refs: 0x2b2fa 0x2b2fb
+0x02b377  ', as lion heart spell'                            refs: 
+0x02b38d  'Stoning'                                          refs: 
+0x02b395  ', resist at -1 or be stoned'                      refs: 
+0x02b3b1  ', as planar travel spell'                         refs: 
+0x02b3ca  ', as merging spell'                               refs: 
+0x02b3dd  ', as righteousness spell'                         refs: 0x2b3bb
+0x02b3f6  ', as invulnerability spell'                       refs: 
+0x02b411  ', as guardian wind spell'                         refs: 0x2b39b
+0x02b42a  ', as giant strength spell'                        refs: 
+0x02b444  ' Attack'                                          refs: 
+0x02b44c  ' Defense'                                         refs: 
+0x02b455  ' Movement'                                        refs: 0x2b433
+0x02b45f  ' Resistance'                                      refs: 0x2b45d
+0x02b46b  ' Spell Skill'                                     refs: 
+0x02b47a  ' Spell Save'                                      refs: 0x2b416 0x2b417
+0x02b488  'Rampaging Monsters'                               refs: 
+0x02b49b  'Raiders'                                          refs: 0x2b499
+0x02b4a3  ' Units'                                           refs: 0x2b4a1
+0x02b4e9  'n iron'                                           refs: 
+0x02b4f0  ' coal'                                            refs: 
+0x02b4f6  ' silver'                                          refs: 
+0x02b4fe  ' gold'                                            refs: 0x2b4fb 0x2b4fc
+0x02b504  ' gem'                                             refs: 
+0x02b509  ' mithril'                                         refs: 
+0x02b512  'n adamantium'                                     refs: 
+0x02b51f  ' quork'                                           refs: 
+0x02b526  ' crysx'                                           refs: 
+0x02b52d  'MUSIC'                                            refs: 0x2b52b
+0x02b533  'EVENTS'                                           refs: 
+0x02b53a  'EVENTMSG'                                         refs: 
+0x02b546  ' thousand'                                        refs: 
+0x02b55f  'K"K1K@KMKSKaKaKaKaKaKaKcKcKaKfKaKtower'           refs: 
+0x02b586  'chaos node'                                       refs: 0x2b583 0x2b584
+0x02b591  'nature node'                                      refs: 
+0x02b59d  'sorcery node'                                     refs: 
+0x02b5aa  'mysterious cave'                                  refs: 
+0x02b5ba  'dungeon'                                          refs: 
+0x02b5c2  'ancient temple'                                   refs: 
+0x02b5d1  'abandoned keep'                                   refs: 
+0x02b5e0  'monster lair'                                     refs: 0x2b5dc 0x2b5dd 0x2b5de
+0x02b5ed  'ruins'                                            refs: 0x2b5eb
+0x02b5f3  'fallen temple'                                    refs: 0x2b5f1
+0x02b606  'some'                                             refs: 
+0x02b60b  'MUSIC'                                            refs: 
+0x02b611  'You have found '                                  refs: 
+0x02b623  '  Scouts have spotted '                           refs: 
+0x02b63a  ' within the '                                     refs: 
+0x02b647  '.  Do you wish to enter?'                         refs: 
+0x02b660  'RELOAD'                                           refs: 
+0x02b667  'RESOURCE'                                         refs: 
+0x02b670  'Inside you find '                                 refs: 
+0x02b681  'absolutely nothing'                               refs: 
+0x02b694  ' gold'                                            refs: 
+0x02b69a  ' mana crystals'                                   refs: 
+0x02b6a9  'a prisoner'                                       refs: 0x2b6a7
+0x02b6b4  ' spell'                                           refs: 0x2b6b1 0x2b6b2
+0x02b6bb  ' spell book'                                      refs: 
+0x02b6c7  'a retort of '                                     refs: 0x2b656
+0x02b6d4  ' and '                                            refs: 
+0x02b710  '[ Agree    '                                      refs: 
+0x02b71c  '[ Forget It'                                      refs: 0x2b6a1
+0x02b745  'M[ Propose Treaty'                                refs: 0x2b721 0x2b722 0x2b723
+0x02b757  '[ Threaten/Break Treaty'                          refs: 0x2b755
+0x02b76f  '[ Offer Tribute'                                  refs: 0x2b76d
+0x02b77f  '[ Exchange Spells'                                refs: 
+0x02b791  '[ Good Bye'                                       refs: 0x2b78f
+0x02b79c  '[ Wizard Pact'                                    refs: 
+0x02b7aa  '[ Alliance'                                       refs: 0x2b7a8
+0x02b7b5  '[ Peace Treaty'                                   refs: 
+0x02b7c4  '[ Declaration of War on Another Wizard'           refs: 0x2b7c2
+0x02b7eb  '[ Break Alliance With Another Wizard'             refs: 
+0x02b810  '[ Forget It'                                      refs: 
+0x02b81c  '[ Break Wizard Pact'                              refs: 0x2b81a
+0x02b830  '[ Break Alliance'                                 refs: 0x2b82e
+0x02b841  '[ Threaten To Attack'                             refs: 
+0x02b856  'How may I serve you:'                             refs: 
+0x02b86b  'You propose a treaty: '                           refs: 
+0x02b882  'Your actions: '                                   refs: 
+0x02b891  ' spell'                                           refs: 
+0x02b898  ' gold'                                            refs: 
+0x02b8a1  'Who should I declare war on?'                     refs: 
+0x02b8be  'Who should I break my treaty with?'               refs: 
+0x02b8e1  'Perhaps if you were to throw in '                 refs: 0x2b870 0x2b87a
+0x02b902  ' we could deal.'                                  refs: 
+0x02b912  'If you also offer me '                            refs: 
+0x02b928  ' I would accept.'                                 refs: 
+0x02b939  'MUSIC'                                            refs: 0x2b917
+0x02b93f  'DIPLOMAC'                                         refs: 
+0x02b948  'MOODWIZ'                                          refs: 0x2b8d4
+0x02b950  'BACKGRND'                                         refs: 
+0x02b95f  'OWhat do you offer as tribute?'                   refs: 
+0x02b97e  'What type of spell interests you?'                refs: 
+0x02b9a0  'What will you trade for it?'                      refs: 
+0x02b9bf  ' gold'                                            refs: 
+0x02b9c5  '[ Spells'                                         refs: 0x2b9a3
+0x02b9ce  '[ Forget It'                                      refs: 0x2b9ac 0x2b9cc
+0x02b9de  'Accept'                                           refs: 0x2b99d
+0x02b9e5  'Reject'                                           refs: 0x2b9e3
+0x02b9ec  'Agree'                                            refs: 0x2b985 0x2b9ea
+0x02b9f2  'Forget It'                                        refs: 
+0x02b9fc  'In exchange you will receive:'                    refs: 0x2b994 0x2b995 0x2b9fa
+0x02ba1a  'What if we were to also offer '                   refs: 
+0x02ba39  'Perhaps you would reconsider if we also provided ' refs: 
+0x02ba6b  ' as an incentive'                                 refs: 
+0x02ba7e  'DIPLOMSG'                                         refs: 
+0x02ba87  ' gold'                                            refs: 
+0x02ba8d  'Alliance'                                         refs: 
+0x02ba96  'Wizard Pact'                                      refs: 
+0x02baa2  'treaty'                                           refs: 0x2baa0
+0x02baaa  'FIGURE'                                           refs: 
+0x02bab3  '.LBX'                                             refs: 0x2ba3e
+0x02bad7  ' spell?'                                          refs: 
+0x02badf  '  This unit will die if the spell is removed!'    refs: 0x2babd
+0x02bb0d  '  This unit and other units will die if the spell is removed!' refs: 
+0x02bb88  'SOUNDFX'                                          refs: 0x2bb1e
+0x02bb90  'MUSIC'                                            refs: 
+0x02bba6  'Do you wish to flee?'                             refs: 
+0x02bc94  'MAGIC.EXE'                                        refs: 
+0x02bc9e  'JENNY'                                            refs: 
+0x02bca6  'WIZLAB'                                           refs: 
+0x02bcad  'banishes'                                         refs: 
+0x02bcb6  'defeats'                                          refs: 0x2bcb3 0x2bcb4
+0x02bcbe  'Raiders'                                          refs: 0x2bcbc
+0x02bcc6  'destroy'                                          refs: 0x2bcc4
+0x02bcce  'fortress'                                         refs: 0x2bccc
+0x02bcd9  'CONQUEST'                                         refs: 
+0x02bce2  'MUSIC'                                            refs: 
+0x02bcea  'SOUNDFX'                                          refs: 
+0x02bcf6  'Having conquered both the'                        refs: 
+0x02bd10  'world of Arcanus and Myrror,'                     refs: 
+0x02bd2d  'I and only I, remain the one'                     refs: 
+0x02bd4a  'and true Master of Magic.'                        refs: 
+0x02bd64  'LOSE'                                             refs: 
+0x02bd69  'There are at least '                              refs: 
+0x02bd7d  ' turns remaining until you may return. Do you wish to resign?' refs: 
+0x02bdbb  ' begins casting the Spell Of Return.'             refs: 
+0x02bde0  'VORTEX'                                           refs: 
+0x02bde7  'CMBTFX'                                           refs: 
+0x02bdf2  'Surveyor'                                         refs: 
+0x02bdfb  'City Resources'                                   refs: 0x2bd90 0x2bdf9
+0x02be0a  'Maximum Pop'                                      refs: 0x2be07 0x2be08
+0x02be16  'Prod Bonus'                                       refs: 0x2bdab 0x2be14
+0x02be25  'Gold Bonus'                                       refs: 
+0x02be30  'on water.'                                        refs: 0x2be2e
+0x02be3a  'on lairs.'                                        refs: 
+0x02be44  'on towers.'                                       refs: 
+0x02be4f  'on magic nodes.'                                  refs: 0x2bddb
+0x02be5f  'less than 3 squares from any other city.'         refs: 
+0x02be88  'Cities cannot be built '                          refs: 0x2be17
+0x02bea0  'River'                                            refs: 
+0x02bea6  '2 food'                                           refs: 0x2bea3 0x2bea4
+0x02bead  '+20% gold'                                        refs: 
+0x02beb7  'River Mouth'                                      refs: 
+0x02bec3  '1/2 food'                                         refs: 
+0x02becc  '+30% gold'                                        refs: 
+0x02bed6  'Grasslands'                                       refs: 0x2be60 0x2be61 0x2be6f
+0x02bee1  '1   1/2 food'                                     refs: 0x2bede 0x2bedf
+0x02beee  'Forest'                                           refs: 
+0x02bef5  '+3% production'                                   refs: 0x2be8a 0x2bef3
+0x02bf04  'Mountain'                                         refs: 
+0x02bf0d  '+5% production'                                   refs: 
+0x02bf1c  'Desert'                                           refs: 
+0x02bf23  'Swamp'                                            refs: 0x2bf21
+0x02bf29  'Tundra'                                           refs: 0x2bf27
+0x02bf30  'Hills'                                            refs: 
+0x02bf36  'Plains'                                           refs: 0x2bf34
+0x02bf3d  '1 food'                                           refs: 0x2bf3b
+0x02bf44  'Ocean'                                            refs: 
+0x02bf4a  'Shore'                                            refs: 
+0x02bf50  '+10% gold'                                        refs: 
+0x02bf5a  'Volcano'                                          refs: 
+0x02bf62  'Corruption'                                       refs: 0x2befc 0x2befd
+0x02bf71  'Gold Ore'                                         refs: 
+0x02bf7a  '+3 gold'                                          refs: 0x2bf14 0x2bf15
+0x02bf82  'Silver Ore'                                       refs: 0x2bf17
+0x02bf8d  '+2 gold'                                          refs: 
+0x02bf95  'Gems'                                             refs: 
+0x02bf9a  '+5 gold'                                          refs: 0x2bf2a 0x2bf98
+0x02bfa2  'Mithril Ore'                                      refs: 
+0x02bfae  '+1 power'                                         refs: 
+0x02bfb7  'Adamantium Ore'                                   refs: 0x2bfb4 0x2bfb5
+0x02bfc6  '+2 power'                                         refs: 
+0x02bfcf  'Quork Crystals'                                   refs: 0x2bfcc 0x2bfcd
+0x02bfde  '+3 power'                                         refs: 0x2bf77 0x2bfdc
+0x02bfe7  'Crysx Crystals'                                   refs: 0x2bfe4 0x2bfe5
+0x02bff6  '+5 power'                                         refs: 0x2bff4
+0x02bfff  'Iron Ore'                                         refs: 0x2bffc 0x2bffd
+0x02c008  'Reduces normal unit cost by 5%'                   refs: 
+0x02c027  'Coal'                                             refs: 
+0x02c02c  'Reduces normal unit cost by 10%'                  refs: 
+0x02c04c  'Wild Game'                                        refs: 0x2bfd7
+0x02c056  '+2 food'                                          refs: 
+0x02c05e  'Nightshade'                                       refs: 0x2bfe9
+0x02c069  'Protects city from spells'                        refs: 0x2bfee
+0x02c083  'Tower'                                            refs: 0x2c081
+0x02c089  'Cave'                                             refs: 0x2c086 0x2c087
+0x02c08e  'Dungeon'                                          refs: 
+0x02c096  'Temple'                                           refs: 
+0x02c09d  'Keep'                                             refs: 
+0x02c0a2  'Lair'                                             refs: 0x2c09e 0x2c09f 0x2c0a0
+0x02c0a7  'Ruins'                                            refs: 0x2c0a5
+0x02c0ad  'Unexplored'                                       refs: 0x2c0ab
+0x02c0b8  'Sorcery Node'                                     refs: 0x2c042
+0x02c0c5  'Nature Node'                                      refs: 
+0x02c0d1  'Chaos Node'                                       refs: 
+0x02c0dc  'Warped'                                           refs: 
+0x02c0e3  'Guardian Spirit'                                  refs: 
+0x02c0f3  'Magic Spirit'                                     refs: 0x2c0f1
+0x02c100  'You have a treaty with '                          refs: 0x2c0fe
+0x02c118  '.  Do you still wish to attack?'                  refs: 
+0x02c13b  ' prevents your troops from entering the city.'    refs: 
+0x02c16d  'While fleeing you lost: '                         refs: 0x2c106
+0x02c1a0  'Monsters'                                         refs: 
+0x02c1a9  'Raiders'                                          refs: 0x2c1a7
+0x02c1b1  'All units are immobilized. Select an action.'     refs: 0x2c1af
+0x02c1de  'Move'                                             refs: 
+0x02c1e3  'Magic'                                            refs: 
+0x02c1e9  'Vortex'                                           refs: 
+0x02c1f0  '1 Space'                                          refs: 0x2c1ed 0x2c1ee
+0x02c1f8  'Skill:'                                           refs: 
+0x02c1ff  'Mana:'                                            refs: 
+0x02c205  'Range:'                                           refs: 
+0x02c20c  'RELOAD'                                           refs: 
+0x02c213  'PORTRAIT'                                         refs: 
+0x02c21c  'MUSIC'                                            refs: 
+0x02c224  ' has made a level.'                               refs: 
+0x02c237  '+1 Hit Points'                                    refs: 
+0x02c245  '+1 Resistance'                                    refs: 0x2c243
+0x02c253  '+1 Attack'                                        refs: 0x2c1ec
+0x02c25f  ' Defense'                                         refs: 
+0x02c268  ' To Hit'                                          refs: 
+0x02c270  'Leadership'                                       refs: 0x2c26e
+0x02c27d  'Legendary'                                        refs: 0x2c27b
+0x02c287  'Blademaster'                                      refs: 0x2c285
+0x02c293  'Armsmaster'                                       refs: 0x2c290 0x2c291
+0x02c29e  'Constitution'                                     refs: 0x2c29b 0x2c29c
+0x02c2ab  'Might'                                            refs: 
+0x02c2b1  'Arcane Power'                                     refs: 0x2c2af
+0x02c2be  'Sage'                                             refs: 0x2c2bb 0x2c2bc
+0x02c2c9  'Prayermaster'                                     refs: 0x2c2c7
+0x02c2d6  'Agility'                                          refs: 0x2c2d3 0x2c2d4
+0x02c2e1  'Caster'                                           refs: 
+0x02c2f2  'COMPIX'                                           refs: 
+0x02c2fb  ' Spells'                                          refs: 
+0x02c303  'Crusade'                                          refs: 0x2c294 0x2c301
+0x02c30b  'Holy Arms'                                        refs: 
+0x02c315  'Charm Of Life'                                    refs: 0x2c313
+0x02c323  'Zombie Mastery'                                   refs: 
+0x02c332  'Dispells Non-Sorcery'                             refs: 0x2c330
+0x02c347  'Dispells Non-Chaos'                               refs: 0x2c2d1 0x2c345
+0x02c35a  'Dispells Non-Nature'                              refs: 0x2c358
+0x02c36e  'Sorcery Node Aura'                                refs: 
+0x02c380  'Nature Node Aura'                                 refs: 0x2c311
+0x02c391  'Chaos Node Aura'                                  refs: 
+0x02c3a1  'Cloud Of Darkness'                                refs: 
+0x02c3b3  'Holy Light'                                       refs: 0x2c3b1
+0x02c3be  'Chaos Surge'                                      refs: 0x2c3bc
+0x02c3ca  'Eternal Night'                                    refs: 
+0x02c3d8  'You are unable to throw spells at this time.'     refs: 0x2c3b6 0x2c3d6
+0x02c405  'You may only cast once per turn.'                 refs: 
+0x02c426  'Cancel'                                           refs: 
+0x02c42d  'Who Will Cast'                                    refs: 0x2c40b
+0x02c43c  'hlpentry'                                         refs: 
+0x02c446  'Hits'                                             refs: 
+0x02c44e  'ammo'                                             refs: 0x2c44c
+0x02c465  "Z'Z0Z:ZAZFZBarbarians"                            refs: 
+0x02c47b  'Beastmen'                                         refs: 0x2c479
+0x02c484  'Dark Elves'                                       refs: 
+0x02c48f  'Draconians'                                       refs: 0x2c48c 0x2c48d
+0x02c49a  'Dwarves'                                          refs: 0x2c498
+0x02c4a2  'Gnolls'                                           refs: 0x2c49f 0x2c4a0
+0x02c4a9  'Halflings'                                        refs: 0x2c4a7
+0x02c4b3  'High Elves'                                       refs: 0x2c4b0 0x2c4b1
+0x02c4be  'High Men'                                         refs: 0x2c4bb 0x2c4bc
+0x02c4c7  'Klackons'                                         refs: 
+0x02c4d0  'Lizardmen'                                        refs: 0x2c4ce
+0x02c4da  'Nomads'                                           refs: 
+0x02c4e1  'Orcs'                                             refs: 0x2c4de 0x2c4df
+0x02c4e6  'Trolls'                                           refs: 0x2c4e4
+0x02c4ed  'HALOFAM'                                          refs: 0x2c4eb
+0x02c4f9  'Hall'                                             refs: 
+0x02c501  'Fame'                                             refs: 
+0x02c506  'Master'                                           refs: 
+0x02c50f  ' of the '                                         refs: 
+0x02c51e  'HALOFAM'                                          refs: 
+0x02c528  'MAGIC.SET'                                        refs: 
+0x02c53b  'Spells'                                           refs: 
+0x02c542  'Townsfolk'                                        refs: 0x2c540
+0x02c54f  'Banished'                                         refs: 
+0x02c558  'Wizards'                                          refs: 0x2c4e7
+0x02c560  'Fame'                                             refs: 0x2c55d 0x2c55e
+0x02c565  'Year'                                             refs: 
+0x02c56c  'Spell'                                            refs: 
+0x02c575  'Mastery'                                          refs: 
+0x02c57d  'Final Score:'                                     refs: 0x2c513 0x2c57b
+0x02c58a  'message'                                          refs: 
+0x02c592  'Counter Magic'                                    refs: 
+0x02c5a0  'hlpentry'                                         refs: 
+0x02c5af  'message'                                          refs: 
+0x02c5b8  'cmbtfx'                                           refs: 
+0x02c5c1  'Select a target for a '                           refs: 
+0x02c5d8  ' spell.'                                          refs: 
+0x02c5e0  'message'                                          refs: 
+0x02c5e8  'That unit already has '                           refs: 0x2c5c6
+0x02c5ff  ' cast on it'                                      refs: 
+0x02c60b  'That unit is immune to Death spells'              refs: 0x2c609
+0x02c62f  'message.lbx'                                      refs: 0x2c62d
+0x02c63b  'soundfx'                                          refs: 0x2c639
+0x02c643  ' has cast '                                       refs: 0x2c63f 0x2c640 0x2c641
+0x02c64e  'The '                                             refs: 
+0x02c653  ' have cast '                                      refs: 
+0x02c65f  'summon demon'                                     refs: 
+0x02c6dc  'ITEMPOW'                                          refs: 
+0x02c6e4  'SPELLSCR'                                         refs: 
+0x02c6f0  'Cost: '                                           refs: 0x2c6ee
+0x02c6f7  'Amulet'                                           refs: 
+0x02c6fe  'Ring'                                             refs: 0x2c6fb 0x2c6fc
+0x02c703  'Cloak'                                            refs: 
+0x02c709  'Gauntlet'                                         refs: 
+0x02c712  'Helm'                                             refs: 0x2c70f 0x2c710
+0x02c71b  'Sword'                                            refs: 
+0x02c721  'Mace'                                             refs: 
+0x02c72e  'Staff'                                            refs: 0x2c72c
+0x02c734  'Wand'                                             refs: 
+0x02c739  'Misc'                                             refs: 
+0x02c73e  'Shield'                                           refs: 
+0x02c745  'Chain Mail'                                       refs: 
+0x02c750  'Plate Mail'                                       refs: 
+0x02c75b  'Strength'                                         refs: 
+0x02c764  'Accuracy'                                         refs: 
+0x02c76d  'Defense'                                          refs: 0x2c76b
+0x02c775  'Wizardry'                                         refs: 
+0x02c77e  'Power'                                            refs: 0x2c77c
+0x02c784  'Speed'                                            refs: 0x2c71e 0x2c781 0x2c782
+0x02c78a  'Protection'                                       refs: 
+0x02c797  ' of '                                             refs: 
+0x02c79e  'message'                                          refs: 
+0x02c7a6  'Charges'                                          refs: 
+0x02c7b2  'Itemdata'                                         refs: 
+0x02c7bd  'Research'                                         refs: 
+0x02c7c6  'Spells'                                           refs: 
+0x02c7cd  'Special'                                          refs: 0x2c7cb
+0x02c7d5  'Instant'                                          refs: 
+0x02c7e3  'Item'                                             refs: 
+0x02c7e8  'book'                                             refs: 
+0x02c7ed  'Summoning'                                        refs: 
+0x02c7f7  'Special Spells'                                   refs: 
+0x02c806  'City Spells'                                      refs: 0x2c804
+0x02c812  'Enchantment'                                      refs: 0x2c7a9 0x2c810
+0x02c81e  'Unit Spells'                                      refs: 0x2c81c
+0x02c82a  'Combat Spells'                                    refs: 0x2c828
+0x02c838  'Arcane'                                           refs: 0x2c836
+0x02c83f  'Chaos'                                            refs: 
+0x02c845  'Death'                                            refs: 0x2c843
+0x02c84b  'Life'                                             refs: 0x2c7e4
+0x02c850  'Nature'                                           refs: 
+0x02c857  'Sorcery'                                          refs: 
+0x02c878  'book'                                             refs: 
+0x02c87d  'scroll'                                           refs: 
+0x02c884  'Choose a new spell to research'                   refs: 
+0x02c8a3  'Wizlab'                                           refs: 
+0x02c8aa  'music'                                            refs: 
+0x02c8b0  'Scroll'                                           refs: 
+0x02c8b7  'SPECFX'                                           refs: 
+0x02c8be  'SP Cost :'                                        refs: 0x2c859
+0x02c8c8  'Spellscr'                                         refs: 
+0x02c8d1  'You have mastered the spell of '                  refs: 0x2c8cf
+0x02c8f1  'Desc'                                             refs: 
+0x02c8f6  'hlpentry'                                         refs: 
+0x02c901  'Casting Cost:'                                    refs: 0x2c89a
+0x02c912  ' turn)'                                           refs: 
+0x02c919  ' turns)'                                          refs: 
+0x02c921  'Research Cost:'                                   refs: 
+0x02c936  'message'                                          refs: 
+0x02c93e  'message'                                          refs: 0x2c8d7
+0x02c946  'Do you wish to completely destroy this city?'     refs: 0x2c8de 0x2c8df
+0x02c973  ' units have'                                      refs: 
+0x02c97f  ' unit has'                                        refs: 
+0x02c989  ' been transformed into zombies.'                  refs: 0x2c987
+0x02c9a9  ' units rise from the dead to serve '              refs: 
+0x02c9cd  ' unit rises from the dead to serve '              refs: 
+0x02c9f1  'you.'                                             refs: 
+0x02c9f6  ' their creator.'                                  refs: 
+0x02ca06  ' its creator.'                                    refs: 
+0x02ca14  'scroll'                                           refs: 
+0x02ca1b  'help'                                             refs: 0x2c9b0
+0x02ca26  'message'                                          refs: 
+0x02ca2e  ' has been conquered'                              refs: 
+0x02ca42  ' has been reduced to ruins'                       refs: 
+0x02ca5d  ' has fallen to raiders'                           refs: 0x2ca5b
+0x02ca74  'You have '                                        refs: 0x2ca72
+0x02ca7e  'lost '                                            refs: 
+0x02ca84  'gained '                                          refs: 
+0x02ca8c  ' fame.'                                           refs: 0x2ca29
+0x02ca93  ' gold pieces were looted.'                        refs: 
+0x02caad  'The city has been completly destroyed.'           refs: 
+0x02cad4  ' thousand inhabitants killed.'                    refs: 
+0x02caf2  'Destroyed Buildings'                              refs: 
+0x02cb06  'soundfx'                                          refs: 0x2cb03 0x2cb04
+0x02cb0e  'newsound'                                         refs: 0x2cb0a 0x2cb0b 0x2cb0c
+0x02cb17  'cmbtsnd'                                          refs: 
+0x02cb1f  'SOUNDFX'                                          refs: 
+0x02cb27  'NEWSOUND'                                         refs: 
+0x02cb30  'Do you wish to completely destroy this city?'     refs: 0x2cac2
+0x02cb5d  'RESOURCE'                                         refs: 
+0x02cb66  'compix'                                           refs: 
+0x02cb9c  'bbbbLOAD.LBX'                                     refs: 
+0x02cba9  'MAGIC.SET'                                        refs: 
+0x02cbbd  'Sound Effects'                                    refs: 
+0x02cbcb  'Background Music'                                 refs: 0x2cbc9
+0x02cbdc  'Event Music'                                      refs: 
+0x02cbe8  'City Spell Events'                                refs: 
+0x02cbfa  'Overland Spell Events'                            refs: 0x2cbf8
+0x02cc10  'Summoning Events'                                 refs: 0x2cc0e
+0x02cc21  'End of Turn Summary'                              refs: 0x2cc1f
+0x02cc35  'Raze City'                                        refs: 0x2cc33
+0x02cc3f  'Random Events'                                    refs: 0x2cc3d
+0x02cc4d  'End of Turn Wait'                                 refs: 0x2cc4b
+0x02cc5e  'Strategic Combat Only'                            refs: 0x2cc5c
+0x02cc74  'Auto Unit Information'                            refs: 0x2cc72
+0x02cc8a  'Movement Animations'                              refs: 
+0x02cc9e  'Enemy Moves'                                      refs: 0x2cc37 0x2cc7c 0x2cc9c
+0x02ccaa  'Enemy Spells'                                     refs: 0x2cca7 0x2cca8
+0x02ccb7  'Spell Book Ordering'                              refs: 0x2cc3c 0x2ccb5
+0x02cccb  'Spell Animations'                                 refs: 
+0x02ccdc  'Show Node Owners'                                 refs: 0x2ccda
+0x02cced  'Expanding Help'                                   refs: 0x2cceb
+0x02ccfc  'Sound and Music'                                  refs: 0x2ccfa
+0x02cd0c  'Messages'                                         refs: 
+0x02cd15  'Combat'                                           refs: 0x2cd11 0x2cd12 0x2cd13
+0x02cd1c  'Display'                                          refs: 0x2cd1a
+0x02cd24  'hlpentry.lbx'                                     refs: 0x2cd22
+0x02cd32  'Scroll'                                           refs: 
+0x02cd39  'The outpost of '                                  refs: 
+0x02cd49  ' has been deserted.'                              refs: 
+0x02cd5d  ' has grown into a hamlet.'                        refs: 
+0x02cd77  'scroll'                                           refs: 
+0x02cd84  'RANDOM EVENTS'                                    refs: 
+0x02cd92  'Plague in '                                       refs: 
+0x02cd9d  'Population Boom in '                              refs: 0x2cd29
+0x02cdb1  'Good Moon'                                        refs: 0x2cd3f 0x2cd40
+0x02cdbb  'Bad Moon'                                         refs: 
+0x02cdc4  'Red Conjunction'                                  refs: 
+0x02cdd4  'Green Conjunction'                                refs: 0x2cd62 0x2cd63
+0x02cde6  'Blue Conjunction'                                 refs: 
+0x02cdf7  'Mana Short'                                       refs: 
+0x02ce02  'UNITS DISBANDED'                                  refs: 0x2ce00
+0x02ce12  ' - deserted: lack of food.'                       refs: 
+0x02ce2d  ' - deserted: lack of gold.'                       refs: 
+0x02ce48  ' - dispelled: lack of mana.'                      refs: 
+0x02ce64  ' deserted to make room for new units'             refs: 
+0x02ce89  ' drowned because unit carrying it was destroyed.' refs: 0x2ce87
+0x02ceba  'UNITS KILLED'                                     refs: 
+0x02cec7  ' killed by '                                      refs: 
+0x02ced3  'CITY GROWTH'                                      refs: 
+0x02cedf  ' has grown to a population of '                   refs: 0x2ce68 0x2ce69 0x2ce6e
+0x02cefe  'CITY DEATHS'                                      refs: 0x2ce97
+0x02cf0a  ' now has a population of '                        refs: 0x2ce9a
+0x02cf24  'Destroyed Buildings'                              refs: 0x2ceb3
+0x02cf38  ' has lost its '                                   refs: 0x2cf35 0x2cf36
+0x02cf47  'UNIT SPELLS DISSIPATED'                           refs: 
+0x02cf5e  'CITY SPELLS DISSIPATED'                           refs: 
+0x02cf75  'GLOBAL SPELLS DISSIPATED'                         refs: 
+0x02cf8e  'NO EVENTS THIS MONTH'                             refs: 0x2cf17
+0x02cfa4  'HIRE'                                             refs: 
+0x02cfa9  'A merchant arrives and offers a magic '           refs: 
+0x02cfd0  ' for sale.  The price is only '                   refs: 
+0x02cfef  ' gold pieces.'                                    refs: 
+0x02d001  'Reject'                                           refs: 0x2cfff
+0x02d008  'NAMES'                                            refs: 0x2d006
+0x02d00e  'Hero for Hire: '                                  refs: 0x2cfec
+0x02d01e  ' gold'                                            refs: 
+0x02d024  'Hero Summoned'                                    refs: 
+0x02d032  'Champion Summoned'                                refs: 
+0x02d044  'A prisoner asks to join your army'                refs: 
+0x02d066  'Name Your Hero'                                   refs: 0x2d064
+0x02d075  'Hire'                                             refs: 
+0x02d07a  'Accept'                                           refs: 
+0x02d085  'hlpentry'                                         refs: 
+0x02d08e  'Mercenary for Hire: '                             refs: 0x2d08c
+0x02d0a3  ' Mercenaries for Hire: '                          refs: 
+0x02d0bc  'You find no new spells in the ruins.'             refs: 0x2d09a
+0x02d0e1  'You found a '                                     refs: 0x2d06d
+0x02d0ee  ' spell in the ruins.'                             refs: 0x2d087
+0x02d103  ' spell and a '                                    refs: 
+0x02d111  ' spell, a '                                       refs: 
+0x02d11c  'Spellscr'                                         refs: 
+0x02d126  'Call the Void'                                    refs: 
+0x02d134  'Consecration'                                     refs: 0x2d0cd
+0x02d141  'Death Ward'                                       refs: 
+0x02d14c  'Life Ward'                                        refs: 
+0x02d156  'Nature Ward'                                      refs: 
+0x02d162  'Chaos Ward'                                       refs: 0x2d0f8
+0x02d16d  'Sorcery Ward'                                     refs: 
+0x02d17a  'Nightshade'                                       refs: 0x2d113
+0x02d185  'message'                                          refs: 
+0x02d18d  'Chaos Channels'                                   refs: 
+0x02d19c  'Warp Node'                                        refs: 0x2d19a
+0x02d1a6  'Stasis'                                           refs: 
+0x02d1ad  "Nature's Cures"                                   refs: 0x2d1ab
+0x02d1bc  'Move Fortress'                                    refs: 0x2d1b9 0x2d1ba
+0x02d1ca  'Earthquake'                                       refs: 0x2d1c8
+0x02d1d5  'music'                                            refs: 
+0x02d1db  "Nature's Wrath strikes "                          refs: 
+0x02d1f7  'Specfx'                                           refs: 0x2d1f5
+0x02d1fe  'BACKGRND'                                         refs: 0x2d1fb 0x2d1fc
+0x02d208  'Black Wind'                                       refs: 
+0x02d213  'Earth Lore'                                       refs: 
+0x02d21e  'soundfx'                                          refs: 
+0x02d226  'specfx'                                           refs: 0x2d1af 0x2d222 0x2d223 0x2d224
+0x02d22d  'Change Terrain'                                   refs: 0x2d22a 0x2d22b
+0x02d23c  'message'                                          refs: 0x2d1c6 0x2d1c7
+0x02d244  'Raise Volcano'                                    refs: 
+0x02d252  'Transmute'                                        refs: 0x2d1de
+0x02d25c  'Corruption'                                       refs: 
+0x02d267  'Word of Recall'                                   refs: 
+0x02d276  'Enchant Road'                                     refs: 
+0x02d283  'Nature Ward'                                      refs: 
+0x02d28f  'Sorcery Ward'                                     refs: 0x2d21e
+0x02d29c  'Chaos Ward'                                       refs: 
+0x02d2a7  'Life Ward'                                        refs: 
+0x02d2b1  'Death Ward'                                       refs: 
+0x02d2bc  'Spell Ward'                                       refs: 
+0x02d2c7  'Select a Spell Ward To Cast'                      refs: 
+0x02d2e4  'SPECFX'                                           refs: 
+0x02d2eb  ' has been dispelled.'                             refs: 
+0x02d300  'message'                                          refs: 
+0x02d308  'specfx'                                           refs: 
+0x02d30f  'Select a unit to Raise'                           refs: 0x2d293 0x2d294 0x2d30c 0x2d30d
+0x02d326  'Select a unit to Animate'                         refs: 
+0x02d340  'message'                                          refs: 
+0x02d348  'NAMES'                                            refs: 
+0x02d34e  'Plane Shift'                                      refs: 
+0x02d35a  'soundfx'                                          refs: 0x2d357 0x2d358
+0x02d362  'Floating Island'                                  refs: 0x2d35e 0x2d35f 0x2d360
+0x02d372  'Lycanthropy'                                      refs: 
+0x02d37e  'Wall of Stone'                                    refs: 0x2d37c
+0x02d38c  'Spell of Return'                                  refs: 
+0x02d39c  'Your '                                            refs: 
+0x02d3a9  ' spell has caused '                               refs: 
+0x02d3bc  'The power of the '                                refs: 
+0x02d3ce  'Sorcery'                                          refs: 
+0x02d3d6  'Chaos'                                            refs: 0x2d3d4
+0x02d3dc  'Nature'                                           refs: 0x2d3da
+0x02d3e3  ' Node has caused '                                refs: 
+0x02d3f5  'your '                                            refs: 
+0x02d3fb  ' spell to fizzle.'                                refs: 
+0x02d40d  'soundfx'                                          refs: 0x2d3eb
+0x02d415  'SOUNDFX'                                          refs: 0x2d411 0x2d412 0x2d413
+0x02d41d  'monster'                                          refs: 
+0x02d425  'specfx'                                           refs: 0x2d422 0x2d423
+0x02d42c  'cmbtfx'                                           refs: 0x2d429 0x2d42a
+0x02d434  'hlpentry'                                         refs: 
+0x02d441  'Do you wish to abort your '                       refs: 
+0x02d45c  ' spell?'                                          refs: 
+0x02d466  'message'                                          refs: 0x2d3f5
+0x02d46e  'Specfx'                                           refs: 0x2d3fc
+0x02d475  'MUSIC'                                            refs: 0x2d472 0x2d473
+0x02d47b  'Your '                                            refs: 0x2d459
+0x02d488  ' spell has caused '                               refs: 0x2d421
+0x02d49b  ' spell to fizzle.'                                refs: 
+0x02d4ad  'cmbtfx'                                           refs: 0x2d439
+0x02d4b4  'specfx'                                           refs: 0x2d44a 0x2d4b1 0x2d4b2
+0x02d4bb  'SPECFX'                                           refs: 0x2d4b8 0x2d4b9
+0x02d4c2  'CMBTFX'                                           refs: 
+0x02d4c9  'SOUNDFX'                                          refs: 0x2d453
+0x02d4d1  'NEWSOUND'                                         refs: 
+0x02d4da  'soundfx'                                          refs: 
+0x02d4e2  'SpEcFx'                                           refs: 0x2d4de 0x2d4df 0x2d4e0
+0x02d4e9  ' has been dispelled.'                             refs: 0x2d4e7
+0x02d4fe  'message'                                          refs: 
+0x02d506  'Suppress Magic'                                   refs: 
+0x02d515  'Tranquility'                                      refs: 
+0x02d521  'Life Force'                                       refs: 0x2d51f
+0x02d52c  'That unit already has '                           refs: 
+0x02d543  ' cast on it'                                      refs: 
+0x02d54f  'Only normal units may have '                      refs: 0x2d54d
+0x02d56b  ' cast on them'                                    refs: 
+0x02d579  'Only normal units and created undead may have '   refs: 0x2d507 0x2d516
+0x02d5a8  'That city already has '                           refs: 
+0x02d5bf  ' spell has failed.'                               refs: 
+0x02d5d2  'Spell Blast'                                      refs: 0x2d5b0
+0x02d5de  'Disjunction'                                      refs: 0x2d574 0x2d5bc 0x2d5dc
+0x02d5ea  ' the '                                            refs: 0x2d5c8
+0x02d5f0  'Select a hero to Ressurect'                       refs: 
+0x02d60b  'SPELLSCR'                                         refs: 0x2d5a4 0x2d609
+0x02d616  'Additional Power:'                                refs: 
+0x02d62a  'Lilwiz'                                           refs: 0x2d5af
+0x02d631  'MAGIC'                                            refs: 0x2d62f
+0x02d637  'RESOURCE'                                         refs: 
+0x02d640  'Select a spell to '                               refs: 0x2ed73
+0x02d653  'disjunct.'                                        refs: 
+0x02d65d  'bind.'                                            refs: 
+0x02d663  'Spell succesfully dispelled.'                     refs: 
+0x02d680  'Spell succesfully bound.'                         refs: 
+0x02d699  'Disjunction unsuccesful'                          refs: 
+0x02d6b1  'Spell Binding unsuccesful'                        refs: 0x2d64a
+0x02d6cb  'There are no global spells to '                   refs: 0x2d664
+0x02d6ea  'Spellscr'                                         refs: 
+0x02d6f3  'Monster'                                          refs: 0x2d68a 0x2d68b 0x2d6f1
+0x02d6fb  ' Summoned'                                        refs: 0x2d68c 0x2d68d 0x2d6f8 0x2d6f9
+0x02d705  'Item Enchanted'                                   refs: 
+0x02d714  'Hero Summoned'                                    refs: 0x2d6ab 0x2d6ac
+0x02d722  'Champion Summoned'                                refs: 
+0x02d734  'Music'                                            refs: 
+0x02d73a  'spellscr'                                         refs: 
+0x02d743  ' of '                                             refs: 0x2d741
+0x02d748  'You cast '                                        refs: 
+0x02d752  ' casts '                                          refs: 0x2d6eb
+0x02d75a  'Destroyed'                                        refs: 
+0x02d764  'moodwiz'                                          refs: 
+0x02d76c  'BACKGRND'                                         refs: 0x2d6f6 0x2d6fd 0x2d74a 0x2d76a
+0x02d775  'Specfx'                                           refs: 
+0x02d77c  'Diplomac'                                         refs: 0x2d779 0x2d77a
+0x02d785  'You have completed casting...'                    refs: 
+0x02d7a3  ' has cast...'                                     refs: 
+0x02d7b0  'SPELLSCR'                                         refs: 
+0x02d7b9  'MAGIC'                                            refs: 
+0x02d7bf  'Lilwiz'                                           refs: 
+0x02d7c6  'hlpentry'                                         refs: 0x2d7c4
+0x02d7d3  'Choose target for a '                             refs: 0x2d767 0x2d768
+0x02d7e8  ' spell'                                           refs: 
+0x02d7ef  ' has been spell blasted'                          refs: 
+0x02d807  ' loses '                                          refs: 
+0x02d80f  ' points of casting ability'                       refs: 
+0x02d82a  ' points of mana'                                  refs: 0x2d828
+0x02d841  ' relations have been subverted'                   refs: 
+0x02d862  'message'                                          refs: 
+0x02d86a  'spellose'                                         refs: 0x2d803
+0x02d873  ' has cast the'                                    refs: 
+0x02d881  'Spell of Mastery'                                 refs: 0x2d810
+0x02d892  'music'                                            refs: 0x2d81c 0x2d890
+0x02d898  'MAGIC.EXE'                                        refs: 0x2d876
+0x02d8a2  'JENNY'                                            refs: 0x2d827
+0x02d8a8  ' has started casting the'                         refs: 
+0x02d8c1  'spellscr'                                         refs: 
+0x02d8cc  'wizlab'                                           refs: 
+0x02d8d3  'splmastr'                                         refs: 
+0x02d8dc  'cmbtfx'                                           refs: 0x2d86a 0x2d8da
+0x02d8e3  'Monster'                                          refs: 0x2d8e0 0x2d8e1
+0x02d8ec  'message'                                          refs: 
+0x02d8f4  '. You must disband some units if you wish to build or summon any more.' refs: 0x2d88d
+0x02d95e  'TERRTYPE'                                         refs: 
+0x02d967  'CITYNAME'                                         refs: 
+0x02da31  '-----'                                            refs: 
+0x02da84  'RESOURCE'                                         refs: 
+0x02daf6  'FIGUREX'                                          refs: 
+0x02dafe  'TILEXXX'                                          refs: 
+0x02db06  'CONTXXX'                                          refs: 
+0x02db56  'COMBAT.TMP'                                       refs: 
+0x02db98  ' could not be found for CP.'                      refs: 
+0x02dbbe  '7777HELP'                                         refs: 
+0x02dbc7  'help'                                             refs: 
+0x02dbcc  'LOAD.LBX'                                         refs: 0x2dbca
+0x02dbd5  'SAVE'                                             refs: 
+0x02dbda  '.GAM'                                             refs: 
+0x02dbe1  'MAGIC.EXE'                                        refs: 
+0x02dbeb  'JENNY'                                            refs: 
+0x02dbf1  'Copyright  Simtex Software, 1995   V1.31'         refs: 
+0x02dc1a  'hlpentry.lbx'                                     refs: 
+0x02dc28  'CMBGRASS'                                         refs: 
+0x02dc31  'CMBGRASC'                                         refs: 
+0x02dc3a  'CMBDESRT'                                         refs: 
+0x02dc43  'CMBDESRC'                                         refs: 
+0x02dc4c  'CMBMOUNT'                                         refs: 
+0x02dc55  'CMBMOUNC'                                         refs: 
+0x02dc5e  'CMBTUNDR'                                         refs: 
+0x02dc67  'CMBTUNDC'                                         refs: 
+0x02dc70  'WALLRISE'                                         refs: 0x2dc09
+0x02dc79  'FIGURE'                                           refs: 
+0x02dc8c  'Data'                                             refs: 
+0x02dc91  ' Free: '                                          refs: 
+0x02dc99  ' bytes   Memory'                                  refs: 
+0x02dca9  'k   Worst'                                        refs: 0x2dca7
+0x02dcb3  'k   EMM: '                                        refs: 0x2dcb1
+0x02dcbd  ' blocks'                                          refs: 
+0x02dcc5  'Error- game file '                                refs: 0x2dcc3
+0x02dcd7  ' could not be found'                              refs: 
+0x02dd1e  'Near Allocation too large by '                    refs: 
+0x02dd3c  ' bytes'                                           refs: 
+0x02dd43  'Insufficient memory. You need at least '          refs: 0x2dd21 0x2dd40 0x2dd41
+0x02dd6b  "K free. Try removing all TSR's."                  refs: 
+0x02dd8b  'Dynamic allocation too small for Allocate_Space()' refs: 
+0x02ddbd  ' of '                                             refs: 
+0x02ddc2  ' blocks'                                          refs: 
+0x02ddca  'Failed to reload'                                 refs: 0x2ddc8
+0x02dddb  ' Allocate_Next_Block()'                           refs: 
+0x02ddf2  ': Short by '                                      refs: 
+0x02ddfe  'Allocation space has been corrupted for'          refs: 
+0x02de26  ' (EMM) '                                          refs: 0x2de24
+0x02de66  '.LBX'                                             refs: 
+0x02de6b  '.LBX [entry '                                     refs: 
+0x02de7b  ' could not be found.'                             refs: 0x2de09
+0x02de90  ' has been corrupted.'                             refs: 
+0x02dea5  'Insufficient memory. You need at least '          refs: 
+0x02decd  "K free. Try removing all TSR's."                  refs: 
+0x02deed  ' was not properly allocated or has been corrupted.' refs: 
+0x02df20  ' failed to reload. Allocation too small by '      refs: 
+0x02df4c  ' pages'                                           refs: 
+0x02df53  ' is not an LBX file'                              refs: 0x2df4f 0x2df50 0x2df51
+0x02df67  ' exceeds number of LBX entries'                   refs: 
+0x02df86  ' has an incorrect record size'                    refs: 0x2df83 0x2df84
+0x02dfa4  ' exceeds number of defined records'               refs: 0x2df39
+0x02dfc7  ' cannot be reloaded into EMS w/o being first released.' refs: 0x2dfc4 0x2dfc5
+0x02dffe  ' EMM loading error. Insufficient EMM.'            refs: 
+0x02e024  ' Only pictures may be loaded into reserved EMM'   refs: 
+0x02e053  ' (Reserved EMM) '                                 refs: 0x2e030 0x2e031
+0x02e064  ' LBX to'                                          refs: 
+0x02e06c  ' Vga file animation frames cannot exceed 65536 bytes' refs: 
+0x02e0ae  'EMMXXXX0'                                         refs: 0x2e08c
+0x02e0cc  'YO MOMA'                                          refs: 
+0x02e0d4  'YO MOMA'                                          refs: 
+0x02e0de  'VGAFILEH'                                         refs: 
+0x02e0e7  'EMMDATAH'                                         refs: 
+0x02e0f0  '.LBX'                                             refs: 
+0x02e0f5  'EMM reserved exceeded by '                        refs: 
+0x02e10f  ' blocks ['                                        refs: 
+0x02e119  '.LBX]'                                            refs: 
+0x02e11f  ' reloaded into EMM, diff size ='                  refs: 
+0x02e142  'EMM 2long'                                        refs: 
+0x02e14c  'You must have at least '                          refs: 
+0x02e164  'K of expanded memory.'                            refs: 
+0x02e182  'FONTS.LBX'                                        refs: 
+0x02e2d1  '0hiUxKKQXiw'                                      refs: 
+0x02e302  "RND no 0's"                                       refs: 
+0x02e30d  'NO_HELP'                                          refs: 0x2e30b
+0x02e318  'SCRDMP00.FLI'                                     refs: 
+0x02e327  'SCRDMP'                                           refs: 
+0x02ed16  'NOT IN USE'                                       refs: 
+0x02ed60  'AIDT'                                             refs: 
+0x02ed76  'SNDDRV.LBX'                                       refs: 
+0x02ed81  'FAT.'                                             refs: 
+0x02ed89  'BLASTER'                                          refs: 
+0x02ed91  '0123456789ABCDEF'                                 refs: 
+0x02eda2  'You selected an invalid sound driver, '           refs: 
+0x02edc9  'reconfigure hardware options'                     refs: 
+0x02ede6  'You selected an invalid digi driver, '            refs: 0x2ede4
+0x02ee0c  'Sound driver is not a valid XMIDI driver, '       refs: 
+0x02ee37  'Digi driver is not a valid DSP driver, '          refs: 
+0x02ee5f  'Music '                                           refs: 
+0x02ee66  'I/O parameters are incorrect, '                   refs: 0x2ee44
+0x02ee85  'Music I/O parameters are incorrect, '             refs: 0x2ee22
+0x02eeaa  'Digi Driver '                                     refs: 
+0x02eeb7  'Not a valid sound file'                           refs: 
+0x02eece  "Couldn't load XMIDI file"                         refs: 
+0x02eee7  'Sequence did not register'                        refs: 0x2ee71 0x2ee72
+0x02ef01  'Timbre not found'                                 refs: 0x2eefe 0x2eeff
+0x02ef12  'Could not load'                                   refs: 
+0x02ef21  'Not a valid'                                      refs: 
+0x02ef2d  'Could not load sound file'                        refs: 
+0x02efc6  '@@@@ '                                            refs: 
+0x02f228  '.$$$'                                             refs: 
+0x02f22e  '.COM'                                             refs: 
+0x02f233  '.EXE'                                             refs: 
+0x02f238  'PATH'                                             refs: 
+0x02f240  '(null)'                                           refs: 
+0x02f2bb  'COMPAQ'                                           refs: 

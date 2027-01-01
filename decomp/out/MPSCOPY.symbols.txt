@@ -1,0 +1,5 @@
+; Recovered function symbols
+FUNC_00031       0x000031
+FUNC_00045       0x000045
+FUNC_002E3       0x0002e3
+FUNC_0031C       0x00031c

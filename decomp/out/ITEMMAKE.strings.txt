@@ -1,0 +1,153 @@
+; Strings recovered from ITEMMAKE.EXE load image
+
+0x00e1b7  'SQR='                                             refs: 0xe712 0xe7d1 0xe812 0xe865
+0x011baf  'vy=d'                                             refs: 
+0x024216  'Test'                                             refs: 
+0x026894  'Borland C++ - Copyright 1991 Borland Intl.'       refs: 
+0x026b82  'Alchemy'                                          refs: 
+0x026b8a  'Warlord'                                          refs: 0x26b88
+0x026b92  'Chaos Mastery'                                    refs: 
+0x026ba0  'Nature Mastery'                                   refs: 0x26b9e
+0x026baf  'Sorcery Mastery'                                  refs: 0x26bad
+0x026bbf  'Infernal Power'                                   refs: 0x26bbd
+0x026bce  'Divine Power'                                     refs: 0x26bcb 0x26bcc
+0x026bdb  'Sage Master'                                      refs: 0x26bd8 0x26bd9
+0x026be7  'Channeler'                                        refs: 0x26be4 0x26be5
+0x026bf1  'Myrran'                                           refs: 0x26bee 0x26bef
+0x026bf8  'Archmage'                                         refs: 
+0x026c01  'Mana Focusing'                                    refs: 
+0x026c0f  'Node Mastery'                                     refs: 
+0x026c1c  'Famous'                                           refs: 0x26c1a
+0x026c23  'Runemaster'                                       refs: 0x26c21
+0x026c2e  'Conjurer'                                         refs: 0x26c2b 0x26c2c
+0x026c37  'Charismatic'                                      refs: 0x26bbb 0x26bbc 0x26c34 0x26c35
+0x026c43  'Artificer'                                        refs: 
+0x026c4d  'CONFIG.MOM'                                       refs: 0x26c4a 0x26c4b
+0x026c87  'Initializing Roland Drivers...$'                  refs: 
+0x026ca7  'SAVE'                                             refs: 
+0x026cac  '.GAM'                                             refs: 
+0x026cb1  'MAGIC.SET'                                        refs: 
+0x026cbe  'FONTS.LBX'                                        refs: 
+0x026cc8  'RESOURCE.LBX'                                     refs: 
+0x026cd5  'SPEcial2.LBX'                                     refs: 0x26c64 0x26c6e
+0x026ce2  'SPELLDAT.LBX'                                     refs: 
+0x026cef  'ITEMS.LBX'                                        refs: 
+0x026cf9  'ITEMDATA.LBX'                                     refs: 
+0x026d09  'special2.LBX'                                     refs: 
+0x026d16  'ITEMPOW.LBX'                                      refs: 
+0x026d22  'SPELLSCR.LBX'                                     refs: 
+0x026d32  'Cost: '                                           refs: 0x26d30
+0x026d39  'Item #'                                           refs: 
+0x026d40  'Strength'                                         refs: 
+0x026d49  'Accuracy'                                         refs: 
+0x026d52  'Defense'                                          refs: 0x26d50
+0x026d5a  'Wizardry'                                         refs: 
+0x026d63  'Speed'                                            refs: 0x26d61
+0x026d69  'Protection'                                       refs: 
+0x026d74  'Amulet'                                           refs: 
+0x026d7b  'Ring'                                             refs: 0x26d09 0x26d78 0x26d79
+0x026d80  'Cloak'                                            refs: 
+0x026d86  'Gauntlet'                                         refs: 
+0x026d8f  'Helm'                                             refs: 0x26d8c 0x26d8d
+0x026d98  'Sword'                                            refs: 
+0x026d9e  'Mace'                                             refs: 
+0x026dab  'Staff'                                            refs: 0x26da9
+0x026db1  'Wand'                                             refs: 
+0x026db6  'Misc'                                             refs: 
+0x026dbb  'Shield'                                           refs: 
+0x026dc2  'Chain Mail'                                       refs: 
+0x026dcd  'Plate Mail'                                       refs: 
+0x026dd8  ' of '                                             refs: 
+0x026ddf  'Only four powers may be enchanted into an item'   refs: 
+0x026e0e  'Choose a spell to embed in this item'             refs: 
+0x026e33  'Charges'                                          refs: 
+0x026e3b  'Itemdata.LBX'                                     refs: 0x26e37 0x26e38 0x26e39
+0x026e48  'Time:'                                            refs: 
+0x026e4e  'SOUNDFX.LBX'                                      refs: 0x26e2c
+0x026e73  '-----'                                            refs: 
+0x026ec6  'RESOURCE'                                         refs: 
+0x026edc  '7777HELP'                                         refs: 
+0x026ee5  'help'                                             refs: 
+0x026ef6  'Data'                                             refs: 
+0x026efb  ' Free: '                                          refs: 
+0x026f03  ' bytes   Memory'                                  refs: 
+0x026f13  'k   Worst'                                        refs: 0x26f11
+0x026f1d  'k   EMM: '                                        refs: 0x26f1b
+0x026f27  ' blocks'                                          refs: 
+0x026f2f  'Error- game file '                                refs: 0x26f2d
+0x026f41  ' could not be found'                              refs: 
+0x026f88  'Near Allocation too large by '                    refs: 
+0x026fa6  ' bytes'                                           refs: 
+0x026fad  'Dynamic allocation too small for Allocate_Space()' refs: 0x26f8b 0x26faa 0x26fab
+0x026fdf  ' of '                                             refs: 
+0x026fe4  ' blocks'                                          refs: 
+0x026fec  'Failed to reload'                                 refs: 0x26fea
+0x026ffd  ' Allocate_Next_Block()'                           refs: 
+0x027014  ': Short by '                                      refs: 
+0x027020  'Allocation space has been corrupted for'          refs: 
+0x027048  ' (EMM) '                                          refs: 0x27046
+0x027056  '.LBX'                                             refs: 
+0x02705b  '.LBX [entry '                                     refs: 
+0x02706b  ' could not be found.'                             refs: 0x27004 0x2700a
+0x027080  ' has been corrupted.'                             refs: 
+0x027095  'Insufficient memory. You need at least '          refs: 
+0x0270bd  "K free. Try removing all TSR's."                  refs: 
+0x0270dd  ' was not properly allocated or has been corrupted.' refs: 
+0x027110  ' failed to reload. Allocation too small by '      refs: 
+0x02713c  ' pages'                                           refs: 
+0x027143  ' is not an LBX file'                              refs: 0x2713f 0x27140 0x27141
+0x027157  ' exceeds number of LBX entries'                   refs: 
+0x027176  ' has an incorrect record size'                    refs: 0x27173 0x27174
+0x027194  ' exceeds number of defined records'               refs: 0x27129
+0x0271b7  ' cannot be reloaded into EMS w/o being first released.' refs: 0x271b4 0x271b5
+0x0271ee  ' EMM loading error. Insufficient EMM.'            refs: 
+0x027214  ' Only pictures may be loaded into reserved EMM'   refs: 
+0x027243  ' (Reserved EMM) '                                 refs: 0x27220 0x27221
+0x027254  ' LBX to'                                          refs: 
+0x02725c  ' Vga file animation frames cannot exceed 65536 bytes' refs: 
+0x02729e  'EMMXXXX0'                                         refs: 0x2727c
+0x0272bc  'YO MOMA'                                          refs: 
+0x0272c4  'YO MOMA'                                          refs: 
+0x0272ce  'VGAFILEH'                                         refs: 
+0x0272d7  'EMMDATAH'                                         refs: 
+0x0272e0  '.LBX'                                             refs: 
+0x0272e5  'EMM reserved exceeded by '                        refs: 
+0x0272ff  ' blocks ['                                        refs: 
+0x027309  '.LBX]'                                            refs: 
+0x02730f  ' reloaded into EMM, diff size ='                  refs: 
+0x027332  'EMM 2long'                                        refs: 
+0x02733c  'You must have at least '                          refs: 
+0x027354  'K of expanded memory.'                            refs: 
+0x027372  'FONTS.LBX'                                        refs: 
+0x0274c1  '0hiUxKKQXiw'                                      refs: 
+0x0274f2  "RND no 0's"                                       refs: 
+0x0274fd  'NO_HELP'                                          refs: 0x274fb
+0x027508  'SCRDMP00.FLI'                                     refs: 
+0x027517  'SCRDMP'                                           refs: 
+0x027f06  'NOT IN USE'                                       refs: 
+0x027f50  'AIDT'                                             refs: 
+0x027f65  '^SNDDRV.LBX'                                      refs: 
+0x027f71  'FAT.'                                             refs: 
+0x027f79  'BLASTER'                                          refs: 
+0x027f81  '0123456789ABCDEF'                                 refs: 
+0x027f92  'You selected an invalid sound driver, '           refs: 
+0x027fb9  'reconfigure hardware options'                     refs: 
+0x027fd6  'You selected an invalid digi driver, '            refs: 0x27fd4
+0x027ffc  'Sound driver is not a valid XMIDI driver, '       refs: 
+0x028027  'Digi driver is not a valid DSP driver, '          refs: 
+0x02804f  'Music '                                           refs: 
+0x028056  'I/O parameters are incorrect, '                   refs: 0x28034
+0x028075  'Music I/O parameters are incorrect, '             refs: 0x28012
+0x02809a  'Digi Driver '                                     refs: 
+0x0280a7  'Not a valid sound file'                           refs: 
+0x0280be  "Couldn't load XMIDI file"                         refs: 
+0x0280d7  'Sequence did not register'                        refs: 0x28061 0x28062
+0x0280f1  'Timbre not found'                                 refs: 0x280ee 0x280ef
+0x028102  'Could not load'                                   refs: 
+0x028111  'Not a valid'                                      refs: 
+0x02811d  'Could not load sound file'                        refs: 
+0x0281b6  '@@@@ '                                            refs: 
+0x028418  '.$$$'                                             refs: 
+0x02841e  '.COM'                                             refs: 
+0x028423  '.EXE'                                             refs: 
+0x028428  'PATH'                                             refs: 

@@ -1,0 +1,4 @@
+; Strings recovered from MPSCOPY.EXE load image
+
+0x00000d  'MPSCOPY.EXE'                                      refs: 0xe6 0x383 0x3d0 0x570
+0x0000dd  'PATH'                                             refs: 0x101

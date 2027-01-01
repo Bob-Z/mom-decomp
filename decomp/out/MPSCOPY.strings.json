@@ -1,0 +1,23 @@
+{
+  "strings": [
+    {
+      "addr": "0xd",
+      "text": "MPSCOPY.EXE"
+    },
+    {
+      "addr": "0xdd",
+      "text": "PATH"
+    }
+  ],
+  "xrefs": {
+    "0xd": [
+      "0xe6",
+      "0x383",
+      "0x3d0",
+      "0x570"
+    ],
+    "0xdd": [
+      "0x101"
+    ]
+  }
+}
