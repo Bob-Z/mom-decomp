@@ -34,10 +34,9 @@ void FUNC_14648(u16 arg1, u16 arg2) {
         bx = 3;
         ax = (u16)(si + 3);
         if (ax >= 0x50) bx = (u16)(bx - (ax - 0x50));  /* 695: sub ax,50 ; js ; sub bx,ax */
-        start = si;
-        si = (u16)(si + arg2 * 0x50);        /* 69f: mul cx(50) ; add si,ax */
+        start = (u16)(si + arg2 * 0x50);    /* base = (x>>2) + y*80 */
         di = 0;
-        NWR16(QUEUE + di, si); di += 2;      /* source offset */
+        NWR16(QUEUE + di, start); di += 2;   /* source offset */
         NWR16(QUEUE + di, bx); di += 2;      /* plane count */
         planes = (u8)bx;                     /* bp-6 */
 
@@ -46,7 +45,6 @@ void FUNC_14648(u16 arg1, u16 arg2) {
         if (ax >= 0xc8) bx = (u16)(0x10 - (ax - 0xc8));
         NWR16(QUEUE + di, bx); di += 2;      /* row count */
         rows = bx;                           /* bp-4 */
-        (void)start;
 
         for (bl = 0; bl < 4; ++bl) {
             u16 s, r;

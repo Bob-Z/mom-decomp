@@ -54,13 +54,23 @@ u16 FUNC_145B5(void) {
 void FUNC_03FDF(void) {
 #ifdef MOM_USE_SDL2
     static Uint32 last_ms;
+    static u16 cursor_drawn;
+    static u16 cursor_x, cursor_y;
     Uint32 now;
+    if (cursor_drawn) { FUNC_148CB(); cursor_drawn = 0; }
     mom_sdl_pump();
     /* Keep emulated mouse state in sync for reconstructed code. */
-    NWR16(0x439e, mom_sdl_mouse_x());
-    NWR16(0x43a0, mom_sdl_mouse_y());
+    cursor_x = mom_sdl_mouse_x();
+    cursor_y = mom_sdl_mouse_y();
+    NWR16(0x439e, cursor_x);
+    NWR16(0x43a0, cursor_y);
     NWR16(0x43a2, mom_sdl_mouse_buttons());
     if (mom_sdl_mouse_buttons()) NWR16(0x43a4, 1);
+    if (NRD16(0x438a) != 0) {
+        FUNC_14648(cursor_x, cursor_y);
+        FUNC_14A74(cursor_x, cursor_y);
+        cursor_drawn = 1;
+    }
     now = SDL_GetTicks();
     if (now - last_ms >= 16) {
         mom_sdl_present_vram(mom_vram(), 0x10000);

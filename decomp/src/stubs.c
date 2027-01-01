@@ -249,61 +249,9 @@ u16 FUNC_0277A(u16 dst, u16 src, u16 len) {
 
 
 
-/* The two big event loops (not reconstructed yet): record and return. */
+/* Event loop counters/results used by tests; real recon in recon_event.c. */
 u16 stub_event_main_calls, stub_event_alt_calls;
 u16 stub_event_main_result = 0x1111, stub_event_alt_result = 0x2222;
-u16 FUNC_14DAE(void) {
-    stub_event_main_calls++;
-#ifdef MOM_USE_SDL2
-    /* Minimal SDL event-loop shim: pump, handle input, keep window alive.
-     * Returns 0 on idle timeout so callers can run periodic work. */
-    {
-        int i;
-        static u16 prev_buttons;
-        for (i = 0; i < 10; i++) {
-            u16 k, buttons, click;
-            FUNC_03FDF();
-            if (mom_sdl_should_quit()) { mom_sdl_shutdown(); exit(0); }
-            k = mom_sdl_poll_key();
-            if (k) { NWR16(0x43b4, k); return k; }
-            buttons = NRD16(0x43a2);
-            click = FUNC_145B5();
-            if (click || (buttons && !prev_buttons)) { prev_buttons = buttons; return 1; }
-            prev_buttons = buttons;
-            SDL_Delay(10);
-        }
-        return 0;
-    }
-#else
-    return stub_event_main_result;
-#endif
-}
-u16 FUNC_16026(void) {
-    stub_event_alt_calls++;
-#ifdef MOM_USE_SDL2
-    /* Minimal SDL event-loop shim: pump, handle input, keep window alive.
-     * Returns 0 on idle timeout so callers can run periodic work. */
-    {
-        int i;
-        static u16 prev_buttons;
-        for (i = 0; i < 10; i++) {
-            u16 k, buttons, click;
-            FUNC_03FDF();
-            if (mom_sdl_should_quit()) { mom_sdl_shutdown(); exit(0); }
-            k = mom_sdl_poll_key();
-            if (k) { NWR16(0x43b4, k); return k; }
-            buttons = NRD16(0x43a2);
-            click = FUNC_145B5();
-            if (click || (buttons && !prev_buttons)) { prev_buttons = buttons; return 1; }
-            prev_buttons = buttons;
-            SDL_Delay(10);
-        }
-        return 0;
-    }
-#else
-    return stub_event_alt_result;
-#endif
-}
 
 u16 stub_a5f1_args[5];
 void FUNC_0A5F1(u16 a6, u16 a8, u16 aa, u16 ac, u16 ae) {

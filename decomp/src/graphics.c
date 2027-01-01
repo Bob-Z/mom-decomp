@@ -153,7 +153,7 @@ void FUNC_14A9A(u16 x, u16 y) {
 
 static u8 src_byte(u16 seg, u16 off) {
     unsigned a = ((unsigned)seg << 4) + off;
-    if (a < MOM_IMAGE_SIZE) return mom_rd8(a);
+    if (a < MOM_IMAGE_MAX) return mom_rd8(a);
     return 0;
 }
 
@@ -218,7 +218,7 @@ static void cursor_blit(u16 x, u16 y, u16 sprite, int use_alt_page) {
         blcount--;
         if (blcount == 0) break;
         plane_mask <<= 1;
-        if (plane_mask == 0x09) { /* >=9 => wrap: inc byte_off, mask=1 */
+        if (plane_mask >= 0x09) { /* >=9 => wrap: inc byte_off, mask=1 */
             byte_off++;
             plane_mask = 1;
         }

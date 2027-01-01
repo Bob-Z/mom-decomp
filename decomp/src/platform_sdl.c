@@ -77,6 +77,7 @@ int mom_sdl_init(const char *title, int scale) {
     want.callback = audio_cb;
     audio_dev = SDL_OpenAudioDevice(NULL, 0, &want, &have, 0);
     if (audio_dev) SDL_PauseAudioDevice(audio_dev, 0);
+    SDL_ShowCursor(SDL_DISABLE);
     return 0;
 }
 

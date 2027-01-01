@@ -13,6 +13,7 @@
  * recovered; callees that are not yet decompiled remain explicit stubs.
  */
 #include "mom.h"
+#include <stdlib.h>
 #include <stdio.h>
 
 /* --- callees not yet reconstructed (stubbed in stubs.c / elsewhere) --- */
@@ -112,23 +113,25 @@ void FUNC_0BE7A(u16 a6, u16 a8, u16 a10) {
                             o0 = (unsigned)ents[0] | ((unsigned)ents[1]<<8) | ((unsigned)ents[2]<<16) | ((unsigned)ents[3]<<24);
                             o1 = (unsigned)ents[4] | ((unsigned)ents[5]<<8) | ((unsigned)ents[6]<<16) | ((unsigned)ents[7]<<24);
                             if (o1 > o0) {
-                                unsigned sz = o1-o0; unsigned j; unsigned char buf[768];
-                                if (sz > sizeof(buf)) sz = sizeof(buf);
-                                fseek(fp, (long)o0, SEEK_SET);
-                                if (fread(buf,1,sz,fp) == sz) {
-                                    u16 seg = NRD16(0xa7f2);
-                                    for (j=0;j<sz;j++) mom_wr8(((unsigned)seg<<4)+j, buf[j]);
-                                    /* Also program DAC directly (host/SDL) so palette is visible
-                                     * even if palette-buffer copies get corrupted.
-                                     * Only for the palette entry (a6==0 => entry 2), not font entries. */
-                                    if (a6 == 0 && sz >= 768) {
-                                        for (j = 0; j + 2 < sz && j / 3 < 256; j += 3) {
-                                            vga_out(0x3c8, (u8)(j / 3));
-                                            vga_out(0x3c9, buf[j]);
-                                            vga_out(0x3c9, buf[j + 1]);
-                                            vga_out(0x3c9, buf[j + 2]);
+                                unsigned sz = o1-o0; unsigned j; unsigned char *buf = (unsigned char *)malloc(sz);
+                                if (buf) {
+                                    fseek(fp, (long)o0, SEEK_SET);
+                                    if (fread(buf,1,sz,fp) == sz) {
+                                        u16 seg = NRD16(0xa7f2);
+                                        for (j=0;j<sz;j++) mom_wr8(((unsigned)seg<<4)+j, buf[j]);
+                                        /* Also program DAC directly (host/SDL) so palette is visible
+                                         * even if palette-buffer copies get corrupted.
+                                         * Only for the palette entry (a6==0 => entry 2), not font entries. */
+                                        if (a6 == 0 && sz >= 768) {
+                                            for (j = 0; j + 2 < sz && j / 3 < 256; j += 3) {
+                                                vga_out(0x3c8, (u8)(j / 3));
+                                                vga_out(0x3c9, buf[j]);
+                                                vga_out(0x3c9, buf[j + 1]);
+                                                vga_out(0x3c9, buf[j + 2]);
+                                            }
                                         }
                                     }
+                                    free(buf);
                                 }
                             }
                         }
