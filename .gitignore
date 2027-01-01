@@ -53,3 +53,7 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Original Master of Magic game files (not redistributed)
+original/*
+!original/put_master_of_magic_v1.31_original_files_here.txt
