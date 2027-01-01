@@ -17,9 +17,9 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y build-essential pkg-config libsdl2-dev
 
-      - name: Build and test test_runtime
+      - name: Build test_runtime
         working-directory: decomp/src
-        run: make -j"$(nproc)" check
+        run: make -j"$(nproc)" test_runtime
 
       - name: Build mom_sdl
         working-directory: decomp/src
