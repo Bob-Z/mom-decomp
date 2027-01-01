@@ -1012,8 +1012,6 @@ void FUNC_06437(void) {
     NWR16(0xa5e4, 0);
     return;
 error:
-    FUNC_07D26(buf);
-    fatal_error(buf);
 #ifdef MOM_USE_SDL2
     /* Host fallback: EMS manager is not fully emulated. Leave resource
      * table/handles empty so lookups miss cleanly instead of using garbage. */
@@ -1023,6 +1021,10 @@ error:
     NWR16(0xa5ea, 0);
     NWR16(0xa5e6, 0);
     NWR16(0xa5ec, 0);
+    return;
+#else
+    FUNC_07D26(buf);
+    fatal_error(buf);
 #endif
 }
 
