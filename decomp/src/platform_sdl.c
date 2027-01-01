@@ -1,6 +1,7 @@
 #ifdef MOM_USE_SDL2
 #include "platform_sdl.h"
 #include <SDL2/SDL.h>
+#include <stdlib.h>
 
 static SDL_Window *win;
 static SDL_Renderer *ren;
@@ -90,8 +91,11 @@ void mom_sdl_shutdown(void) {
 void mom_sdl_pump(void) {
     SDL_Event e;
     while (SDL_PollEvent(&e)) {
-        if (e.type == SDL_QUIT) quit_flag = 1;
-        else if (e.type == SDL_KEYDOWN) {
+        if (e.type == SDL_QUIT) {
+            quit_flag = 1;
+            mom_sdl_shutdown();
+            exit(0);
+        } else if (e.type == SDL_KEYDOWN) {
             u16 k = sdl_to_bios(e.key.keysym.sym);
             if (k) push_key(k);
         } else if (e.type == SDL_MOUSEBUTTONDOWN || e.type == SDL_MOUSEBUTTONUP) {
